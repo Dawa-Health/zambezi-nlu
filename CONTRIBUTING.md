@@ -115,7 +115,7 @@ Contributors are credited in the changelog. Authors of new language sets are lis
 
 ## License
 
-The project is licensed under the [Apache License, Version 2.0](LICENSE). By submitting a contribution you agree that it is licensed under the same terms, and you confirm that you have the right to submit it.
+The project is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE). By submitting a contribution you agree that it is licensed under the same terms, and you confirm that you have the right to submit it.
 
 ## Questions
 

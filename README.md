@@ -9,7 +9,7 @@ The dataset provides structured pregnancy and maternal health information to sup
 | | |
 |---|---|
 | **Dataset format** | JSON and JSONL |
-| **License** | [Apache License 2.0](LICENSE) |
+| **License** | [Creative Commons Attribution 4.0 International](LICENSE) |
 | **Copyright** | © 2026 Dawa Health |
 | **Funding** | Grand Challenges Canada, UNICEF Femtech Ventures, and TogetHER for Health |
 | **Contact** | developers@dawa-health.com |
@@ -187,15 +187,15 @@ Those adapters were also trained on cervical cancer FAQs, and on material that i
 
 Copyright 2026 Dawa Health.
 
-The dataset, the benchmark and any code in this repository are licensed under the [Apache License, Version 2.0](LICENSE). You may use, modify and redistribute them, including commercially, provided you keep the copyright and license notices and state any changes you make.
+The dataset, the benchmark and any code in this repository are licensed under the [Creative Commons Attribution 4.0 International License](LICENSE). You may use, share and adapt the work, including commercially, provided you give appropriate credit, provide a link to the license, and indicate if changes were made.
 
 ## Contributing
 
-Corrections and additions are welcome, especially from first-language speakers and clinicians. Open an issue or pull request on this repository, or email developers@dawa-health.com. Contributions are accepted under the same Apache 2.0 license. Only contribute material you have the right to share, and never include personal or patient information.
+Corrections and additions are welcome, especially from first-language speakers and clinicians. Open an issue or pull request on this repository, or email developers@dawa-health.com. Contributions are accepted under the same CC BY 4.0 license. Only contribute material you have the right to share, and never include personal or patient information.
 
 ## Citation
 
-Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health Dataset* [Data set]. Dawa Health. Apache License 2.0.
+Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health Dataset* [Data set]. Dawa Health. Creative Commons Attribution 4.0 International.
 
 ```bibtex
 @dataset{zambezi_nlu_2026,
@@ -203,7 +203,7 @@ Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health D
   title     = {Zambezi NLU: Multilingual Maternal & SRH Health Dataset},
   year      = {2026},
   publisher = {Dawa Health},
-  license   = {Apache-2.0},
+  license   = {CC-BY-4.0},
   note      = {Multilingual maternal health dataset covering seven African languages}
 }
 ```

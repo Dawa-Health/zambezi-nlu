@@ -4,12 +4,12 @@
 
 It covers seven languages: English, Shona, Ndebele, Nyanja, Tonga, Bemba and Lozi.
 
-The dataset provides structured pregnancy and maternal health information to support multilingual conversational AI, question answering, semantic understanding and digital maternal health assistants. It also includes an English cervical cancer FAQ of 100 question-and-answer pairs, and an English benchmark for testing whether a system recognises the assumptions built into health questions. The benchmark covers maternal health, sexual and reproductive health, cervical cancer and neonatal health.
+The dataset provides structured pregnancy and maternal health information to support multilingual conversational AI, question answering, semantic understanding and digital maternal health assistants. It also includes an English cervical cancer FAQ of 100 question-and-answer pairs, 1,729 multi-turn Shona–English and English health conversations with a train/val/test split, and an English benchmark for testing whether a system recognises the assumptions built into health questions. The benchmark covers maternal health, sexual and reproductive health, cervical cancer and neonatal health.
 
 | | |
 |---|---|
 | **Dataset format** | JSON and JSONL |
-| **License** | [Apache License 2.0](LICENSE) |
+| **License** | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) |
 | **Copyright** | © 2026 Dawa Health |
 | **Funding** | Grand Challenges Canada, UNICEF Femtech Ventures, and TogetHER for Health |
 | **Contact** | developers@dawa-health.com |
@@ -22,6 +22,7 @@ The dataset provides structured pregnancy and maternal health information to sup
 | Pregnancy information (JSONL) | `dawamom_<language>.jsonl` | The same content with one record per week (40 lines), one file per language |
 | Combined file | `combined_multilingual.jsonl` | All seven languages in a single JSONL file with one shared schema (280 lines) |
 | Cervical cancer FAQ | [`jsonl/cervical_cancer-faq.jsonl`](jsonl/cervical_cancer-faq.jsonl) | 100 English question-and-answer pairs on cervical cancer: 50 for the general public and 50 for health professionals |
+| Multi-turn conversations | [`multi-turn/`](multi-turn/README.md) | 1,729 multi-turn conversations (3 to 15 exchanges each) in Shona–English and English, with a train/val/test split |
 | Benchmark | [`benchmark/`](benchmark/README.md) | 821 assumptions from 657 questions on maternal health, SRH, cervical cancer and neonatal health, with veracity and assumption-type labels |
 
 ## Languages and authors
@@ -52,6 +53,37 @@ English terms inside the local-language text were kept on purpose, because speak
 | Language | English |
 
 Unlike the benchmark, the FAQ can be used as training data.
+
+## Multi-turn conversations
+
+The [`multi-turn/`](multi-turn/README.md) folder holds 1,729 multi-turn conversations (3 to 15 exchanges each) for fine-tuning a health information assistant for women and families who speak Shona, English, or a mix of both. The conversations cover pregnancy and birth, women's health, sexual and reproductive health (SRH), and children's health. The assistant they model is not a doctor and cannot examine anyone.
+
+| File | What it is | Use for training? |
+|---|---|---|
+| `dawamom_multiturn_threads.jsonl` | All 1,729 conversations, one per line | Source of truth |
+| `dawamom_train.jsonl` | 1,383 rows (80.0%) | Yes |
+| `dawamom_val.jsonl` | 173 rows (10.0%) | Validation only |
+| `dawamom_test.jsonl` | 173 rows (10.0%) | Final evaluation only |
+| `split_manifest.json` | `id` to `train` / `val` / `test`. This file defines the split. | n/a |
+| `make_split.py` | Builds the splits from the full file | n/a |
+
+| | |
+|---|---|
+| Language | 1,253 Shona–English mix (`sn-en`), 476 English (`en`) |
+| Exchanges per conversation | 3 to 15 |
+| Topics | 25, led by antenatal care, child illness, pregnancy discomforts, SRH screening and newborn |
+| Triage levels | `self_care`, `info_only`, `routine_clinic`, `same_day_clinic`, `emergency` |
+| Country | 1,406 `any`, 244 `ZW`, 79 `ZM` |
+
+**Row format.** Each row has an `id`, a `messages` list (one system prompt, then alternating `user` and `assistant` turns) and a `meta` object with topic, life stage, danger signs, triage path, remedies, country, authoring and review status. Use the same system prompt at inference and compute loss on assistant turns only. Assistant turns use Markdown.
+
+**Split.** Whole groups of conversations that share a seed id are assigned to the same split, so there is no seed overlap between train, val and test. The split is stratified on opener source, language and triage level. The manifest defines the split: when adding rows, assign only the new ones and leave existing assignments unchanged. Do not edit the split files by hand.
+
+**Review status.** Most conversations are simulated from real questions, not recorded dialogues, so results on this data are not performance with real users. Only 22 conversations are clinician reviewed, even though `status` is `final` on every row. 446 rows have an AI protocol check against Zambian national guidelines, which is not a clinician review. Rows on suicidal thoughts, postnatal depression, intimate partner violence and sexual assault should be read in full before use.
+
+**Scope.** The multi-turn data covers Shona and English only, with no Ndebele, Bemba, Nyanja, Tonga or Lozi. 79 rows depend on Zambian services and 244 on Zimbabwean ones. See the [multi-turn README](multi-turn/README.md) for the full field reference, split balance and known imbalances.
+
+**Source data.** 964 conversations open with a lightly cleaned transcription from [dawahealth/Zambezi_ECHO_v1](https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1) (DOI: 10.57967/hf/12316), a gated Shona–English speech dataset published by Dawa Health. Confirm that the licence and gated-access terms of that dataset are compatible with this release before redistributing those rows.
 
 ## Benchmark
 
@@ -127,6 +159,20 @@ Text fields contain source markers of the form `[cite: N]`, which point to passa
 
 `audience` is `layman` for questions a member of the public might ask and `medical_professional` for clinical and programme questions.
 
+**Multi-turn conversations.** One conversation per line:
+
+```json
+{
+  "id": "sft_mt_a01",
+  "messages": [
+    {"role": "system", "content": "..."},
+    {"role": "user", "content": "..."},
+    {"role": "assistant", "content": "..."}
+  ],
+  "meta": { "...": "..." }
+}
+```
+
 ## Loading
 
 ```python
@@ -149,6 +195,19 @@ with open("jsonl/cervical_cancer-faq.jsonl", encoding="utf-8") as f:
 public_faq = [r for r in faq if r["audience"] == "layman"]
 ```
 
+Multi-turn conversations with the Hugging Face `datasets` library:
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("json", data_files={
+    "train": "multi-turn/dawamom_train.jsonl",
+    "validation": "multi-turn/dawamom_val.jsonl",
+    "test": "multi-turn/dawamom_test.jsonl",
+})
+train = ds["train"].select_columns(["messages"])
+```
+
 ## Intended use
 
 This dataset is for research and for developing and evaluating NLP systems. It is not medical advice and should not be used to make decisions about an individual's care.
@@ -158,8 +217,9 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 - **Scope.** The pregnancy information covers the 40 weeks of pregnancy only. It is not a complete maternal or SRH health reference.
 - **Topic gaps.** Not every locally important topic is covered in every language. For example, malaria prevention, HIV testing and preeclampsia were not found in the Bemba set.
 - **Parallel, not identical.** Each language set was written by its own authors, so content and wording differ between languages. The sets are not sentence-aligned translations, and some figures differ between languages for the same week.
-- **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. Only the cervical cancer FAQ and the benchmark are in question form, and both are English only.
+- **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. The cervical cancer FAQ and the benchmark are English only. The multi-turn conversations cover Shona–English and English only.
 - **Cervical cancer FAQ.** The answers are short summaries. Figures and guideline references in them, such as incidence statistics and screening intervals, reflect the sources available when they were written and may be out of date. Check them against current national guidelines before relying on them.
+- **Multi-turn conversations.** Most are simulated rather than recorded, and only a small share are clinician reviewed. Do not read results on them as performance with real users. See the [multi-turn README](multi-turn/README.md).
 - **Benchmark language.** The benchmark is English only and written for the Zambian care context.
 - **Expert authorship is not model validation.** A model trained on this data can still produce incorrect or unsafe health information. Its outputs need their own clinical and native-speaker review.
 
@@ -187,23 +247,23 @@ Those adapters were also trained on cervical cancer FAQs, and on material that i
 
 Copyright 2026 Dawa Health.
 
-The dataset, the benchmark and any code in this repository are licensed under the [Apache License, Version 2.0](LICENSE). You may use, modify and redistribute them, including commercially, provided you keep the copyright and license notices and state any changes you make.
+This work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the dataset and the benchmark for any purpose, including commercially, provided you give appropriate credit, link to the license, and indicate if changes were made. See the [LICENSE](LICENSE) file for the full text.
 
 ## Contributing
 
-Corrections and additions are welcome, especially from first-language speakers and clinicians. Open an issue or pull request on this repository, or email developers@dawa-health.com. Contributions are accepted under the same Apache 2.0 license. Only contribute material you have the right to share, and never include personal or patient information.
+Corrections and additions are welcome, especially from first-language speakers and clinicians. Open an issue or pull request on this repository, or email developers@dawa-health.com. Contributions are accepted under the same CC BY 4.0 license. Only contribute material you have the right to share, and never include personal or patient information.
 
 ## Citation
 
-Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health Dataset* [Data set]. Dawa Health. Apache License 2.0.
+Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health Dataset* [Data set]. Dawa Health. CC BY 4.0.
 
 ```bibtex
 @dataset{zambezi_nlu_2026,
-  author    = {Munzwa, Tafadzwa K. and others},
+  author    = {Munzwa, T. K. and others},
   title     = {Zambezi NLU: Multilingual Maternal & SRH Health Dataset},
   year      = {2026},
   publisher = {Dawa Health},
-  license   = {Apache-2.0},
+  license   = {CC-BY-4.0},
   note      = {Multilingual maternal health dataset covering seven African languages}
 }
 ```

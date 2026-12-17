@@ -4,7 +4,7 @@
 
 It covers seven languages: English, Shona, Ndebele, Nyanja, Tonga, Bemba and Lozi.
 
-The dataset provides structured pregnancy and maternal health information to support multilingual conversational AI, question answering, semantic understanding and digital maternal health assistants. It also includes an English cervical cancer FAQ of 100 question-and-answer pairs, 1,729 multi-turn Shona–English and English health conversations with a train/val/test split, and an English benchmark for testing whether a system recognises the assumptions built into health questions. The benchmark covers maternal health, sexual and reproductive health, cervical cancer and neonatal health.
+The dataset provides structured pregnancy and maternal health information to support multilingual conversational AI, question answering, semantic understanding and digital maternal health assistants. It also includes an English cervical cancer FAQ of 100 question-and-answer pairs, 1,729 multi-turn Shona–English and English health conversations with a train/val/test split, a QnA folder of 2,118 single-exchange question-and-answer rows in all seven languages (1,865 train and 253 validation) with revised multi-turn validation and test files, and an English benchmark for testing whether a system recognises the assumptions built into health questions. The benchmark covers maternal health, sexual and reproductive health, cervical cancer and neonatal health.
 
 | | |
 |---|---|
@@ -23,6 +23,7 @@ The dataset provides structured pregnancy and maternal health information to sup
 | Combined file | `combined_multilingual.jsonl` | All seven languages in a single JSONL file with one shared schema (280 lines) |
 | Cervical cancer FAQ | [`jsonl/cervical_cancer-faq.jsonl`](jsonl/cervical_cancer-faq.jsonl) | 100 English question-and-answer pairs on cervical cancer: 50 for the general public and 50 for health professionals |
 | Multi-turn conversations | [`multi-turn/`](multi-turn/README.md) | 1,729 multi-turn conversations (3 to 15 exchanges each) in Shona–English and English, with a train/val/test split |
+| QnA | [`QnA/`](QnA/) | 1,865 train and 253 validation single-exchange rows in seven languages, plus revised multi-turn validation and test files (173 conversations each) |
 | Benchmark | [`benchmark/`](benchmark/README.md) | 821 assumptions from 657 questions on maternal health, SRH, cervical cancer and neonatal health, with veracity and assumption-type labels |
 
 ## Languages and authors
@@ -81,9 +82,75 @@ The [`multi-turn/`](multi-turn/README.md) folder holds 1,729 multi-turn conversa
 
 **Review status.** Most conversations are simulated from real questions, not recorded dialogues, so results on this data are not performance with real users. Only 22 conversations are clinician reviewed, even though `status` is `final` on every row. 446 rows have an AI protocol check against Zambian national guidelines, which is not a clinician review. Rows on suicidal thoughts, postnatal depression, intimate partner violence and sexual assault should be read in full before use.
 
-**Scope.** The multi-turn data covers Shona and English only, with no Ndebele, Bemba, Nyanja, Tonga or Lozi. 79 rows depend on Zambian services and 244 on Zimbabwean ones. See the [multi-turn README](multi-turn/README.md) for the full field reference, split balance and known imbalances.
+**Scope.** The multi-turn data covers Shona and English only, with no Ndebele, Bemba, Nyanja, Tonga or Lozi. 79 rows depend on Zambian services and 244 on Zimbabwean ones. The single-exchange rows in the [QnA](#qna) folder cover all seven languages. See the [multi-turn README](multi-turn/README.md) for the full field reference, split balance and known imbalances.
 
 **Source data.** 964 conversations open with a lightly cleaned transcription from [dawahealth/Zambezi_ECHO_v1](https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1) (DOI: 10.57967/hf/12316), a gated Shona–English speech dataset published by Dawa Health. Confirm that the licence and gated-access terms of that dataset are compatible with this release before redistributing those rows.
+
+## QnA
+
+The [`QnA/`](QnA/) folder holds single-exchange question-and-answer rows for fine-tuning, in all seven languages, and revised versions of the multi-turn validation and test sets.
+
+| File | Rows | What it is |
+|---|---|---|
+| `train_revised_expanded.jsonl` | 1,865 | Single-exchange training rows |
+| `val_single_turn.jsonl` | 253 | Single-exchange validation rows |
+| `val_multi_turn.txt` | 173 | Multi-turn validation conversations |
+| `test_multi_turn.txt` | 173 | Multi-turn test conversations |
+| `train_multi_turn.txt` | 0 | Empty (one line break) |
+
+The two multi-turn `.txt` files are JSON Lines despite the extension. There is no single-turn test file.
+
+### Single-exchange rows
+
+Each row is one user question and one assistant answer, with the same system prompt in every row:
+
+> You are a maternal health assistant. Answer in the same language and mixing of languages the person uses. Give clear, supportive guidance, and tell the person to go to a clinic or hospital right away if there are danger signs.
+
+The `lang` field uses `english`, `shona`, `ndebele`, `chinyanja`, `tonga`, `bemba` and `lozi`. `chinyanja` is the Nyanja set.
+
+| Language | Train | Validation |
+|---|---|---|
+| English | 1,067 | 132 |
+| Lozi | 181 | 25 |
+| Bemba | 169 | 25 |
+| Nyanja (`chinyanja`) | 165 | 24 |
+| Ndebele | 99 | 16 |
+| Tonga | 96 | 17 |
+| Shona | 88 | 14 |
+| Total | 1,865 | 253 |
+
+The `source` field says where a row came from.
+
+| source | Train | Validation | Languages | Row ids |
+|---|---|---|---|---|
+| `week_qa` | 586 | 102 | All seven | `<language>-w<week>-<part>`, where the part is overview, description, baby, body, tips, planning or avoid (one row has `iron`) |
+| `guides` | 329 | 40 | Bemba, Nyanja, Lozi, English | `cervical-<language>-<n>` |
+| `drafts` | 756 | 84 | English | Start with the name of a source document (see below) |
+| `conversations` | 146 | 27 | 137 English, 4 Shona, 3 Nyanja, 2 Bemba in train; 26 English, 1 Nyanja in validation | `row<n>` |
+| `added_for_review` | 48 | 0 | English | `added-<type>-<nn>` |
+
+The `drafts` row ids start with a document name, kept as written in the ids. In the training file the counts are CaCx screening guideline (160), Obs and Gyn (153), DHS Data (123), FINAL (96), Zambia STIs Treatment Guidelin (85), OB protocols and guidelines v1 (76), OBGY Guidelines and Protocols_ (59) and Essential (4). Twenty-nine training rows have ids ending in `-dup<n>`, which are variants of another row.
+
+The `conversations` rows are de-identified user conversations. They are part of the training file (146 rows) and the validation file (27 rows).
+
+The 48 `added_for_review` rows are English and split by type: nuance (9), danger (9), missing_info (8), myth (8), no_diagnosis (8) and third_person (6).
+
+Answers are a median of 364 words in train (maximum 725) and 463 words in validation (maximum 637). 1,206 of the 1,865 training answers contain Markdown bold.
+
+### Multi-turn validation and test files
+
+`val_multi_turn.txt` and `test_multi_turn.txt` each hold 173 conversations of 3 to 15 exchanges. In validation, 126 conversations are labelled `shona` (Shona–English mix) and 47 `english`. In test, 125 are `shona` and 48 `english`. Every row has `source` set to `dawamom`.
+
+The row ids are the same ids that are in `multi-turn/dawamom_val.jsonl` and `multi-turn/dawamom_test.jsonl`, and the system and user turns are identical. Every assistant turn is different: all 1,307 in validation and all 1,289 in test were rewritten. Rows use `row_id` where the multi-turn folder uses `id`, and they have no `meta` object. Say which version you evaluated on when you report results.
+
+### Known issues in the QnA folder
+
+- Three ids appear in both `train_revised_expanded.jsonl` and `val_single_turn.jsonl` with different text: `CaCx screening guideline-0014-q1`, `CaCx screening guideline-0011-q1` and `CaCx screening guideline-0015-q3`. No question or answer text is identical between the two files, but the 0015-q3 pair is a close paraphrase (HIV and treated cervical changes, follow-up).
+- Eleven questions occur more than once in the training file.
+- Of the 87 language-and-week combinations in the validation `week_qa` rows, 77 also have training rows from the same language and week.
+- Rows carry no review status field. The multi-turn folder has one.
+- `drafts` rows were written from the documents named in their ids. Confirm that those documents' terms allow redistribution before reusing the rows.
+- `train_multi_turn.txt` is empty, so there is no revised multi-turn training file.
 
 ## Benchmark
 
@@ -173,6 +240,23 @@ Text fields contain source markers of the form `[cite: N]`, which point to passa
 }
 ```
 
+QnA single-exchange rows are one per line, with a `row_id`, a `source` and a `lang` beside `messages`:
+
+```json
+{
+  "messages": [
+    {"role": "system", "content": "..."},
+    {"role": "user", "content": "..."},
+    {"role": "assistant", "content": "..."}
+  ],
+  "source": "guides",
+  "lang": "bemba",
+  "row_id": "cervical-bemba-1"
+}
+```
+
+The QnA multi-turn files use the same keys, with more than one user and assistant turn in `messages`.
+
 ## Loading
 
 ```python
@@ -208,6 +292,27 @@ ds = load_dataset("json", data_files={
 train = ds["train"].select_columns(["messages"])
 ```
 
+QnA single-exchange rows, filtered to one language:
+
+```python
+from datasets import load_dataset
+
+qna = load_dataset("json", data_files={
+    "train": "QnA/train_revised_expanded.jsonl",
+    "validation": "QnA/val_single_turn.jsonl",
+})
+bemba_train = qna["train"].filter(lambda r: r["lang"] == "bemba")
+```
+
+The QnA multi-turn files have a `.txt` extension, so read them as JSON Lines:
+
+```python
+import json
+
+with open("QnA/val_multi_turn.txt", encoding="utf-8") as f:
+    qna_val_multi = [json.loads(line) for line in f if line.strip()]
+```
+
 ## Intended use
 
 This dataset is for research and for developing and evaluating NLP systems. It is not medical advice and should not be used to make decisions about an individual's care.
@@ -217,9 +322,10 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 - **Scope.** The pregnancy information covers the 40 weeks of pregnancy only. It is not a complete maternal or SRH health reference.
 - **Topic gaps.** Not every locally important topic is covered in every language. For example, malaria prevention, HIV testing and preeclampsia were not found in the Bemba set.
 - **Parallel, not identical.** Each language set was written by its own authors, so content and wording differ between languages. The sets are not sentence-aligned translations, and some figures differ between languages for the same week.
-- **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. The cervical cancer FAQ and the benchmark are English only. The multi-turn conversations cover Shona–English and English only.
+- **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. The cervical cancer FAQ and the benchmark are English only. The multi-turn conversations cover Shona–English and English only. The QnA folder has single-exchange rows in all seven languages, but English makes up 1,067 of its 1,865 training rows, and the `drafts` and `added_for_review` rows are English only.
 - **Cervical cancer FAQ.** The answers are short summaries. Figures and guideline references in them, such as incidence statistics and screening intervals, reflect the sources available when they were written and may be out of date. Check them against current national guidelines before relying on them.
 - **Multi-turn conversations.** Most are simulated rather than recorded, and only a small share are clinician reviewed. Do not read results on them as performance with real users. See the [multi-turn README](multi-turn/README.md).
+- **QnA folder.** Rows have no review status field, and the validation and test multi-turn files hold rewritten assistant turns that differ from the multi-turn folder. See [QnA](#qna) for the known issues.
 - **Benchmark language.** The benchmark is English only and written for the Zambian care context.
 - **Expert authorship is not model validation.** A model trained on this data can still produce incorrect or unsafe health information. Its outputs need their own clinical and native-speaker review.
 
@@ -241,7 +347,7 @@ The pregnancy information was used to train Dawa Health's MedGemma maternal heal
 - [dawahealth/medgemma-maternal-lora](https://huggingface.co/dawahealth/medgemma-maternal-lora) (v1)
 - [dawahealth/medgemma-maternal-lora-v2](https://huggingface.co/dawahealth/medgemma-maternal-lora-v2) (v2)
 
-Those adapters were also trained on cervical cancer FAQs, and on material that is not part of this dataset and is not open source: question-and-answer pairs drawn from documents, a contraception question-and-answer set, and de-identified user conversations.
+Those adapters were also trained on cervical cancer FAQs, on question-and-answer pairs drawn from documents and on de-identified user conversations (both in the [QnA](#qna) folder), and on a contraception question-and-answer set that is not part of this dataset and is not open source.
 
 ## License
 

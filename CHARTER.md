@@ -96,7 +96,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 10. License and contributions
 
-The project is licensed under the [Apache License, Version 2.0](LICENSE). Copyright is held by Dawa Health. Contributions are accepted under the same license, and contributors confirm they have the right to share what they submit.
+The project is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). Copyright is held by Dawa Health. Contributions are accepted under the same license, and contributors confirm they have the right to share what they submit.
 
 ## 11. Code of Conduct
 

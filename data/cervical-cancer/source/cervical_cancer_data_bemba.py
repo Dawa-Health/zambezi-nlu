@@ -48,7 +48,7 @@ cervical_cancer_data_bemba = (
 "*Question 10:*\n"
 "-  Bushe kuti nacingilila kansa (Cervical cancer)?\n"
 '''Answer    
-    - Ee, kansa ya ku cervix kuti yacingililwa. Inshila iisuma iya kucicingililamo ni ukupitila mu kucingililwa kwa kubalilapo (vaccination ya HPV) no kucingililwa kwa bubili (ukupimisha kwa lyonse ukwa pamo nga Pap Smear nelyo VIA ku kusanga no kundapa amaselo ilyo tayalasanguka kansa). \n\n'''
+    - Ee, kansa ya ku cervix kuti yacingililwa. Inshila iisuma iya kucicingililamo ni ukupitila mu kucingililwa kwa kubalilapo (vaccination ya HPV) no kucingililwa kwa bubili (ukupimisha kwa lyonse ukwa pamo nga Pap Smear nelyo VIA ku kusanga no kundapa amaselo ilyo tayalasanguka kansa). \n\n''',
 
 "*Question 11:*\n"
 "-  Bushe umuti (vaccine) wa HPV ninshi?\n"

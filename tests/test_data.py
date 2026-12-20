@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-JSON_FILES = sorted(ROOT.glob("json/**/*.json"))
+JSON_FILES = sorted(p for p in ROOT.rglob("*.json") if ".git" not in p.parts)
 JSONL_FILES = sorted(p for p in ROOT.rglob("*.jsonl") if ".git" not in p.parts)
 
 
@@ -30,10 +30,10 @@ def test_jsonl_parses(path):
 @pytest.mark.parametrize(
     ("path", "variable"),
     [
-        ("QnA/cervical_cancer_data.py", "cervical_cancer_data"),
-        ("QnA/cervical_cancer_data_bemba.py", "cervical_cancer_data_bemba"),
-        ("QnA/cervical_cancer_data_chinyanja.py", "cervical_cancer_data_chinyanja"),
-        ("QnA/cervical_cancer_data_lozi.py", "cervical_cancer_data_lozi"),
+        ("data/cervical-cancer/source/cervical_cancer_data.py", "cervical_cancer_data"),
+        ("data/cervical-cancer/source/cervical_cancer_data_bemba.py", "cervical_cancer_data_bemba"),
+        ("data/cervical-cancer/source/cervical_cancer_data_chinyanja.py", "cervical_cancer_data_chinyanja"),
+        ("data/cervical-cancer/source/cervical_cancer_data_lozi.py", "cervical_cancer_data_lozi"),
     ],
 )
 def test_cervical_cancer_faq_is_assigned_once(path, variable):

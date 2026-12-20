@@ -17,9 +17,9 @@ Zambezi NLU exists to make accurate maternal and sexual and reproductive health 
 
 **In scope**
 
-- Week-by-week pregnancy information in the seven languages (`json/`, `jsonl/`).
+- Week-by-week pregnancy information in the seven languages (`data/pregnancy/`).
 - The English cervical cancer FAQ.
-- The Zambezi NLU Benchmark (`benchmark/`).
+- The Zambezi NLU Benchmark (`data/benchmarks/`).
 - Documentation, validation tests and scripts that support the data.
 - New languages, new maternal and SRH topics, and corrections to existing content.
 

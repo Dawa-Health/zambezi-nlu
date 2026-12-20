@@ -67,8 +67,8 @@ Nobody commits directly to `main`. All changes go through a pull request.
 
 ## Editing the data
 
-- **The JSON files in `json/` are the source.** Make content changes there first.
-- **Keep the JSONL files in step.** Update the matching record in the per-language JSONL file and in the combined file in the same pull request. The tests fail if they differ from the JSON source.
+- **The JSON files in `data/pregnancy/json/` are the source.** Make content changes there first.
+- **Keep the JSONL files in `data/pregnancy/jsonl/` in step.** Update the matching record in the per-language JSONL file and in the combined file in the same pull request. The tests fail if they differ from the JSON source.
 - **Keep the structure.** Do not rename, add, remove or move fields unless the pull request is specifically about the format and has an agreed issue.
 - **One record per line** in JSONL files, UTF-8, no trailing commas, no blank lines.
 - **Use `null` for a missing value.** Do not write placeholder text such as "Not provided".
@@ -82,7 +82,7 @@ Open an issue first. The proposal should name the authors and the first-language
 
 ### Changing the benchmark
 
-Changes to benchmark records change results, so they need an issue and are released as a new version. See the [benchmark README](benchmark/README.md).
+Changes to benchmark records change results, so they need an issue and are released as a new version. See the [benchmark README](data/benchmarks/README.md).
 
 ## Review and approval
 

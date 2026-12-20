@@ -16,6 +16,6 @@ Suggested credit:
   https://github.com/Dawa-Health/zambezi-nlu
 
 The authors of each language set and the benchmark annotators are
-listed in README.md and benchmark/README.md.
+listed in README.md and data/benchmarks/README.md.
 
 Contact: developers@dawa-health.com

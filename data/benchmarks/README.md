@@ -2,7 +2,7 @@
 
 A benchmark of 821 assumptions drawn from 657 maternal, sexual and reproductive health questions, written for the Zambian care context. Each record pairs a question with one assumption the question carries, a label saying whether that assumption is true, and a label for the kind of assumption it is.
 
-It is part of [Zambezi NLU](../README.md), developed by Dawa Health.
+It is part of [Zambezi NLU](../../README.md), developed by Dawa Health.
 
 **File:** `zambezi_nlu_benchmark.jsonl` (UTF-8, one JSON object per line)
 **Language:** English, in plain patient-style wording

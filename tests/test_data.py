@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-JSON_FILES = sorted(ROOT.glob("json/**/*.json"))
+JSON_FILES = sorted(p for p in ROOT.rglob("*.json") if ".git" not in p.parts)
 JSONL_FILES = sorted(p for p in ROOT.rglob("*.jsonl") if ".git" not in p.parts)
 
 

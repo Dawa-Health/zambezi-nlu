@@ -1,3 +1,4 @@
+import ast
 import json
 from pathlib import Path
 
@@ -24,3 +25,26 @@ def test_jsonl_parses(path):
     for n, line in enumerate(lines, 1):
         assert line.strip(), f"blank line {n}"
         assert isinstance(json.loads(line), dict), f"line {n} is not an object"
+
+
+@pytest.mark.parametrize(
+    ("path", "variable"),
+    [
+        ("data/cervical-cancer/source/cervical_cancer_data.py", "cervical_cancer_data"),
+        ("data/cervical-cancer/source/cervical_cancer_data_bemba.py", "cervical_cancer_data_bemba"),
+        ("data/cervical-cancer/source/cervical_cancer_data_chinyanja.py", "cervical_cancer_data_chinyanja"),
+        ("data/cervical-cancer/source/cervical_cancer_data_lozi.py", "cervical_cancer_data_lozi"),
+    ],
+)
+def test_cervical_cancer_faq_is_assigned_once(path, variable):
+    tree = ast.parse((ROOT / path).read_text(encoding="utf-8"))
+    assignments = [
+        node
+        for node in tree.body
+        if isinstance(node, ast.Assign)
+        and any(
+            isinstance(target, ast.Name) and target.id == variable
+            for target in node.targets
+        )
+    ]
+    assert len(assignments) == 1

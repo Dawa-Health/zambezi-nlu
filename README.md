@@ -204,18 +204,20 @@ A field is `null` where the source has no value, for example length and weight i
 | `week` | `vhiki` | `iviki` | `sabata` | `sunda` |
 | `baby_development` | `kukura_kwemwana` | `ukukhula_komntwana` | `kukula_kwa_mwana` | `kuhula_kwa_mbututu` |
 | `length` | `urefu` | `ubude` | `utali` | `butelele` |
-| `weight` | `uremu` | `isisindo` | `kulemera` / `ulemera` | `buima` |
+| `weight` | `uremu` | `isisindo` | `ulemera` | `buima` |
 | `summary` | `pfupiso` | `isifingqo` | `pfupiso` | `pfupiso` |
 | `maternal_changes` | `shanduko_kuna_amai` | `untshintsho_kuma` | `zosintha_kwa_mayi` | `linchincheho_kwa_mahe` |
 | `body_changes` | `kushanduka_kwemuviri` | `untshintsho_emzimbeni` | `zosintha_za_thupi` | `linchincheho_za_mubili` |
 | `tips` | `zvingabatsire` | `izixwayiso` | `malangizo` | `mikwa_yakumbweshafaza` |
 | `plan` | `zvekuronga_pavhiki` | `okuhlelelwe_iviki` | `zakukonzekera` | `zakuitukiseza_sunda_ye` |
 
-Three per-language files also differ in nesting; see Limitations. Use the combined file if you need one schema across languages.
+All seven per-language files use the same nesting as the combined file; only the field names differ. Use the combined file if you need one schema across languages.
 
 The JSONL records do not carry the dataset name, authors or license. Those apply to every record and are given in this README and in the JSON files.
 
-Text fields contain source markers of the form `[cite: N]`, which point to passages in the authors' source documents. Strip them before training or display if they are not wanted.
+In the English, Bemba and Tonga files, text fields contain source markers of the form `[cite: N]`, which point to passages in the authors' source documents. Strip them before training or display if they are not wanted. The Shona, Ndebele, Nyanja and Lozi files have no markers.
+
+In the six translated sets, `length` and `weight` are short metric values such as `"13.5cm"` or `"0.07kg"`, taken from the English figures for that week. They are filled only where that week's text in the language gives a size. The English file keeps the source wording in these fields.
 
 **Cervical cancer FAQ.** One record per question-and-answer pair:
 
@@ -325,7 +327,7 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 
 - **Scope.** The pregnancy information covers the 40 weeks of pregnancy only. It is not a complete maternal or SRH health reference.
 - **Topic gaps.** Not every locally important topic is covered in every language. For example, malaria prevention, HIV testing and preeclampsia were not found in the Bemba set.
-- **Parallel, not identical.** Each language set was written by its own authors, so content and wording differ between languages. The sets are not sentence-aligned translations, and some figures differ between languages for the same week.
+- **Parallel, not identical.** Each language set was written by its own authors, so content and wording differ between languages. The sets are not sentence-aligned translations. The `length` and `weight` fields use the same figures in every language, but the text may give a figure in other units or as a range.
 - **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. The cervical cancer FAQ and the benchmark are English only. The multi-turn conversations cover Shona–English and English only. The QnA folder has single-exchange rows in all seven languages, but English makes up 1,067 of its 1,865 training rows, and the `drafts` and `added_for_review` rows are English only.
 - **Cervical cancer FAQ.** The answers are short summaries. Figures and guideline references in them, such as incidence statistics and screening intervals, reflect the sources available when they were written and may be out of date. Check them against current national guidelines before relying on them.
 - **Multi-turn conversations.** Most are simulated rather than recorded, and only a small share are clinician reviewed. Do not read results on them as performance with real users. See the [multi-turn README](data/conversations/multiturn/README.md).
@@ -335,14 +337,21 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 
 ### Known issues in the current files
 
-The JSONL files reproduce the source text exactly, so the following are present in both the JSON and JSONL files. The combined file fixes the structural differences but not the content.
+In December 2026 the six translated sets were checked against the translators' source documents. Shona, Ndebele, Nyanja and Lozi were rebuilt from those documents, so their files now hold the full source text. Tonga and Bemba were corrected in place. The following points remain.
 
-- **Lozi: text in other languages.** Some fields in weeks 30, 32, 33, 36 and 38 are in Ndebele, and the maternal fields for week 37 are in Nyanja. In the combined file these records are still labelled `Lozi`.
-- **Lozi: nesting and values.** From week 13 the body changes, tips and plan fields sit inside the baby development object instead of a separate maternal changes object. Week 17 has a weight ("0.5kgs") in the length field, and the week 14 weight ("0.5kgs") is too high.
-- **Tonga: values.** The week 23 baby summary is a placeholder ("Not provided in the document for this week."). The weights for weeks 17 ("11kg") and 22 ("4kg") are too high, and several lengths have no unit.
-- **Nyanja: field name.** The baby's weight is `kulemera` in weeks 1 to 10 and `ulemera` in weeks 11 to 40.
-- **Ndebele: nesting.** Tips and plan sit at the top level of each weekly entry, not inside the maternal changes object.
-- **Formatting.** Length and weight are free text and are not in a consistent unit or style across languages. A few fractions appear as garbled characters (Bemba, weeks 31 to 35) or as math markup (Tonga).
+- **Baby size in weeks 6 to 8.** The English app text that the translators worked from gives the baby's length as 19.05 mm in week 6, 2.54 cm in week 7 and a little over 2.54 cm in week 8. These are too large, and every translation copied them. All seven sets and the question-answering rows now give about 5 mm, 1.3 cm and 1.6 cm. The translators' documents still have the old figures.
+- **Translated from English.** Some fields are empty in the source documents and were filled with translations of the English text:
+  - Lozi: weeks 17 and 37 tips and one phrase in week 29, confirmed by a Lozi speaker.
+  - Shona: week 37 tips.
+  - Nyanja: week 1 plan, worded like the Nyanja week 2 plan.
+  - Tonga: weeks 4 and 17 plan, week 23 baby summary, week 30 tips.
+  - Bemba: week 30 tips and plan. The first sentence of the plan comes from the Bemba source.
+
+  All but the Lozi text still need review by first-language speakers. None of this text has `[cite: N]` markers.
+- **Empty fields.** The Shona baby summary is `null` in weeks 1 and 2, because the source has none. Tonga week 23 has no baby length or weight.
+- **Tonga and Bemba are selections.** Like the English file, the Tonga and Bemba files hold sentences selected from their source documents, with `[cite: N]` markers. They leave out parts of the source, such as the opening paragraph of most weeks. The other four translated sets hold the full text, so their entries are longer.
+- **Source wording kept.** Text follows the source documents, including spelling mistakes, run-together sentences and English terms. In Tonga week 16 the source gives 13.5 cm and 0.07 kg as the size of the uterus; these are the baby's figures, and the `length` and `weight` fields use them as such.
+- **English fields.** English `length` and `weight` are free text with imperial and metric units, not the short metric values used in the other sets.
 
 ## Related models
 

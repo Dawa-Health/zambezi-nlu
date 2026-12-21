@@ -1,5 +1,5 @@
 {
-  "dataset": "NLP Maternal Health Dataset",
+  "dataset": "Zambezi NLU",
   "language": "Shona",
   "authors": [
     "Tinowimba Katsumbe",
@@ -14,12 +14,12 @@
       "kukura_kwemwana": {
         "urefu": null,
         "uremu": null,
-        "pfupiso": "Pama vhiki maviri ekutanga, mukadzi anenge asati azvitakura. [cite: 3] Panguva iyi mukadzi anoenda kumwedzi muviri uchigadzira zai raamai. [cite: 3]"
+        "pfupiso": null
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Zviratidzo zvakafanana neuyo anenge achiteera, zvinosanganisira: kubudisa ropa, kurwadza kwemazamo nemudumbu, mood swings, etc. [cite: 6]",
-        "zvingabatsire": "Zvakanaka kutarisa hupenyu hwenyu, nekuita shanduko dzingabatsire kuti muzoita mwana anenge aine utano hwakasimba. [cite: 8] Zvakakosha kuita exercise, kudya zvinovaka muviri, uye kutora folic acid nemamwe mavitamins. [cite: 10, 11, 12, 13] Munokurudzirwa kusashandisa doro, fodya, caffeine, uye zvinodhaka. [cite: 14, 15, 16, 17, 18, 19]",
-        "zvekuronga_pavhiki": "Rongai kudya zvinovaka muviri uye kutanga kurovedza muviri. [cite: 22, 23]"
+        "kushanduka_kwemuviri": "Pama vhiki maviri ekutanga, mukadzi anenge asati azvitakura. Panguva iyi mukadzi anoenda kumwedzi muviri uchigadzira zai raamai. Vana Chiremba vanoshandisa zuva rekutanga ramakapedzisira kuenda kumwedzi kuti vaone kuti nhumbu yava nemavhiki mangani. Zviratidzo zvakafanana neuyo anenge achiteera, zvinosanganisira: kubudisa ropa, kurwadza kwemazamo nemudumbu, mood swings, etc.",
+        "zvingabatsire": "Zvakanaka kutarisa hupenyu hwenyu, nekuita shanduko dzingabatsire kuti muzoita mwana anenge aine utano hwakasimba. Zvakakosha. Exercise-kurovedza / kusimbisa muviri. kudya zvinovaka muviri. folic acid. mavitamins anodiwa nemuviri wakazvitakura. Munokurudzirwa kusashandisa: doro nezvinodhaka. fodya. zvine caffeine. artificial sweeteners. recreational drugs.",
+        "zvekuronga_pavhiki": "kudya zvinovaka muviri. kurovedza / kusimbisa muviri."
       }
     },
     {
@@ -27,506 +27,506 @@
       "kukura_kwemwana": {
         "urefu": null,
         "uremu": null,
-        "pfupiso": "Muvhiki rechipiri hamusati mave nepamuvirizve, asi chibereko chinogadzirira kugamuchira zai rinenge rasangana nembeu yababa. [cite: 25] Zai rinogara maawa gumi neviri kusvika makumi maviri nemana parinoburitswa. [cite: 28] Kazhinji zai rimwe rinoburitswa, asi dzimwe nguva anogona kubuda ari maviri, zvozoita mapatya akasiyana. [cite: 30, 31]"
+        "pfupiso": null
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Zviratidzo zve ovulation zvinosanganisira kurwadza kwepasi peguvhu, kurwadza kwemazamu, kuita kadischarge, nekuwedzera kwe temperature yemuviri. [cite: 35, 36, 37, 38] Vamwe vanogona kubuditsa twuropa. [cite: 39]",
-        "zvingabatsire": "Zvakanaka kuti panguva ino muzvichengetedze sekunge mave nepamuviri, sezvo zvichitora nguva kuti muzive kana makabatira pamuviri. [cite: 41] Izvi zvinochengetedza utano hwenyu newemwana. [cite: 42]",
-        "zvekuronga_pavhiki": "Rongai kudya zvinovaka muviri uye kurovedza muviri. [cite: 44]"
+        "kushanduka_kwemuviri": "Muvhiki rechipiri hamusati mave nepamuvirizve, asi chibereko chinogadzirira kugamuchira zai rinenge rasangana nembeu yababa. Kana musina kusangana nababa zvese zvanga zvagadzirirwa zvinoraswa nenzira yekuterera, Zvamungade kuziva pakugadzirwa kwezai ramai neovulation. zai iri rinogara kwenguva pfupi; maawa gumi neviri kusvika makumi maviri nemana parinoburitswa. kazhinji rinoburitswa riri rimwe richizopa mwana umwe chete, asi dzimwe nguva anogona kubuda ari maviri. Kana ese ari maviri akasangana nembeu yababa panoita mapatya akasiana (non-identical/fraternal twins). Mapatya akafanana (identical twins) anobva pazai rimwe chete asi kashoma kuti zviitike. Kugadzirwa kwezai ramai kunogona kukanganiswa nekusuruwara kwakanyanya, urwere, nekusimbisa kana kuonda kwemuviri. Zvinoonekwa kana ovulation yaitika. Kurwadza kwepasi peguvhu. Kurwadza kwemazamu. Kuita kadischarge. Kuwedzera kwe temperature yemuviri. Vamwe vanogona kubuditsa twuropa zvakatisiane nekuterera.",
+        "zvingabatsire": "Zvakanaka kuti panguva ino muzvichengetedze sekunge mave nepamuviri sezvo zvichitora nguva kuti muzoziva kana makabatira pamuviri. Izvi zvinoita kuti muchengetedze utano hwenyu newemwana wamuchazoita.",
+        "zvekuronga_pavhiki": "kudya zvinovaka muviri. kurovedza / kusimbisa muviri."
       }
     },
     {
       "vhiki": 3,
       "kukura_kwemwana": {
-        "urefu": "0.48 mm [cite: 52]",
+        "urefu": "0.48mm",
         "uremu": null,
-        "pfupiso": "Panguva iyi mwana anenge achiri mudiki. [cite: 52] Zai rasangana nembeu rinoenda muchibereko. [cite: 46] Mberekero yemwana inotanga kugadzira hormone ye hCG inoshandiswa pa pregnancy test. [cite: 53] Inguva inotanga kugadzirirwa nhengo dzakakosha dzinosanganisira uropi, musana, moyo, nenzira yezvekudya. [cite: 54]"
+        "pfupiso": "Panguva iyi mwana anenge achiri mudiki, akareba 0.48 mm. Mberekero yemwana inotanga kugadzira hormone rinonzi hCG iro rinoshandiswa pakuongorora kuti munhu ane pamuviri here (pregnancy test). Inguva inotanga kugadzirirwa nhengo dzinosanganisira uropi, musana, moyo, nenzira yezvekudya."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Vakadzi vazhinji hapana shanduko yavanonzwa, asi vamwe vanonzwa kurwadziwa nemudumbu kana kubuda ropa zvishoma. [cite: 49] Tsvakai chiremba kana mukabudisa ropa zhinji kana kurwadziwa zvakanyanya. [cite: 50]",
-        "zvingabatsire": "Wanai nguva yekuzorora yakakwana uye nekudya chikafu chizere. [cite: 56] Shandisai nzira dzekuderedza kusuruwara nekuti hakuna kunakira amai nemwana. [cite: 56]",
-        "zvekuronga_pavhiki": "Kurovedza muviri kwakanaka panguva yekuzvitakura. [cite: 58] Chikafu chinovaka muviri, folic acid, nema vitamins zvakakosha pakukura kwemwana. [cite: 59] Dzivirirai kutora doro, zvinodhaka, fodya, caffeine, uye imwe mishonga. [cite: 63, 64, 65, 66, 67]"
+        "kushanduka_kwemuviri": "Inguva inotanga kugadzirwa mwana mudumbu raamai. Zai rasanga nembeu yababa rinoenda muchibereko, umo marinonogara rogadzira mwana. Zai renyu nembeu yababa zvinotakura ma chromosomes ayo anoratidza kuti mwana ndewerwudzi rupi, muviri wake, ruvara rwevhudzi nemaziso nezvimwe zvese zviripa muviri wemwana. Vakadzi vazhinji hapana shanduko yavanonzwa, asi vamwe vanonzwa kurwadziwa nemudumbu kana kubuda ropa zvishoma. Tsvakai chiremba kana mukabudisa ropa zhinji kana kurwadziwa zvakanyanya; zvinokwanisa kuratidza pamuviri pasiri muchibereko.",
+        "zvingabatsire": "Wanai nguva yekuzorora yakakwana uye nekudya chikafu chizere. Kusuruwara hakuna kunakira muviri waamai nemwana panguva yekuzvitakura, naizvozvo shandisai matano ekuderedza kusuruwara.",
+        "zvekuronga_pavhiki": "Kurovedza / kusimbisa muviri kwakanaka chose panguva yekuzvitakura; naizvozvo tsvakai ruzivo kubva kuna mazvikokota ezveutano. Chikafu chinovaka muviri, folic acid nema vitamins zvakakosha pakukura kwemwana nehutano hwakanaka panguva yekuzvitakura. Dzivirirai. kutora doro. zvinodhaka. imwe mishonga nekumwe kudya. caffeine. fodya."
       }
     },
     {
       "vhiki": 4,
       "kukura_kwemwana": {
-        "urefu": "1.98 mm [cite: 75]",
+        "urefu": "1.98mm",
         "uremu": null,
-        "pfupiso": "Mwana achiri mudiki. [cite: 75] Nhengo dzomuviri dzinogadzirwa muzvikamu zvakasiyana. [cite: 75] Chimwe chikamu chinogadzira uropi, ganda, vhudzi, nemazino; chimwe chogadzira moyo, mabhonzo, nhengo dzesikarudzi; uye chimwe chogadzira mapapu, chiropa, nerwatata. [cite: 76, 77] Makumbo nemaoko avekutanga kuumbika. [cite: 77] Mbereko (placenta) inotanga kugadzira mahormones anosanganisira hCG. [cite: 78]"
+        "pfupiso": "Mwana achiri mudiki, akareba zvekuita 1.98 mm. Nhengo dzomuviri dzinogadzirwa muzvikamu zvakasiyana siyana. Kune chikamu chinogadzira uropi, maziso, ganda, vhudzi, mazamo, mazino. Rimwe rinogadzira moyo, mabhonzo, nhengo dzesikarudzi. Imwe ichigadzira mapapu, matumbu, chiropa, rwatata ne thyroid. Makumbo nemaoko avekutanga kuumbika Mbereko (placenta) inotanga kugadzira mahormones anosanganisira hCG. Ropa rinotanga kuyerera mutsinga."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Unogona kutanga kunzwa kurwadza kwemazamo, musoro, musana, nekuda kurutsa. [cite: 72] Zvakakosha kuziva kuti shanduko zhinji idzi dzakafanana nezvaunonzwa kana uri kumwedzi. [cite: 72] Vamwe vanonzwa shanduko pakuravira nemunhuwi, kufufutirwa, uye kusaenda kuchimbudzi. [cite: 70]",
-        "zvingabatsire": "Kana usati watanga kurovedza muviri, tsvaka rubetsero kubva kuna chiremba. [cite: 80] Mavitamins ne folic acid akakoshera amai nemwana. [cite: 80] Cherechedza mishonga yaunotora, kunyanya yepfari, BP, nemamwe maARVs, nekuti inogona kukanganisa kuumbwa kwemwana. [cite: 81]",
-        "zvekuronga_pavhiki": "Kana usina kuenda kumwedzi, ongoroora kuti hauna pamuviri here ne pregnancy test. [cite: 84] Kana zvichiratidza kuti une pamuviri, shanyira chiremba kana nyamukuta. [cite: 85] Yave nguva yekutsvaga chiremba kana clinic yekuzoongororwa nhumbu. [cite: 86]"
+        "kushanduka_kwemuviri": "Pamavhiki 4-7 inguva yekuti vakadzi vazhinji vanosvika pakuziva kuti vava nepamuviri; vanotanga kunzwa shanduko dzakasiyana siyana dzemuviri. Vamwe vanonzwa shanduko pakuravira nemunhuwi, kufufutirwa, kurukutika/kupera simba, kusaenda kuchimbudzi, nemamood swings. Unotanga kunzwa kurwadza wemazamo, musoro, musana, nekuda kurutsa. Zvakakosha kuziva kuti shanduko zhinji yomuviri yakafanana nezvaunonzwa kana uri kumwedzi. Ukasaenda kumwedzi/kutevera zvakakosha kuenda kunoongororwa kuti hauna pamuviri here (pregnancy test).",
+        "zvingabatsire": "Kana usati watanga kurovedza/kusimbisa muviri, tsvaka rubetsero kubva kuna chiremba. Mavitamins ne folic acid akakoshera amai nemwana. Cherechedza mishonga yaunotora panguva yekuzvitakura; mishonga yepfari, yeBP, nemamwe maARVs anokanganisa kuumbwa kwemwana. Zvakakosha kunoona chiremba nekukasika kana uri kushandisa mishonga iyi.",
+        "zvekuronga_pavhiki": "Kana usina kenda kumwedzi/kutevera ongoroora kuti hauna pamuviri here (pregnancy test). Kana ikataridza kuti une pamuviri, shanyira chiremba kana nyamukuta uwane rubetsero. Inguvazve yekutarisa chiremba kana clinic yamungade kuti izove ichiongorora nhumbu yenyu."
       }
     },
     {
       "vhiki": 5,
       "kukura_kwemwana": {
-        "urefu": "3mm [cite: 95]",
+        "urefu": "3mm",
         "uremu": null,
-        "pfupiso": "Urefu hwemwana hunoyerwa kubva kumusoro kusvika kutsoka (CRL). [cite: 95] Mwoyo wake wakutanga kurova, uye nhengo dzinosanganisira maziso, nzeve nemabhonzo dzinenge dzatanga kugadzirwa. [cite: 95]"
+        "pfupiso": "Mwana achiri mudiki, akareba 3mm. Kutanga panguva iyi kusvika pavhiki makumi maviri, urefu hwemwana hunoyerwa kubva kumusoro kusvika kutsoka (crown-rump length, CRL) Mwoyo wake wakutanga kurova, uye dzimwe nhengo dzinosanganisira maziso, nzeve nemabhonzo dzinenge dzatanga kugadzirwa."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Mahormones anokonzera ma'mood swings.' [cite: 91] Unogona kuramba uchinzwa kupera simba nekurwadza kwemazamo. [cite: 91, 92] Kana kurwara kwemangwanani kwakanyanya zvekuti unogara uchirutsa, enda unoona chiremba. [cite: 93]",
-        "zvingabatsire": "Vanachiremba vanokurudzira kuwedzera uremu hwe 11.3-15.9 kg panguva yekuzvitakura. [cite: 97] Vane muviri mudiki vanotarisirwa kuwedzera ne 15.4 kg, uye avo vakasimba ne 9 kg. [cite: 98]",
-        "zvekuronga_pavhiki": "Inguva yekutanga kuenda kunonyoresa nekuongororwa kukiriniki. [cite: 88] Kana usati waenda, gadzirira kuita saizvozvo. [cite: 100]"
+        "kushanduka_kwemuviri": "Inguva yekutanga kuenda kunonyoresa nekuongororwa kukiriniki. Vazhinji vanotanga kunzwa kurwara kwemangwanani. Mahormones anotanga kukonzera mamood swings kubva mukufara kuenda mukusuwa pasina chikonzero. Dzimwe shanduko dzinosanganisira kurukutika/kupera simba, kurwadza kwemazamo nekurutsa kwakanyanya. Kana kurwara kwemangwanani kwakanyanya zvekuti unenge uchigara uchirutsa, enda unoona chiremba.",
+        "zvingabatsire": "Vana mazvikokota ehutano hwemadzimai (Obstetrician and Gynaecologist) vanokurudzira kuti mukadzi awedzere uremu hwe 11.3-15.9 kg panguva yekuzvitakura. Vane muviri mudiki vanotarisirwa kuwedzera ne 15.4 kg, avo vakasimba ne9 kg.",
+        "zvekuronga_pavhiki": "Kana usati waenda kukiriniki, gadzirira kuita saizvozvo."
       }
     },
     {
       "vhiki": 6,
       "kukura_kwemwana": {
-        "urefu": "19.05 mm [cite: 110]",
+        "urefu": "5mm",
         "uremu": null,
-        "pfupiso": "Mapapu, shaya, mhino, maoko, tsoka nepfungwa zvinenge zvatanga kugadzirwa. [cite: 111] Ongororo ne ultrasound scan inogona kuratidza kuti moyo wave kushanda. [cite: 111]"
+        "pfupiso": "Mwana areba zve 5 mm. Mapapu, shaya, mhino, maoko, tsoka nepfungwa zvinenge zvatanga kugadzirwa. Ongororo ne ultrasound scan inoratidza kuti moyo wavekushanda."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Vamwe vakadzi vanowedzera kusimba, vamwe vachidzikira. [cite: 106] Mazamu anotanga kurwadza, kuzvimba nekusviba kweminyatso. [cite: 106] Unotanga kunzwa chirungurira. [cite: 106] Vamwe vakadzi vanotanga kubuda ropa; kana ropa rikawanda kana kurwadziwa kukanyanya, unofanira kunoona chiremba. [cite: 107]",
-        "zvingabatsire": "Kana mavitamins achikunzwisa mudumbu, uye marwadzo akanyanya, enda unoona chiremba. [cite: 113]",
-        "zvekuronga_pavhiki": "Kuziva mhando yeropa rako nere murume wako kwakakosha. [cite: 115]"
+        "kushanduka_kwemuviri": "Panguva iyi unotanga kunzwa kuda kurutsa, shanduko pamazama nechirungurira, pakati pezvimwe. Vakadzi vazhinji vanotanga kunzwa kurwara kwamangwanani; shanduko yehwema, kunzwa kuda chikafu nekurutsa. Izvi zvinoramba zviripo kusvika pakati pemwedzi yekuzvitakura. Vamwe vakadzi vanoderedza kurwara uku nekudya chikafu chishoma, kudya tsangamidzi, kuregedza chikafu chinowedzera urwere. Vamwe vakadzi vanowedzera kusimba, vamwe vachidzikira muviri. Mazamu anotanga kurwadza, kuzvimba nekusviba kweminyatso. Unotanga kunzwa chirungurira. Vamwe vakadzi vanotanga kubuda ropa. Ropa rikawanda kana kurwadziwa nemudumbu kukanyanya unofanira kunoona chiremba. Inogona iriri nhumbu yavekuda kubva kana kuti isiri muchibereko.",
+        "zvingabatsire": "Vamwe vakadzi vanoti ma vitamins anovanzwisa mudumbu. Kana marwadzo akanyanya, enda unoona chiremba vakubetsere.",
+        "zvekuronga_pavhiki": "Kuziva mhando yeropa rako nere murume wako kwakakosha. Munhu wese anemhando imwe panomwe idzi: Type A. Type B. Type AB. Type O."
       }
     },
     {
       "vhiki": 7,
       "kukura_kwemwana": {
-        "urefu": "2.54cm [cite: 128]",
+        "urefu": "1.3cm",
         "uremu": null,
-        "pfupiso": "Nhengo dzese dzakakosha dzinenge dzatanga kugadzirwa mumuviri memwana. [cite: 122] Vhudzi, tsiye ne rurimi zvakutanga kugadzirwa. [cite: 128] Magokora nezviguwe zvetsoka zvave kuoneka. [cite: 128]"
+        "pfupiso": "Mwana areba zve 1.3cm. Vhudzi, tsiye ne rurimi zvakutanga kugadzirwa. Magokora nezviguwe zvetsoka zvave kuoneka."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Muviri unosangana neshanduko dzakasiyana, kusanganisira kusimba, asi vamwe vanogona kudzikira nekuda kwekurwara kwemangwanani. [cite: 125] Izvi zvinoitika kwechinguva. [cite: 126] Unotanga kuenda kuchimbuzi kakawanda. [cite: 123]",
-        "zvingabatsire": "Mazano ekuderedza kurwara kwamangwanani anosanganisira kudya chikafu chishoma nguva zhinji, kuwana kurara kwakakwana, uye kushandisa maremoni netsangamidzi. [cite: 130, 131, 132, 133] Usadya chikafu chine mhiripiri kana mafuta akanyanya. [cite: 135] Tora vitamin B6 (500mg) zuva nezuva. [cite: 136]",
-        "zvekuronga_pavhiki": "Kana usati wawana chiremba kana nyamukuta, inguva yekumutsvaka. [cite: 140] Kana kurwara kwamangwanani kwakanyanya, enda unoona chiremba. [cite: 141]"
+        "kushanduka_kwemuviri": "Nhengo dzese dzakakosha dzinenge dzatanga kugadzirwa mumuviri memwana. Inguva yekuenda kuchimbuzi kwakapfurikidza; zvichikonzerwa nehormone hCG ne itsvo zvinenge zvichiedza kubvisa tsvina mumuviri. Panguva yekuzvitakura muviri unosangana neshanduko dzakasiyana siyana, kusanganisira kusimba. Asi vamwe vanogono kudzikira muviri nenyaya yekurwarwa kwemangwanani. Izvi zvinoitika kwechinguva, panopera kurwarwa kwemanganani muviri unobvawatanga kusimba.",
+        "zvingabatsire": "Mazano anoderedza kurwadziwa kwamangwanani: Idya chikafu chishoma nguva zhinji. Wana kurara kwakakwana. Maremoni netsangamidzi zvinoderedza kunzwa kuda kurutsa. Usarega kudya uye usarara uchangopedza kudya. Usadya chikafu chinemhiripiri, maspices kana zvine mafuta akanyanya. Tora vitamin B6 (500mg) zuva nezuva. Tsvaga anokubikira panguva iyi. Tsvaka rubetsero kubva kuna chiremba.",
+        "zvekuronga_pavhiki": "Kana usati wawana chiremba kana nyamukuta anokubatsira, inguva yekumutsvaka. Vakadzi vazhinji vanonzwa urwere hwemanganani, zvichikonzerwa nema hormones anenge awanda mumuviri mavo. Kana urwere hwacho hwakanyanya zvekugara uchirutsa zvakanyanya, enda unoona chiremba. Kurutsa kwakanyanya panguva yekuzvitakura kunokonzera kushaya mvura mumuviri, kusada kudya nekubudisa weti shoma. Mapatya nepamuviri pemolar zvinokonzera kurutsa kwakanyanya panguva yekuzvitakura."
       }
     },
     {
       "vhiki": 8,
       "kukura_kwemwana": {
-        "urefu": "kudarika 2.54 cm [cite: 150]",
+        "urefu": "1.6cm",
         "uremu": null,
-        "pfupiso": "Nhengo dzake zhinji dzavepo uye dzichiri kuumbwa zvizere. [cite: 150] Mabhonzo, minwe, uye chiso zvirikuumbika. [cite: 150] Rudzi rwemwana runogona kuonekwa, asi nhengo dzesikarudzi dzichiri kugadzirwa. [cite: 151]"
+        "pfupiso": "Mwana akura zvekudarika 1.6 cm. Nhengo dzake zhinji dzavepo uye dzichiri kuumbwa zvizere; mabhonzo, minwe uye chiso zvirikuumbika. Rudzi rwemwana ( mukomana kana kuti musikana) runokwanisa kuonekwa asi nhengo dzesikarudzi dzichiri kugadzirwa."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Pave neshanduko zhinji mumuviri, kusanganisira kukura kwechibereko nekurwadza kwemazamu, kugadzirira kuzoyamwisa. [cite: 148] Zvimwe zviratidzo zvinosanganisira kupera simba, mood swings, kufufutirwa, uye kuwanda mate mumukanwa. [cite: 146]",
-        "zvingabatsire": "Vamwe vakadzi vanotanga kushanduka ganda nekubuda mapundu kumeso. [cite: 153] Kana pane mishonga yauri kushandisa, ona chiremba. [cite: 153]",
-        "zvekuronga_pavhiki": "Pakati pemavhiki 8-12, inguva yekuenda kunonyoresa kukiriniki. [cite: 155] Chiremba achakubvunza nezveutano hwenyu, kusanganisira zuva rekupedzisira kuenda kumwedzi, zvirwere, uye mishonga yamuri kutora. [cite: 155, 156, 157, 161] Unotarisira kuongororwa muviri, kuitwa Pap smear, uye ultrasound scan. [cite: 164]"
+        "kushanduka_kwemuviri": "Inguva yekurwara kwamanganani, uye mwana anenge achikura. Pamwe muchatanga kunoona chiremba mumwedzi uno. Shanduko dzemuviri dzinenge dzave kunyanya kuonekwa: kunzwa kuda kurutsa, kurwadza kwemazamu, kurukutika/kupera simba, mood swings, kufufutirwa, kuwanda mate mumukanwa etc. Vamwe vakadzi vanonzwa musoro nekuda kwema hormones, kushurungurudzika nekupera mvura mumuviri. Pava neshanduko zhinji mumuviri mako, kusanganisira kukura kwechibereko nekurwadza kwemazamu; kugadzirira kuzosayamwisa.",
+        "zvingabatsire": "Vamwe vakadzi vanotanga kushanduka ganda nekubuda mapundu kumeso panguva yekuzvitaura. Kana pane mishonga yauri kushandisa uchida kuziva zvizere ona chiremba.",
+        "zvekuronga_pavhiki": "Pakati pema vhiki 8-12, inguva yekuenda kunonyoresa kukiriniki. Ipapo chireba achakubvunzai maererano neutano hwenyu: Zuva ramakapedzisira kuenda kumwedzi. Zvirwere zvinokunetsai. Nzira dzekudzivirira pamuviri. Nhumbu dzakabva. Kugara muchipatara. Mishonga yamuri kutora neya musingawirirane nayo. Zvirwere zvinowanikwa mumhuri menyu. Munotarisira: Kuongorwa muviri nekuitwa Pap smear, ultrasound scan. Kushandisa mukana wekubvunza mibvunzo yose yamunayo."
       }
     },
     {
       "vhiki": 9,
       "kukura_kwemwana": {
-        "urefu": "4.24 centimetres [cite: 179]",
-        "uremu": "a fraction of an ounce [cite: 179]",
-        "pfupiso": "Mwana wako anenge akura kunge zambiringa. [cite: 179] Muswe wake unobva pavhiki rechinomwe. [cite: 180, 181] Maziso anenge zvino avapo asi akavhara, achazovhura pavhiki yemakumi maviri nemasere. [cite: 181] Majoints anenge ave kushanda, uye moyo unenge wava nemakamuri mana. [cite: 181, 182] Mwana anogona kugadzira chibhakera uye kutanga kusveta chigunwe. [cite: 182]"
+        "urefu": "4.24cm",
+        "uremu": null,
+        "pfupiso": "Mwana wako anenge akura sezambiringa, ari 4.24 centimetres uye anenge achirema 'a fraction of an ounce' Kunyange mwana achiri mudoko zvakanyanya anogona kunoyerwa pachikero. Mwana wako anenge avakutaridzika semunhu mudoko nekuti muswe wake unobva pavhiki yechinonwe. Zvinofukira maziso zvinenge zvavapo asi zvinenge zvakavhara, zvichazovhura pavhiki yemakumi maviri nemasere. Panosangana mabhonzo panenge pavakushanda, panosanganisira pamabvi, pagokora, pamafudze, pachitsitsinho nepa wrist, zvichikonzera mwana kuti ambotamba-tamba mu amnoitic fluid. Moyo wemwana unotanga kurova pazuva remakumi maviri nemana kubva musi unosangana zai ne mbeu yababa. Panguva iyi moyo unenge wava nemakamuri mana nemisuwo yemakamuri awa inenge yotanga kugadzirika. Mwana wako anogona kugadzira chibhakera uye anogona kutanga kusveta chigunwe chake."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Unogona kutanga kuona kuchinja kwemood, chirungurira, nekubudisa mweya muzhinji. [cite: 175] Unogona kuzvidzivirira kubva kuchirungurira nekudya zvishoma zvishoma uye kusiya tsika yekurara uchangopedza kudya. [cite: 176, 177]",
-        "zvingabatsire": "Panguva iyi unotanga kunzwa kuneta zvakanyanya, zvichikonzerwa nekuchinja kwemahormones nekutadza kurara zvakanaka. [cite: 184] Kana usiri kurara zvakanaka, zama kuchinja mativi ekurara nawo. [cite: 185]",
-        "zvekuronga_pavhiki": "Kana une makore anopfuura 35 kana nhoroondo yezvirwere zve'genetic', enda unoona genetic counsellor. [cite: 187] Taura nachiremba wako nezvemaprenatal tests anosanganisira chorionic villus sampling (CVS), inogona kuitwa pakati pemavhiki 9 ne12. [cite: 188, 189]"
+        "kushanduka_kwemuviri": "Pavhiki repfumbamwe mwana anenge akura kunge zambiringa uye anenge avakusveta chigunwe chake. Tsvaga kuti ungazvidzivirira sei kuti usaite chirungurira nekuti urare zvakanaka pamanheru. Wanga uchiziva here kuti pamuviri panokonzera shanduko yemashandiro anoita digestive system. Vakadzi vakawanda vanotanga kuita constipation nekubudisa mweya zvichiwedzera pamusoro pekuwanda kwemate mukanwa kunofambidzana nekurwara mangwanani. Usatya zvako nekuti zvinopera pa first trimester yepamuviri. Unogona kunge usina zviratidzo zvekunze zvinoratidza vanhu kuti une pamuviri asi unogona kutanga kuona shanduko pamuviri wako. Unogona kutanga kuona kuchinja chinja kwe mood, chirungurira nekubudisa mweya muzhinji. Izvi zvinowanza kuitika kana wakazvitakura. Kuzvidzivirira kubva kuchirungurira ndiyo nzira yakakosha kwazvo kubva kudambudziko iri. Unogona kuzvidzivirira kubva kuchirungurira nekudya zvishoma zvishoma pane kudya chikafu chakawanda katatu pazuva. Unogona kuzvidzivirira zvakare nekusiya tsika yekurara uchangopedza kudya nekusiya zvikafu zvine ma spice nemafuta akawanda.",
+        "zvingabatsire": "Panguva iyi yekuzvitakura unotanga kunzwa kuneta-neta zvakanyanya. Izvi zvinokonzerwa nekuchinja kwema hormones emuviri, nekutadza kurara zvakanaka uye nekurwara-rwara makuseni. Kusarara zvakanaka manheru kunogona kukonzerwa nekushaya divi rinovatika naro zvakanaka kana kuti kumuka mausiku uchienda kuchimbuzi. Kana usiri kurara zvakanaka pamanheru, zama kuchinja mativi ekurara nawo.",
+        "zvekuronga_pavhiki": "Kana une makore anopfuura makumi matatu nemashanu kana kuti une zvirwere zviri genetic zvakaita kunge cystic fibrosis, enda unoona genetic counsellor .Taura nachiremba wako maererano nereferal nemaprenatal test anosanganisira chorionic villus sampling (CVS). Test iyi inogona kuitwa pakati pemavhiki pfumbamwe negumi neviri zvinogona kuratidza chromosomal abnormalities akaita se(Down Syndrome) kana genetic disoders (cystic fibrosis) ne accuracy inosvika 98-99%."
       }
     },
     {
       "vhiki": 10,
       "kukura_kwemwana": {
-        "urefu": "5.08 centimeters [cite: 199]",
-        "uremu": "7 grams [cite: 199]",
-        "pfupiso": "Mwana wako anenge akura selime. [cite: 199] Apa ndipo panopera 'embryonic period' pachitanga 'fetal period,' apo nhengo dzemuviri dzinoramba dzichikura. [cite: 200] Nhengo zhinji dzakakosha dzakaita seitsvo, chiropa, pfungwa, nemapapu zvinenge zvava kushanda. [cite: 201] Nzara dzezvigunwe nevhudzi zvinenge zvavapo, uye zvigunwe zvisisina kubatana. [cite: 202] Mwana anenge ava kumedza amniotic fluid nekukava-kava. [cite: 203]"
+        "urefu": "5.08cm",
+        "uremu": "7g",
+        "pfupiso": "Mwana wako anenge ati pfuureyi mainches maviri (5.08 centimeters) pakureba kwake, anenge akura selime uye ari quarter ye ounce rimwe(7 grams). Apa ndipo panopera embryonic period pachitanga fetal period apo nhengo dzemuviri wemwana dzinoramba dzichikura. Nhengo zhinji dzemwana dzakakosha dzinoti itsvo, chiropa, pfungwa nemapapu zvinenge zvava kushanda asi zvinoramba zvichikura panguva inotevera yekuzvitakura. Chikamu chemuviri wemwana unenge uri musoro uye huma inenge yakakura kuitira kukura kwepfungwa. Nzara dzezvigunwe zvemumaoko nekutsoka nevhudzi zvinenge zvavapo pavhiki iri. Zvigunwe zvinenge zvisisina kubatana. Mwana anenge ava kumedza amnoitic fluid nekukava-kava."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Mimba yako inenge ichiramba ichikura asi zvisati zvanyanya kuoneka. [cite: 196] Uchaona kuti mazamo nedumbu rako zvichiwedzera kukura pavhiki nevhiki. [cite: 194] Vamwe vakadzi vanoita kakubwinya ('pregnancy glow'), vamwe vachiita mapundu kumeso. [cite: 193]",
-        "zvingabatsire": "Kunyange une mimba, une zvakawanda zvaunogona kuita kuti ugare uri mutano. [cite: 205] Vana chiremba vakawanda vanokurudzira kufamba-famba nekudhidha. [cite: 206]",
-        "zvekuronga_pavhiki": "Visiti yechipiri inoitwa pakati pevhiki 12 ne16. [cite: 208] Pavisiti iyi, chiremba wako anogona kuita ultrasound scan kuti uone mwana wako kekutanga. [cite: 208] Vanogona kushandisa Doppler stethoscope kunzwa kurova kwemoyo wemwana. [cite: 209, 210]"
+        "kushanduka_kwemuviri": "Kunyange nhengo dzemuviri dzose dzavapo pavhiki iri, dzinoramba dzichikura pamazuva anotevera ekuzvitakura. Unofanira kuita maexercise kuti ugare uri mutano panguva yekuzvitakura. Vamwe vakadzi vanoita kakubwinya \"pregnancy glow\" mutrimester yekutanga, vamwe ndivo vanoita mapundu kumeso zvichikonzerwa nemahormones. Uchaona kuti mazamo nedumbu rako zvichiwedzera kukura pavhiki nevhiki. Mimba yako inenge ichiramba ichikura asi zvinenge zvisati zvava kunyanya kuoneka panguva iyi. Vamwe vakadzi vanenge vavakuudza vamwe nezve mimba yavo vamwe vanenge vachiri kudzidza kujaira pfungwa yekuti vakazvitakura. Zvinokurudzirwa kubuda pachena kumurume wako kana kuti kuna chiremba vako kuti wakazvitakura.",
+        "zvingabatsire": "Kunyange une mimba, une zvakawanda zvaunogona kuita kuti ugare uri mutano. Kunyange waiva active kana waisava, zama kutaura nachiremba wako kuti akudzidzise zvinhu zvaungaite. Vana chiremba vakawanda vanokurudzira kufamba-famba nekudhidha nokuti zvinokwanisa kuitika panguva yose yekuzvitakura.",
+        "zvekuronga_pavhiki": "Visiti yechipiri inoitwa pakati pevhiki regumi neviri negumi nenhanhatu. Pavisiti iyi chiremba wako anokwanisa kuita ultrasound scan kuti ukwanise kuona mwana wako kekutanga. Vamwe vakadzi vanosarudza kupiwa commemorative sonogram photo. Usati waita izvi tanga wataurirana nachiremba wako. Chiremba vako vanogona kushandisa Doppler stethoscope kuti vanzwe kurova kwemoyo wemwana. Chiremba vako vanogona kutaura zve\"quickening\" newe. Quickening ndiko kutamba-tamba kwekutanga kwemwana kunonzwikwa namai. Izvi zvinowanza kunzikwa sema \"flutters\" uye zvinowanza kunzikwa pakati pevhiki yegumi nenhanhatu nemakumi maviri."
       }
     },
     {
       "vhiki": 11,
       "kukura_kwemwana": {
-        "urefu": "6.35 centimeters (CRL) [cite: 221]",
-        "uremu": "14.17 grams [cite: 222]",
-        "pfupiso": "Musoro wemwana unenge wakura kusvika chidimbu chepakati pakureba kwemwana, uye zvigunwe zvinenge zvapatsanuka. [cite: 223] Ganda remwana rinenge risati raita ruvara uye mabonzo anenge otanga kuomarara. [cite: 224] Nhengo dzesikarudzi dzinenge dzapera kugadzirwa, zvichiita kuti mumavhiki mashoma anotevera muzive kuti mwana mukomana here kana musikana. [cite: 225]"
+        "urefu": "6.35cm",
+        "uremu": "14.17g",
+        "pfupiso": "Mwana anotarisirwa kunge akwanisa kureba kusvika pamainch anokwana 2.5 kana kuti macentimetre anokwana 6.35 kubva pamusoro kusvika kumagadziko(Crown Rump Length(CRL) pachirungu). Anotariswira kuva anorema maounce anokwana 0.5 kana kuti magram anokwana 14.17. Panokwana mavhiki gumi nerimwe, musoro wemwana unenge wakura kusvika chidimbu chepakati pakureba kwemwana uye zvigunwe zvinenge zvapatsanuka. Ganda remwana rinenge risati raita ruvara rweganda uye mabonzo anenge otanga kuomarara. Nhengo dzesikarudzi dzinenge dzapera kugadzirwa zvinoita kuti mumavhiki mashoma anotevera kubva ipapa mukwanise kuongorerwa kuti mwanai, mukomana kana kuti musikana. Mwana anenge achifamba famba ari muchibereko kunyangwe imi makazvitakura musingazvinzwe."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Shanduko pamuviri inogona kunge isati yakuoneka, asi vamwe vakadzi vanoona kuwedzera kukura kwebvudzi nenzwara. [cite: 218] Nekukura kwemimba, marwadzo padumbu anogona kutanga kunzwika. [cite: 215] Uchaonawo zvinoerera kubva munzira yemwana (leukorrhea). [cite: 216]",
-        "zvingabatsire": "Kushanya hakuna tsaona kumimba kana pasina zvinetswa. [cite: 229] Kurudziro iri pakushanya kana mimba yave mutrimester yepiri, sezvo morning sickness inenge yapfuura. [cite: 230]",
-        "zvekuronga_pavhiki": "Vakadzi vazhinji vanowedzera nemapounds matatu kana mana (1.3 kusvika 1.8 kg) mu first trimester. [cite: 233] Gwara revakoti rinokurudzira kuwedzera kwehuremu nemapound 25 kusvika 35 (11.3 kusvika 15.9 kg). [cite: 234, 235]"
+        "kushanduka_kwemuviri": "Panokwana mavhiki gumi nerimwe, iwe wakazvitakura unenge wasara nemavhiki mashomanana kuti ukwanise trimester yekutanga. Mwana anotanga kufamba famba muchibereko panguva iyi nyangwe zvazvo musingazvinzwi padzimwe nguva. Nekukura kwemimba, marwadzo padumbu anogona kutanga kunzwika. Marwadzo aya anogona kunge ari mashoma kana kuti akanyanyisa. Uyezve muchaona zvinoerere kubva munzira yemwana panhumbi dzemukati (leukorrhea muchirungu), iyo inoratidza kuti mwana mudumbu ari kuedza kubuditsa hutachiwana we bacteria unogona kunge wapinda mumbereko. Panguva iyi mwana paanokura nekukasika, shanduko pamuviri inogona kunge isati yakuoneka asi vamwe vakadzi vakazvitakura vanoti vanoona shanduko yakaita sekuwedzera kukura kwebvudzi, nemunzwara dzezvigunwe neminwe yakaita sekuwedzera kukura kwenzwara. Zvese izvi zvinotarisirwa pakuzvitakura. Vakoti nevamwe vanoita zveutano havasiti vane tsanangudzo inogutsa nemaererano ezviitiko izvi asi vanofungidzira kuti zvinogona zvichikonzerwa nekuwedzera kana kuchinja kwemwero wemahormones mumuviri.",
+        "zvingabatsire": "Vazhinji vevakazvitakura vanobvunza maererano nekushanya iwe wakazvitakura. Zvakaongororwa kuti kushanya hakuna tsaona kumimba hunge pasina zvinetswa nezvipomerwa pamimba iyoyo. Kurudziro iri pakushanya kana mimba yave mutrimester yepiri sezvo panguva zhinji munhu akazvitakura anenge apfura chidanho chemorning sickness uye mimba inenge isati yakura zvekutadzisa kufamba zvakanaka.",
+        "zvekuronga_pavhiki": "Zvinowanza kutarisirwa kunge zvaitika kuti akazvitakura anenge awedzera pahuremu asi kana achinge achiita morning sickness anogona kunge aderera. Vakadzi vazhinji vanowedzera nemapound anokwana matatu kana ina kana kuti makilogram anokwana iwo 1.3 kusvika pa1.8 muchikamu che first trimester. Gwara reVakoti vezveutano wevakadzi nevakazvitakura (Obstetrician and Gynaecologits) rinokurudzira kuwedzera kwehuremu nemapound anobva pa25 asi asingadariki 35, kana kuti anobva pamakilogram 11.3 asingadariki 15.9. munokurudzirwa kuti mutsvage nekuongorora ruzivo maererano nekuwedzera kwehuremu pakuzvitakura."
       }
     },
     {
       "vhiki": 12,
       "kukura_kwemwana": {
-        "urefu": "3.15 inches (8 cm) [cite: 245]",
-        "uremu": "1 ounce (29g) [cite: 245]",
-        "pfupiso": "Mwana anotanga kuva nemuonekero wemunhu sezvo nzeve nemaziso zvinoenda panzvimbo. [cite: 246] Matumbu anokura zvekupinda murukuvhute asi anozodzokera mudumbu. [cite: 247] Itsvo dzakukwanisa kugadzira weti, uye uropi huri kuramba huchikwenenzverwa. [cite: 248]"
+        "urefu": "8cm",
+        "uremu": "28g",
+        "pfupiso": "Panopera vhiki iri mwana anenge areba kusvika pamainch 3.15 kana kuti macentimeter masere, uye ave nehuremu unokwana ounce rimwe kana kuti magram makumi maviri nepfumbamwe. Mwana anotanga kuva nemuonekero wemunhu sezvo nzeve nemaziso zvinoenda panzvimbo. Matumbu anokurawo zvekuti anenge areba zvekupinda murukuvhute rwaamai asi anova anodzokera mudumbu remwana dumbu parinokura. Itsvo dzakukwanisa kugadzira weti uye uropi neysinga dzemagetsi mumuviri dziri kuramba dzichikwenenzverwa."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chinokura zvekuti mukoti anokwanisa kuchinzwa chiri muzasi medumbu. [cite: 242] Hembe dzinogona dzakusachikwana. [cite: 242] Muchaona shanduko muganda, sekusviba kweganda remuromo wemazamu uye mavara pameso nepahuro (chloasma). [cite: 243, 244] Tsinga dzeropa dzinoonekera paganda. [cite: 240]",
-        "zvingabatsire": "Munokurudzirwa kuita maexercise anonzi maKegel, ayo anosimbisa nyama dzinogadzira nzira yemwana, zvichiita kuti kubatsirwa kuve nyore. [cite: 250]",
-        "zvekuronga_pavhiki": "Ongororai chikafu chamunodya kuti muve nechokwadi chine utano hwakakwana. [cite: 253] Munhu ane mimba haakurudzirwe kuwedzera huremu zvakapfurikidza. [cite: 254] Dzivirirai kudya mafast foods, junk foods, uye zvine mafuta akawandisa. [cite: 255, 257]"
+        "kushanduka_kwemuviri": "Panguva iyi wakazvitakura anenge ave padhuze nekukwanisa trimester yekutanga! Mwana ari kukura zvakanaka uye kudya kwakakwana uye kune utano kunokurudzirwa kuitira amai nemwana achiri muchibereko. Munoziva here kuti huhwandu weropa mumuviri waamai wakazvitakura unowedzera ne mapercent anosvika ivo makumi mashanu? Izvi zvinoia kuti tsinga dzeropa dzionekere paganda, kunyanya muvakadzi vane ganda shava kana kuti ritsvuku. Chibereko chinokura zvinoonekwa naMukoti kuti chakunzwika chiri muzasi medumbu. Hembe dzinogona dzakusachikwana zvekuti mungade kutsvaga hembe dzevakazvitakura, kunyanya kana mimba iyi isiri yekutanga. Muchaona shanduko muganda renyu zvinosanganisira kuwedzera kusviba kweganda rinotenderedza pamuromo wemazamu. Munogona kuona mavara mavara pameso nepahuro (chloasma/mask of pregnancy), anozopera kana mabatsirwa.",
+        "zvingabatsire": "Munokurudzirwa kuita maexercise anonzi iwo maKegel sezvo anosimbisa nyama dzinogadzira nzira yemwana zvinoita kuti kubatsirwa kuve kunofamba mushe uye nyama dzikurumidze kupora mushure mekubatsirwa. maKegel anokwanisa kuitwa musati mazvitakura uye achizoitwa mazvitakura nemumashure mekubatsirwa nemwana.",
+        "zvekuronga_pavhiki": "Ongororai chikafu chamunodya muchitarisa kuti chakwana uye chine utano wakakwana here kuitira amai nemwana pamwe chete. Munhu ane mimba haakurudzirwe kudya zvese zvese uye haakurudzirwe kuwedzera huremu zvakapfurikidza. Zvinokwaniswa kuitwa kuti uremu usapfurikidze ndezvinotevera: Kusadya mafast kana kuti junk foods. Kusadya munguva dzemanheru-nheru. Kusadya zvine mafuta akwandisa uye zvinotapira sezvihwitsi."
       }
     },
     {
       "vhiki": 13,
       "kukura_kwemwana": {
-        "urefu": "3.75 inches (9.5 cm) [cite: 269]",
-        "uremu": "1.25 ounces (35g) [cite: 269]",
-        "pfupiso": "Musoro wemwana uchiri wakakurira dzimwe nhengo dzemuviri. [cite: 270] Zvigunwe zvemwana zvine zvidhindwa (fingerprints). [cite: 259] Itsvo nenzira yeweti zvakushanda zvakanaka. [cite: 270] Ganda remwana rinenge rakaputirwa nevhudzi rinonzi 'lanugo.' [cite: 271]"
+        "urefu": "9.5cm",
+        "uremu": "35g",
+        "pfupiso": "Panokwana vhiki regumi netatu, mwana anenge areba mainch 3.75 kana kuti macentimeter 9.5, uye anenge akurema maounce 1.25 kana kuti magram makumi matatu neshanu. Musoro wemwana uchiri wakakurira dzimwe nenhengo dzemuviri. Dzimwe nhengo dzinotanga kukura kupfura musoro muvhiki iri. Itsvo nenzira yeweti zvakushanda zvakanaka. Ganda remwana rinenge raputirwa nevhudzi rinodzi lanugo pachirungu."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Mavanga ekuzvitakura (stretch marks) anogona kuoneka padumbu, mazamu, muchiuno, kana magadziko. [cite: 265] Kurwara kwemakuseni kunoderera, asi nyongo inogona kuwedzera. [cite: 265] Mazamu anowedzera kukura uye anonzwika mapundu mukati nekuda kwekunyma dzinogadzira mukaka. [cite: 266] Mukaka wekutanga (colostrum) unotanga kugadzirwa. [cite: 267]",
-        "zvingabatsire": "Vakadzi vazhinji vanoita mavanga ekuzvitakura. [cite: 273] Kuwedzera huremu zvishoma nezvishoma kunobatsira kuti asakurumidze kubuda. [cite: 274] Kuzora mafuta ane vitamin E kunobatsirawo. [cite: 275] Musashandise zvizorwa kana mishonga musina kupangwa mazano neVakoti. [cite: 277] Rambai muchitora Folic Acid neFerrous Iron Sulphate. [cite: 279]",
-        "zvekuronga_pavhiki": "Bonde rakanaka kuita panguva iyi sezvo mwana akachengetedzeka mudumbu. [cite: 281, 282, 283] Asi rinokurudzirwa kuregedzwa kana makambobva nhumbu, maputika shupa, kana mune zvirwere zvepabonde. [cite: 283, 287, 288, 292]"
+        "kushanduka_kwemuviri": "Panguva iyi munotanga kuona shanduko zhinji zvakaita semavanga ekuzvitakura (stretch marks). Zvigunwe zvemwana zvinenge zvane zvidhindwa (fingerprints). Panguva iyi yekupera kwetrimester yekutanga, zvirevareva zvekuzvitakura zvinenge zvopera asi munogona kunge makutamga kunzwa dzungu. Izvi zvinowanzo konzerwa nechirwere chekushomeka kweropa pakuzvitakura (Anemia of Pregnancy) uye chinokonzera kufenda nekurova kwemoyo zvakanyanya. Munokurudzirwa kuramba muchitora Folic Acid neFerrous Iron Sulphate makazvitakura. Mukange makupfeka hembe dzevakazvitakura kana kuti kwete asi chinotarisirwa ndechekuti hembe dzinobata dzinenge dzisingachakwane. Mavanga ekuzvitakura (stretch marks) achange akuoneka padumbu, mazamu, muchiuno kana kuti magadziko. Kurwara kwemakuseni kunoderera asi nyongo inogona kuwedzera. Panguva iyi mazamu achange awedzera kukura uye achinzwika mapundu mukati, zvinobva pakukura kwenyama dzinogadzira mukaka waamai. Tsinga dzeropa dzinenge dzooneka pasi peganda remazamu. Mukaka wekutanga (colostrum) unenge wakugadzirwa uye unogona kusvinwa kubva muzamu raamai uchibuda.",
+        "zvingabatsire": "Vakadzi vazhinji vakazvitakura vanoita mavanga ekuzvitakura (stretch marks) ayo anoonekera sezvitarwa zvitsvuku padumbu nemazamu. Kuwedzera huremu zvishoma nezvishoma kunobatsira pakuti anonoke kubuda kana kuti asabude uye zvinova zvakanakira hutano waamai vakazvitakura nemwana zvakare. Kuzora mafuta ane vitamin E ne alpha hydroxy acids zvinobatsira zvakare. Asi izvi zvikasashanda munokurudzirwa kuti musashushikana nekuti mavanga aya anopera munguva mabva kubatsirwa nemwana. Munokurudzirwa kupangwa mazano neVakoti venyu musati mashandisa zvizorwa kana imwe mishonga nekuti zvimwe zvinopinda muropa raamai zvichisvika kune mwana zvakare. Chirwere chekushomeka kweropa, kuchinja kwemahormones, kuderedza kwekufamba kweropa mumuviri nekuderera kweblood pressure kunoita kuti munzwe dzungu pane dzimwe nguva. Ivai munotora mafemo marefu makaisa musoro pakati pemabvii zvikaitika izvi. Uye rambai muchitora Folic Acid neFerrous Iron Sulphate.",
+        "zvekuronga_pavhiki": "Vakadzi vakazvitakura vakubuda mutrimester yekutanga vanogona kutanga kunzwa kuda kusangana nababa zvakawedzera, izvo zvinounza mibvunzo yekuti bonde rakanaka here munguva yekuzvitakura. Mhinduro inoti iyo hongu bonde rakanaka kuita panguva iyi sezvo mwana akaputirwa mudumbu neshupa nechevakuru, uye nemadziwa anovara muromo wechibereko kuti hutachiwana usapinde muchibereko. Zvese izvi zvinoita kuti mwana ave akachengetedzeka. Asi bonde rinokurudzirwa kuregedzwa panguva iyi kana: Makambo kurumidza kurwadziwa nemimba zvekuda kubatsirwa iyo isati yasvika(premature labour) kana kuti kubatsirwa nemwana asati akwanisa mwedzi yakakwana(premature birth). Makambobva nhumbu(miscarriage). Maputika shupa. Mukabuda zvinoyerera uye ne ropa nenzira yemwana. Chevakuru chisiri panzvimbo yachinofanirwa kuva chiri. Muromo wechibereko usina kusimba uye usina kuvharika. Imi mune kana kuti wamunoenda naye pabonde ane zvirwere zvepabonde(STIs)."
       }
     },
     {
       "vhiki": 14,
       "kukura_kwemwana": {
-        "urefu": "4 inches (10 cm) [cite: 302]",
-        "uremu": "2 ounces (50g) [cite: 302]",
-        "pfupiso": "Maoko emwana akurebenuka achienderana nemuviri wake. [cite: 303] Chiropa chakutanga kugadzira nduru, uye spleen inotanga kugadzira red blood cells. [cite: 304] Uropi hwagadzirika zvekuti mwana anokwanisa kufambisa kumeso kana kusvisvina chigunwe. [cite: 305] Mukana wekurasikirwa nemimba unoderera panguva iyi. [cite: 306]"
+        "urefu": "10cm",
+        "uremu": "0.05kg",
+        "pfupiso": "Panokwana vhiki regumi neina, mwana anenge areba mainch ina kana kuti macentimeter gumi, uye anenge akurema maounce maviri kana kuti magram makumi mashanu. Maoko emwana iye zvino akurebenuka achiwedzera kukura zvinoenderana nemuviri wake. Chiropa chakutanga kugadzira nduru uye spleen inotanga kugadzira mared blood cell anofambisa mweya wekufema muropa. Iye zvino uropi wagadzirika zvekuti mwana anokwanisa kufambisa kumeso kana kusvisvina chigunwe. Mukana wekurasikirwa nemimba unoderera panguva iyi sezvo mwana anenge ati kurei."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Munogona kunge makusakwana zvipfeko zvemazuva ose. [cite: 298] Kukura kwemuviri kunoenderana nekuti imimba yekutanga here; kana makambozvitakura, mimba inokurumidza kuonekera. [cite: 299, 300] Vakazvitakura vazhinji vanoti kuda kwavo kwechikafu kunowedzera, pamwe nesimba nekuda bonde. [cite: 295]",
-        "zvingabatsire": "Mhopo dzinokwanisa kutanga kana kuwedzera kukura panguva iyi. [cite: 308] Munokurudzirwa kuti mutariswe naChiremba kana zvikaitika. [cite: 308]",
-        "zvekuronga_pavhiki": "Munokwanisa kutanga kuita mamoods, asi musashushikana nekuti zvinotarisirwa. [cite: 316] Zvichengetedzei uye tsvagai nzira dzine hutano dzekuzvidzivirira kubva mukushushikana. [cite: 323]"
+        "kushanduka_kwemuviri": "Makorokoto! Pari zvino matanga trimester yepiri muvhiki iri. Mwana ari kuramba achikura. Musashupika nekufungisisa uye dzidzai kuzvichengetedza zvakanaka. Panguva iyi vakazvitakura vazhinji vanoti ivo kuda kwavo kwechikafu kunowedzera uye simba nekunzwa kuda bonde zvekare mumavhiki anotevera. Torai mukana uyu kuti muiite maexercise nekugadzira mumba kuitira mwana kana abarwa, zvese izvi muchibairwa zani naChiremba venyu. Munogona makusakwana zvipfeko zvemazuva ose. Munokwanisa kushandisa hembe dzevakazvitakura kana kutsvaga anonzi mapregnancy bands kuti muwedzere hembe muchiuno. Kukura kwemuviri kunoenderana nekuti imimba yekutanga here kana kuti makambozvitakura kumashure here. Kana makambozvitakura mumashure muviri unokurumidza kukura kugadzirira mwana ari kukura zvinoita kuti mimba ikurumidze kuonekera.",
+        "zvingabatsire": "Mhopo dzinokwanisa kutanga kana kuwedzera kukura panguva iyi zvinogona kuva zviri zvekuzvitakura. Munokurudzirwa kuti mutariswe naChiremba kana zvikaitika izvozvo. Shanduko pamhopo inonhongedzera kugomarara ndiyo inotevera: Kusatsetseka kwemhopo yacho. Kubuda ropa. Kuchinja kweruvara. Kuwedzera kwekukura. Kuswinya.",
+        "zvekuronga_pavhiki": "Iye zvino munokwanisa kutanga kuita mamoods asi musashushikana stereki nekuti zvinotarisirwa kuitika pakuzvitakura. Munogona kufarira kuva nemimba asi motanga kunetsekana nepfungwa pamusoro pazvo zvakare. Munogona kunge muchizvibunza mibvunzo yakaita sekuti: Ndichava mubereki akanaka here? Ndichakwanisa kuwana mari yekuti ndizvichengetedze pamwe nemwana here? Mwana wangu achave nehutano wakakwana here? Ndiri kuita zvinhu chaizvo here pakugadzirira kuuya kwemwana wangu here? Kuzvitakura kunounza shanduko hombe muhupenyu wemunhu kana kuti vanhu vari kutarisira mwana. Musashushikana. Kumhanya handiko kusvika uye zuva rimwe rine zvarowo. Zvichengetedzei uye tsvagai nzira dzine hutano dzekuzvidzivirira kubva kune kushushikana."
       }
     },
     {
       "vhiki": 15,
       "kukura_kwemwana": {
-        "urefu": "4.75 inches (12 cm) [cite: 334]",
-        "uremu": "2 ounces (57g) [cite: 334]",
-        "pfupiso": "Ganda remwana richiri dete uye tsinga dzeropa dzinokwanisa kuonekwa. [cite: 335] Nzeve dzakutanga kuumbika, uye maziso akubva kumativi emusoro achiuya padhuze. [cite: 336] Mabonzo akutanga kuomarara, uye mwana anenge akuchiyamwa chigunwe. [cite: 337, 338]"
+        "urefu": "12cm",
+        "uremu": "57g",
+        "pfupiso": "Mwana areba kusvika pamainch 4.75 kana kuti macentimeter gumi nembiri, uye ane uremu unokwana maounce maviri kana kuti magram makumi mashanu nenomwe. Ganda remwana richiri dete uye tsinga dzeropa dzemukati dzinokwanisa kuonekwa. Nzeve dzakutanga kuumbika kuita dzemunhu chaiye uye maziso akubva kumativi emusoro achiuya padhuze nepadhuze pameso emwana. Mabonzo evana akutanga kuomarara zvinoita kuti atange kuonekera paX-ray kuri kuti dai yaitwa panguva iyi. Mwana anenge akuchiyamwa chigunwe izvo zvinokwanisa kuoneka paultrasound scan."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Munotarisirwa kunge mawedzera huremu nemakilogram 2.27. [cite: 330] Munogona kunzwa chibereko chenyu chakura kusvika 10-12 cm pazasi peguvhu. [cite: 332] Zvimwe zviitiko zvinosanganisira kuvhara kwemhino, kurwadza kwemakumbo, nematadza anorwadza. [cite: 327]",
-        "zvingabatsire": "Zvinokurudzirwa kuti murare nerutivi, kunyanya rweruboshwe. [cite: 340] Kurara nemusana kunoita kuti chibereko chitsimbiridze tsinga dzeropa, uye kurara nedumbu hakukurudzirwe. [cite: 343, 344] Shandisai zvitsamiro kuti zvibatsire. [cite: 345]",
-        "zvekuronga_pavhiki": "Chiremba wenyu achatanga kuyera 'fundal height,' kureba kwechikamu chiri pakati pebonzo remuchiuno nepamusoro pechibereko, kuti aone kukura kwemimba. [cite: 348, 349, 350]"
+        "kushanduka_kwemuviri": "Panosvika vhiki regumi neshanu Chiremba wenyu achatanga kuyera inonzi fundal height kuti awone makuriro ari kuita mimba. Panguva iyi tsvagai marariro amungaita akanaka kuitira mimba Trimester yepiri ine zviitiko zvmuviri zvimwe zvisinganzwisisike zvinoitika. Zvinosanganisira kuvhara kwemhino (zvinokonzerwa nekuwedzera kweropa rinofamba munyama dzemhino), kurwadza kwemakumbo nematadza anorwadza zvakare. Munokwanisa kunzwa kugeda geda kwemuviri panguva iyi sezvo nyama dzinobata mabonzo dzinodhamba nekuda kwehormone inonzi relaxin. Munotariswa kunge mawedzera huremu ne mapound anokwana mashanu kana kuti makilogram 2.27. Kuri kuti matadza kusvitsa kana kuti mapfurikidza huremu uhwu nepakuru Chiremba wenyu achange achizokurukura nemi maererano ekudya kwenyu kwemazuva ose pamuuya kunotariswa futi. Kuchinja kwedumbu kunogona kusati kwakuonereka asi munogona makunzwa chibereko chenyu chakura kusvika mainch ina kana kuti shanu pazasi peguvhu, kana kuti macentimeter gumi kusvika pa gumi nembiri pazasi peguvhu.",
+        "zvingabatsire": "Vakadzi vazhinji vane mubvunzo maererano nemarariro angaitwe wakazvitakura. Zvinokurudzirwa kuti murare nerutivi, rweruboshwe kunyanya. Izvi zvinobatsira kuti tsnga dzeropa dzinofamba nekumusana mukati dzisatsimbiridzwa kusvika pakuvhara. Kurara neruboshwe inzira yakareruka kwazvo uye inova ine utano zvakare. Kurara nemusana kunoita kuti chibereko chitsimbiridze tsinga dzeropa dzinofambisa ropa kuenda kumuviri muchiuno zvichidzika uye nekune mwana. Tsinga idzi dzinofamba kumusana mukati. Kurara nedumbu kunotsimbiridza chimbereko uye hazvikurudzirwe zvachose. Nzira yakareruka yekuti mutange kurara neparutivi rweruboshwe kushandisa zvitsamiro zvakwanda kana kuti pregnancy pillow, zvinoiswa kumusana nepakati pemakumbo pamabvii. Zvese izvi zvakareruka uye zvinoderedza mari inoshandiswa pakuzvichengetedza panguva yekuzvitakura.",
+        "zvekuronga_pavhiki": "Chiremba wenyu achatanga kuyera inonzi fundal height pamunoenda kuno vhenekwa. Chierwa ichi chinoratidza kureba kwechikamu chiri pakati pebonzo remuchiuno nepamusoro pechibereko. Fundal height iyi ichange ichinyorwa mubhuku renyu reutano kuti kukura kwemimba kukwaniswe kuteerwa zvakanaka. Chierwa ichi chinokwanisa kuudza Chiremba magariro akaita mwana muchibereko; kana chakakurisa chinogona kutaridza kuti mwana akagara mubreech position uye kana iri dikisa mwana anenge akachinjika ari muchibereko. Kuti zvinyatsokuonekwa kuti zvinova zvipi, ultrasound scan inoitwa kuti Chiremba aone zviri kuitika mukati mechibereko."
       }
     },
     {
       "vhiki": 16,
       "kukura_kwemwana": {
-        "urefu": "5.31 inches (13.5 cm) (CRL) [cite: 363]",
-        "uremu": "2.5 ounces (80g) [cite: 363]",
-        "pfupiso": "Mwana akuda kupinda munguva yekukura nekukasika. [cite: 364] Musoro wake watwasanuka, uye nzeve nemaziso zvave panzvimbo. [cite: 364] Nhengo dzakawanda, kusanganisira itsvo nenzira yeweti, dzave kushanda. [cite: 365] Moyo wemwana unofambisa malitre 23.70 eropa pazuva. [cite: 365]"
+        "urefu": "13.5cm",
+        "uremu": "0.07kg",
+        "pfupiso": "Panopera vhiki iri mwana anenge areba mainch 5.31 kana kuti macentimeter 13.5 (CRL) uye anenge akurema maounce 2.5 kana kuti magram makumi masere. Mwana akuda kupinda munguva yekukura nekukasika. Musoro wemwana wataswanuka kupfura zvawanga uri kumashure. Nzeve nemaziso zvave panzvimbo. Nhengo zhinji dzemuviri wemwana dzakushanda kusanganisira itsvo nenzira yeweti uye mwoyo netsinga dzeropa.panguva iyi moyo wemwana unofambisa malitre 23.70 eropa pazuva asi paanokwanisa vhiki remakumi ina moyo unenge wofambisa malitre 1 798 pazuva."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chiri kuramba chichikura uye chave kurema 0.25 kg. [cite: 358] Huhwandu hweropa mumuviri hunowedzera ne 30-50%, zvichiita kuti meso apenye. [cite: 360] Muviri unogadzirawo mahormones anoita kuti ganda ribude mafuta akawanda. [cite: 361]",
-        "zvingabatsire": "Munotanga kunzwa mwana achifamba pakati pevhiki 16 ne22. [cite: 367] Munokurudzirwa kurara nedivi panguva iyi, uye musarara nemusana. [cite: 368, 369]",
-        "zvekuronga_pavhiki": "Muchasangana naChiremba, uye munogona kunzi muitwe matest anosanganisira Ultrasound, Alpha-Feta Protein (AFP), Triple test, neAmniocentesis. [cite: 372, 373, 374, 375, 376]"
+        "kushanduka_kwemuviri": "Pamunopinda muvhiki regumi neina, uhwandu weropa wawedzera uye mwana akuda kuchitanga kukura nekukasika. Vakadzi vazhinji vakazvitakura vanoti ganda rinokomberedza muromo wemazamu rinosviba uye pamwe neganda remuzvidya, muhapwa, paguvhu nekumata nemhino dzimwe nguva, kunyanya vane ganda ridema. Chibereko chiri kuramba chichikura uye chave kurema maounce 8.5 kana kuti makilogram 0.25. chevakuru chiri kukura and uye chinowedzera kugadzira shupa, inova iyo inochengetedza mwana kubva kune njodzi achiri muchibereko chaamai. Kana makazvitakura huhwandu weropa mumuviri unowedzera ne 30-50%. Ropa rinofamba rakawanda mumuviri zvinoita kuti meso anunire. Muviri uri kugadzira mahormones anoita kuti ganda ribude mafuta akawanda. Kana achinge awandisa gezai kumeso.",
+        "zvingabatsire": "Munotanga kunzwa mwana kufamba famba panokwana vhiki rechigumi netanhtau kusvika pane remakumi maviri nembiri asi kana iri nhumbu yekutanga mwana anogona kutanga kufamba akwanisa mavhiki makumi maviri. kufamba famba kwemwana kunosiyana pane mimba yega yega. Munokurudzirwa kurara nedivi panguva iyi sezvo zvakakosha kuti mudaro. vanaChiremba vazhinji vanokurudzira musarara nemusana kunyanya pamunokwanisa mavhiki magumi netanhatu ekuzvitakura. Munokurudzirwa kuti mushandise zvitsamirwa pamunorara kuti musapidiguke kubva parutivi.",
+        "zvekuronga_pavhiki": "Muchange muchisangana naChiremba mumavhiki anotevera apo munogona kunzi muitwe matest anosanganisira: Ultrasound. Alpha-Feta Protein (AFP). Triple test. Amniocentesis. Chiremba wenyu achange achida kukurukura nemi pamusoro pe: Round ligament symptoms. Kukasikidza kurwadziwa nenhumbu zvekuda kuzvara (Preterm labour). Sarudzo yeChiremba wevana (Peadiatrician) anozovheneka mwana achinge azvarwa. Kudzidziswa kwevakazvitakura (Prenatal classes). Kudzidziswa nezvekuzvara (Childbirth classes)."
       }
     },
     {
       "vhiki": 17,
       "kukura_kwemwana": {
-        "urefu": "5.75 inches (14.5 cm) [cite: 391]",
-        "uremu": "4 ounces (110g) [cite: 391]",
-        "pfupiso": "Rukuvhute rwemwana riri kureba nekukora. [cite: 392] Mwana akutanga kunzwa sezvo nzeve dzagadzirwa uye dzave panzvimbo. [cite: 393] Mwana anotangawo kuunganidza mafuta mumuviri anobatsira kuchengetedza tembiricha. [cite: 394]"
+        "urefu": "14.5cm",
+        "uremu": "0.11kg",
+        "pfupiso": "Mwana akura zvekureba kusvika pamainch 5.75 kana kuti macentimer 14.5 uye akurema maounce ina kana kuti magram zana negumi. Rukuvhute rwemwana riri kureba nekukora ichisimba mumavhiki asara kubva pane iri. Mwana akutanga kunzwa panguva iyi sezvo nzeve dzagadzirwa uye dzave panzvimbo. Mwana anotanga kuunganidza mafuta mumuviri kubatsiridza kuumba muviri wemwana uye nekuchengetedza temperature yakafanira uye nezvimwewo zviitiko zvemuviri."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Dumbu riri kuramba richikura uye dzimwe nhengo dzemukati dzinotsaurwa kugadzira nzvimbo. [cite: 387] Muchange muchirwadziwa nemusana uye munogona kuita hanganwa. [cite: 385]",
-        "zvingabatsire": "Munogona kunzwa marwadzo mumakumbo anonzi 'sciatic nerve pain.' [cite: 396] Marwadzo aya anounzwa nekutsimbiridzwa kwetsinga iyi nechibereko chiri kukura. [cite: 398] Kuita maexercise kunobatsira. [cite: 398]",
-        "zvekuronga_pavhiki": "Maallergy enyu anogona kuwedzera. [cite: 400] Kurukurai naChiremba musati matora mushonga upi neupi. [cite: 401]"
+        "kushanduka_kwemuviri": "Panokwana vhiki iri munenge matopinda mutrimester yepiri nechakare uye mwana ari kuunganidza mafuta mumuviri, dumbu renyu riri kukura uye nemarwadzo estinga dzemagetsi ekumakumbo. Muchange muchirwadziwa nemusana apo neapo uye munogona kuita hanganwa. Vakadzi vazhinji vanotanga kunzwa mwana achibana pavhiki regumi netanhatu kusvika pane regumi neshanu saka tarisirai kutanga kuzvinzwa panguva iyi. Dumbu riri kuramba richikura uye dzimwe nhengo dzemukati dzinitsaurwa kugadzira nzvimbo yekuti chibereko nemwana ari kukura zviwane pekuenda. Chibereko chichikura chinosudurutsa matumbu kumosoro nekumarutivi edumbu. Kazhinji kacho vakazvitakura vanonzwa chibereko mudumbu vakamira. Kuzviedza izvi makarara chibereko chinonetsa kunzwika sezvo chinodzokera mukati kudhuze nemusana.",
+        "zvingabatsire": "Munogona kunge makunzwa marwadzo mumakumbo apo ne apo. Marwadzo aya anonzi sciatic nerve pain. Tsinga yemagetsi inonzi Sciatic inopa magetsi kumakumbo zvinoita kuti munzwe kana pakaita chinokubatai kana kuti mukwanise kufambisa makumbo. Marwadzo anounzwa nekutsimbiridzwa kwetsinga iyi nechibereko chiri kukura. kuita maexercise;leg stretching, kufamba tamba kwechinguva, kana ma massage anobatsira kuti kurwadza uku kuderere.",
+        "zvekuronga_pavhiki": "Makazvitakuara kudai munogona kuona kuti maallergy enyu awedzera zvinova zvinotarisirwa kuti zviitike. Kurukurai naChiremba musati matora mushonga upi neupi pakuedza kurapa maallergy aya sezvo imwe yemishonga yakaip kutora kune vakazvitakura."
       }
     },
     {
       "vhiki": 18,
       "kukura_kwemwana": {
-        "urefu": "6.29 inches (16 cm) [cite: 412]",
-        "uremu": "5.5 ounces (160g) [cite: 412]",
-        "pfupiso": "Tsinga dzemagetsi dzemuviri wemwana dziri kuputirwa ne'myelin.' [cite: 413] Kana mwana ari musikana, chibereko nematube ave panzvimbo. [cite: 414] Kana ari mukomana, nhengo dzesikarudzi dzinogona kuoneka paultrasound. [cite: 415]"
+        "urefu": "16cm",
+        "uremu": "0.16kg",
+        "pfupiso": "Mwana pari zvino areba mainch 6.29 kana kuti macentimeter gumi netanhatu uye akurema maounce 5.5 kana kuti magram zana nemakumi matanhatu. Tsinga dzemagetsi dzemuviri wemwana dziri kuputirwa ne inonzi myelin, zvinoenderera kusvika pagore rekutanga rekurarama remwana. Kana mwana ari musikana parizvino chibereko ne matube ave panzvimbo. Kana ari mukomana, nhengo dzesikarudzi dzogona dzakuoneka paultrasound ichaitwa asi hazvina kureruka kuita saka musashushikana kana nhengo idzi dzikasaoneka."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Maumbirwo emuviri akuramba achishanduka zvinoita kuti vazhinji vaone kuti makazvitakura. [cite: 407] Panewo shanduko isingaoneki, sekudzikira kweblood pressure. [cite: 408] Simukai zvishoma nezvishoma kuti musaite dzungu. [cite: 409, 410] Tarisirai kuwedzera huremu kusvika pamunobatsirwa. [cite: 406]",
-        "zvingabatsire": "Vakadzi vazhinji vakazvitakura havakwanisi kupedza zuva vasina kurara. [cite: 417] Edzai kuronga nguva yekuzorora pakati pezuva. [cite: 418]",
-        "zvekuronga_pavhiki": "Muri kutarisira kuenda kunoonekwa naChiremba kechitatu. [cite: 424] Muchaitwa sonogram kana level II sonogram, inotarisa makuriro emwana zvakadzama. [cite: 425] Muchaitwawo ongororo inonzi Maternal Serum Alpha-Fetoprotein Screening (MSAFP). [cite: 426]"
+        "kushanduka_kwemuviri": "Panokwana vhiki iri mimba inenge yave kuonekera. Muchange muchida kuzorora muchitura mafemo zvisiri zvemazuva ese. Muchange muchiona Chiremba kechitatu manje manje. Panguva iyi dumbu renyu rakuratidzira kuti makazvitakura uye mazamu enyu azvimba kugadzirira kugadzira mukaka nekuyamwisa. Tarisirai kuwedzera huremu kusvika pamunobatsirwa nemwana uye nekuita mavanga emimba (stretch marks) pazvinoitika izvi. Maumbirwo emuviri akuramba achishanduka zvinoita kuti vazhinjin vaone kuti makazvitakura, kunyanya kana makupfeka hembe dzevakazvitakura. Panewo imwe shanduko inoitika isingaoneki nemziso inosanganisira kudzikira kweblood pressure. Zvinova zvakakosha kuti pamunosimuka kubva pakurara muchinogara kana kuti kusimuka, muzviite zvishoma nezvishoma musingakasike. Izvi zvinodzivirira dzungu rinogona kuitika mukakasika kusimuka.",
+        "zvingabatsire": "Vakadzi vazhinji vakazvitakura havakwanisi kupedza zuva vasina kurara kuchiri kuchena. Edzai kuronga nguva yekuti muwane kuzorora pakati pezuva kana musingaende kubasa. Munogona kuti vamwe vana venyu vachiri vechidiki varara morarawo ipapo. Kuti muri kuenda kubasa edzai kutsvaga nguva yamuzorora muriko se panguva yesvtugadzike makuseni nepanguva yembuva masikati. Kana mune hofisi yenyu wanai nguva yamunozorora muri muhofisi yenyu makavhara suwo kuti musazokanganiswa. Vamwe vanoenda mudzimotokari dzavo kana kupinda muconference room kuwana nzvimbo yekurara. Musakanganwe kuisa alarm inokumutsai kuti musarare zvakapfurikidza.",
+        "zvekuronga_pavhiki": "Muri kutarisira kuenda kunoonekwa naChiremba wenyu kechitatu zvino apo muchaongororwa nenzira dzakawanda. Muchaitwa mupikicha unonzi sonogram kana kuti level II sonogram iyo inova ultrasound inotarisa makuriro emwana, ichiratidza Chiremba zvakaita moyo. Ongororo iyi yakada kufanana neimwe inonzi level I sonogram. Muchaitwa imwe ongororo inonzi Maternal Serum Alpha-Fetoprotein Screening (MSAFP) kana kuti Alpha-Fetoprotein Test (AFP). Ongororo iyi inotarisa uhwandu wealpha-fetoprotein inowanikwa muropa raamai vakazvitakura asi iyo pachezvayo haibati hosha asi inoratidza panoda imwe ongororo yekubata hosha."
       }
     },
     {
       "vhiki": 19,
       "kukura_kwemwana": {
-        "urefu": "pasi pe 7 inches (17.8 cm) [cite: 437]",
-        "uremu": "7 ounces (0.20kg) [cite: 437]",
-        "pfupiso": "Itsvo dzinenge dzava kugadzira weti uye vhudzi rinenge rava kumera mumusoro wemwana. [cite: 440] Nzvimbo dzepfungwa dzinoita nezvekunzwa nekuona dzinenge dzarongeka. [cite: 441] Kana mwana ari musikana, anenge atova nemazai anosvika mamirioni matanhatu. [cite: 441]"
+        "urefu": "17.8cm",
+        "uremu": "0.20kg",
+        "pfupiso": "Mwana wako anenge ati kureyi pavhiki regumi nepfumbamwe, asi achiri pasi pe7 inches(17.8 cm) pakureba uye anenge achirema 7 ounce(0.20kg). Usavhundukira zvako nekuti mwana wako asara nechimwe chinhambo chekukura. Apo mwana wako ari kuramba achikura, kukura kwava kuitika kwarongeka. Semuenzaniso itsvo dzinenge dzava kugadzira weti nevhudzi rinenge rava kumera mumusoro wemwana. Pamusoro pazvo, nzvimbo dzepfungwa dzinoita nezvekunzwa, kuona, kufema dzinenge dzarongeka pakushanda kwadzo. Kana une mwana musikana anenge atova nemazai anosvika mamirioni matanhatu mumaovaries make."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Kurwadza kweround ligament kunowanikwa pasecond trimester, kunonzwikwa sedumbu kana patsandanyama. [cite: 434] Vamwe vakadzi vanoita chirungurira nekuti mahormones anokanganisa zvivharo zvemudumbu. [cite: 430] Constipation inogona kuitikawo. [cite: 432]",
-        "zvingabatsire": "Dzungu panguva yekuzvitakura rinokonzerwa ne'hypotension' (low blood pressure). [cite: 443] Rinopedzwa nekurara nedivi uye kusimuka zvishoma nezvishoma. [cite: 444, 445]",
-        "zvekuronga_pavhiki": "Nekuti wava nepamuviri, zvakanaka kungwarira pakushandisa mishonga yechivanhu. [cite: 447] Tinokurudzira kuti usatore mishonga iyi usati wataurirana nachiremba wako. [cite: 448]"
+        "kushanduka_kwemuviri": "Pavhiki regumi nepfumbamwe unogona kunzwa round ligament pain nedzungu. Taura nachiremba wako usati watora mishonga. Patrimester yechipiri vamwe vakadzi vanoita chirungurira nokuti mapregnancy hormones anokanganisa zvivharo zvinoita kuti usadzose chikafu chawamedza. Idya chikafu uchiita chishoma-chishoma, usarara uchangopedza kudya, usadya zvine acid, mafuta akawanda nemaspice. Constipation inogona kuitika ichikonzerwa neprogesterone, hormone rinogadzirwa neChevakuru rinokonzera kudhamba kwemhasuro dzematumbu zvoita kuti chikafu chisafamba zvakanaka. Kurwadza kweround ligament kunowanikwa pasecond trimester. Izvi zvinoonekwa nemarwadzo edumbu kana kuti patsandanyama kudivi rimwe kana mativi ose panguva dzinotatamuka round ligament. Vamwe vakadzi vanonzwa kurwadziwa kunogona kusvika nekugroin area. Round ligament pain inotarisirwa kuti iitike kana munhu akazvitakura nokuti muviri unenge uchigadzirira kukura kwemwana.",
+        "zvingabatsire": "Vakadzi vakawanda vanoita dzungu. Dzungu panguva yekuzvitakura inokonzerwa nehypotension kana kuti low blood pressure. Kana wakarara mimba yako inotsimbirira tsinga dzinofambisa ropa: aorta, vena cava nedzimwe tsinga huru dzinowanikwa muviri wako. Kutsimbirirwa kunoitwa tsinga dzeropa idzi kunonzi supine hypotension. Supine hypotension inopedzwa nekurara nedivi worega kurara nekumusana. Postural hypotension inoitika kana ukaita zvekuchimbidzika kusimuka kana wakagara, kukotama kana kupfugama. Kukweva kwenyika kunoita kuti blood pressure idzike zvinova zvinokonzera dzungu, izvi zvinodzivirirwa nekusimuka zvishoma nezvishoma.",
+        "zvekuronga_pavhiki": "Unogona kunge wakakura uchishandisa mishonga yechivanhu. Nokuti wava nepamuviri zvakanaka kuti ungwarire pakushandisa mishonga iyi. Tinokurudzira kuti usatore mishonga iyi kusvikira wataurirana nachiremba wako. Imwe mishonga yaunofunga kuti yakanaka inogona kukonzera kuti urasikirwe nemimba yako. Zvakanaka kutamba wakachenjera. Takaita tsvakurudzo pamusoro pemishonga yechivanhu inogona kushandiswa neisingashandiswe panguva yekuzvitakura, asi zvakare taurirana nachiremba wako usati washandisa mishonga iyi kana mushonga upi zvawo."
       }
     },
     {
       "vhiki": 20,
       "kukura_kwemwana": {
-        "urefu": "19.7cm [cite: 459]",
-        "uremu": "0.26kg [cite: 459]",
-        "pfupiso": "Mwana wako anenge akaputirwa nezvinhu zvichena zvinonzi 'vernix caseosa,' zvinobatsira kuchengetedza ganda rake. [cite: 460] Zvinobatsirawo kufamba kwemwana munzira yaanobuda nayo. [cite: 461] Mwana anenge ava kutanga kugadzira tsvina yake yekutanga (meconium). [cite: 462]"
+        "urefu": "19.7cm",
+        "uremu": "0.26kg",
+        "pfupiso": "Mwana wako anenge areba 19.7cm achirema zvingasvika 0.26kg. Mwana wako anenge akaputirwa nezvinhu zvichena zvinonzi vernix caseosa. Izvi zvinobatsira kuchengetedza ganda remwana wako kubva ku amniotic fluid yaanenge ari mairi. Zvinobatsira zvakare kufamba kwemwana munzira yaanobuda nayo kana achinge ozvarwa. Mwana wako anenge ava kutanga kugadzira tsvina yake yekutanga, inenge iri dark green kana black, ndiyo tsvina iya inonamira panapukeni remwana rekutanga. Vamwe vana vashoma ndivo vanoita tsvina iyi vachiri muchibereko kana kuita vachizvarwa. Tsvina yekutanga iyi inenge ine ma cells, amnoitic fluid Inenge yamedzwa nemwana nemvura dzinobva mumatumbu emwana."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Kumusoro kwemimba yako kwava nechepaguvhudende. [cite: 455] Panguva iyi, unogona kunge wawedzera kurema ne 4.5kg. [cite: 455] Tarisira kuwedzera ne 0.23 to 0.45kg pavhiki. [cite: 456] Chiveve, kuzvimba maoko nemakumbo, nekuoma kwemaziso zvinowanzoitika. [cite: 453]",
-        "zvingabatsire": "Rangarira kuti zvakakosha kuwana iron yakakwana, iyo inobatsira kugadzira 'haemoglobin' uye kudzivirira 'anemia.' [cite: 466] Unofanira kutora 27-30mg pazuva. [cite: 466] Iron inowanikwa munyama tsvuku, nyama yenguruve, bhinzi, uye spinach. [cite: 467, 468, 469, 470]",
-        "zvekuronga_pavhiki": "Iyi inguva yekutanga kufunga nezvekuzvarwa kwemwana wako. [cite: 476] Zama kunyora pfungwa dzako neurongwa hwako mubhuku kuti zvikubatsire kuzivisa zvaunoda kune vachamira newe. [cite: 478]"
+        "kushanduka_kwemuviri": "Makorokoto wasvika pakati pemimba yako! Yasvika zvino nguva yekuti uchironga maererano nezvekuzvara mwana. Unofanira kunge uchitora Iron yakakwana. Panguva iyi mwana wako anenge ava kukava-kava zvakanyanya. Kukava kwake kunenge kuchinzikwa mudumbu. Panguva iyi chiveve, nekuzvimba kwemaoko nemakumbo, kuoma kwemaziso, kuzvimba kwetsinga dzeropa nekusarara zvakanaka zvinowanza kuitika. Kumusoro kwemimba yako kwava nechepaguvhudende. Panguva iyo unogona kunge wawedzera kurema nekana 4.5kg. Tarisira kuwedzera muviri wako ne0.23 to 0.45kg pavhiki nguva yose yawakazvitakura. Uremu hwako hwunogona kupfurikidza apa kana kuita hushoma zvichienderama neuremu hwako pawaiva usati wava nepamuviri. Chiremba/nyamukuta kana vanoshanda kune zveutano vanofanira kukuzivisa kuti uri kuwedzera uremu nemwero unotarisirwa here uye kana uchifanira kuchinja madyiro ako kana mararamiro ako.",
+        "zvingabatsire": "Rangarira kuti zvakakosha kuti uwane kudya kwakakwana muchikafu chako, kunyanya iron. Kuwedzera kutora iron kwakakosha nekuti inobatsira kugadzira heamoglobin mumwana wako, kunodzivirira anemia, low birth weight ne premature delivery. Panguva yekuzvitakura unofanira kutora iron inosvika 27-30mg pazuva. Iron yakakosha nokuti ropa rinenge rawanda muviri kuitira mwana. Iron inowanikwa muzvikafu zvinoti: Nyama tsvuku. Nyama yenguruve. Bhinzi dzakaoma. Spinach. Michero yakaomeswa. Tsanga yegorosi. Oatmeal. Grains fortified with iron.",
+        "zvekuronga_pavhiki": "Iyi inguva yekutanga kufunga nezvekuzvarwa kwemwana wako .Iyi inova nguva yauchatondera, inochinja upenyu uye inofadza muupenyu hwako. Unenge uchida kupedza imwe nguva uchifunga nezvetariro yekusvika kwezuva rakakosha iri. Uchitanga nebhuku, zama kunyoramo pfungwa dzako neurongwa hwako pamusoro pekuzvarwa kwemwana. Bhuku rinokubatsira kukoshesa nekugona kutsanangura pfungwa dzako. Kugadzira mazvariro auchaita mwana kunokubatsira kuzivisa zvidiso zvako kune avo vachamira newe pakuzvara mwana."
       }
     },
     {
       "vhiki": 21,
       "kukura_kwemwana": {
-        "urefu": "kupfuura 8.5 inches (21.6cm) (CHL) [cite: 492]",
-        "uremu": "12 ounces (0.34kg) [cite: 492]",
-        "pfupiso": "Hurefu hwemwana hwava kutorwa kubva kumusoro kusvika pachitsitsinho (CHL). [cite: 491] Ma'eyelids' emwana anopera kugadzirwa panguva iyi, uye anenge achitamba achimedza 'amniotic fluid.' [cite: 493] Matumbu emwana anoramba achikura. [cite: 494] Kana mwana ari musikana, nhengo yake inenge yagadzirwa asi inoramba ichinatsiridzwa. [cite: 495]"
+        "urefu": "21.6cm",
+        "uremu": "0.34kg",
+        "pfupiso": "Kusvika iyezvino hurefu hwemwana hwanga uchitorwa kubva kumusoro kusvika kumagadziko (CRL) asi kubva izvezvi tave kutora hurefu unobva pamusoro kusvika pachitsitsinho chake (CHL). Iye zvino mwana areba kupfuura 8 ½ inches (21.6cm) uye avekurema 12 ounces (0,34kg). Ma eyelids emwana anopera kugadzirwa panguva iyi zvekare uye anenge achitamba tamba hake achimedza amniotic fluid. Munogona mave kunzwa kutamba kwe mwana dzimwe nguva musingazvifungire. Matumbu emwana anoramba achikura .Mwana anowana zvakare kumwe kudya kubva ku amniotic fluid yaanomedza .Kana mwana ari musikana kana nhengo yake inenge yagadzirwa asi inoramba ichinatsiridzwa kusvika pakuzvarwa kwake."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Mukabata pamusoro peguvhu, mogona kunzwa chibereko chenyu. [cite: 487] Mukaona makumbo netsoka zvichizvimba, edzai kuwana nguva yekugara nekuzorora. [cite: 488] Zvakakosha kutariswa BP yenyu mazuva ose nekuda kwe'pre-eclampsia.' [cite: 485] Mukanzwa kutemwa nemusoro kana kuzvimba muviri, endai kuchipatara nekukasika. [cite: 485]",
-        "zvingabatsire": "UTI (chirwere chenzira yeweti) chinowanda muvanhu vakazvitakura. [cite: 497] Munogona kuchidzivirira nekunwa magirazi 6-8 emvura mazuva ose uye kuzvipukuta kubva kumberi kuenda kumashure. [cite: 499]",
-        "zvekuronga_pavhiki": "Pamunenge muchiwedzera kusimba, munogona kuona muchizvimba tsinga dzeropa ('varicose veins'), zvinowanzoitika mumakumbo nepanhengo yechidzimai. [cite: 503]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nerimwe matove muchikamu chechipiri chekuzvitakura .Kumadzimai mazhinji ndiyo nguva inofadza zvikuru .Inzwai kufara apo mwana wenyu arikuramba achikura hake. Marwadzo anobva ku round ligament anogona kuwedzera nekuda kwekukura kwemwana. Mogona kunzwa kubaya baya paudyo hwenyu nemudumbu menyu zvichikonzerwa nekukura kwembereko .Kukura kwembereko kunogona kutsimbirira mapapu motadza kufema zvakanaka. Munguva iyi munofanira kungwarira chirwere chinonzi pre-eclampsia chinowanikwa zvikuru munzvimbo ye Sub Saharan Africa. Ichi chirwere chekukwira kwe Blood pressure kutanga pavhiki remakumi maviri uye chinowanzokonzera inonzi proteinuria zvinoonekwa mu weti yenyu nana chiremba. Zvakakosha kutariswa BP yenyu mazuva ose. Mukanzwa kutemwa nemusoro kana kuzvimba muviri munofanira kuenda kuchipatara nekukasika. Mukabata nezvigunwe zvenyu half inch pamusoro peguvhu mogona kunzwa chibereko chenyu .Panguva iyi zvave kuoneka kuvanhu vazhinji kuti makazvitakura. Mukaona makumbo netsoka dzenyu zvichizvimba mukupera kwezuva ,edzai kuwana nguva yekugara nekuzorora masikati .Kana ganda rekumeso kwenyu kana pamwewo pamuviri wenyu richiwanda mafuta nekutsemukira edzai kurigeza nesipo nemvura kaviri pazuva .Madzimai mazhinji anofadza nenguva iyi zvikuru .Vanenge vapfuura nguva inonyanyorwadza kuzvitakura uye havasati vanyanyisa kukura .Edzai kuzorora muchifadzwa nekuzvitakura kwenyu.",
+        "zvingabatsire": "UTI chirwere chenzira yeweti chinokonzerwa nehutachiona hwema bacteria .Chirwere ichi chinowanda muvanhu vakazvitakura nekuda kwekushanduka kwe pH yeweti uye nekuungana kweweti munzira mayo zvichikonzerwa nekukura kwechibereko kunovhara nzira iyi .Utachiona uyu ukasarapwa unogona kukanganisa itsvo dzenyu. Munogona kudzivirira utachiona uyu ne izvi zvinotevera: Inwai 6-8 magirazi emvura mazuva ose uye ne unsweetened cranberry juice kazhinji. Kana mapedza kuzvibatsira kurasa mvura muchimbuzi munozvipukuta kubva kumberi muchienda kumashure. Itai weti musati masangana nemurume uye mabva kusangana nemurume. Musapfeke nhumbi dzemukati dzinobata. Pfekai mabhurugwa emukati ane all cotton kana kuti cotton -crotch.",
+        "zvekuronga_pavhiki": "Pamunenge muchiwedzera kusimba munogona kuona muchizvimba tsinga dzeropa (varicose veins) zvinowanzoitika kuvanhu vakazvitakura .Izvi zvinowanzoitika mumakumbo nepanhengo yechidzimai nepanzira yetsvina. Kutsimbirirwa kwetsinga dzinofamba neropa nenyaya yekukura kwechibereko zvinogona kuwedzera dambudziko iri rema varicose veins .Mamwe madzimai anogona kuona ka bundu katema kasingarwadzi mumakumbo vamwe vachionawo vachizvimba makumbo zvinorwadza zvichivatuma vaise makumbo kwakakwirira. Kuzvimba kunowanzopera hako nekusununguka asi ma varicose veins anowanzoramba aripo."
       }
     },
     {
       "vhiki": 22,
       "kukura_kwemwana": {
-        "urefu": "anenge 10 inches (25cm) [cite: 515]",
-        "uremu": "14 ounces (0.4kg) [cite: 515]",
-        "pfupiso": "Mwana wenyu akuratidzika sekamucheche kunyangwe achiri mudiki. [cite: 515] Ganda rake rinenge richakaregedzera nekuti haasati asimba zvakanyanya. [cite: 516] Maziso anenge agadzirwa, asi 'iris' inenge isati yavepo. [cite: 516, 517] Rwatata rwurkuramba rwuchikura. [cite: 517]"
+        "urefu": "25cm",
+        "uremu": "0.4kg",
+        "pfupiso": "Mwana wenyu areba zvingasvike 10 inches (25cm) uye ave kurema 14 ounces (0.4kg). Mwana wenyu akuratidzika sekamucheche kunyangwe achiri mudiki. Mwana achakura zvakanyanya mavhiki anegumi nesere arikutevera. Ganda rake rinenge richakaregedzera nokuti haasati asimba zvakanyanya. Muromo unenge wakuumbika zvekare .Maziso anenge agadzirwa zvekare asi iris inenge isati yavepo. Ma eyelids nema eyebrows zvinenge zvavepo zvakare uye rwatata rwurikuramba rwuchikura."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Munogona kunzwa chibereko chenyu 2cm pamusoro peguvhu renyu. [cite: 513] Pamuviri panokonzera kuti bvudzi rikore nekupenya uye nzara dzikasike kukura. [cite: 510] Ganda repadumbu rinogona kuoma nekurwadza. [cite: 511]",
-        "zvingabatsire": "Madzimai mazhinji vanotanga kufunganya kuti vanogona kukasira kutanga kugomera. [cite: 519] Ongororo inonzi 'Fetal fibronectin (fFN)' inogona kuitwa. [cite: 520] Kana 'fibronectin' ikaonekwa mumvura dzemunzira yemwana pama vhiki ari pakati pe 22 ne 38, zvinogona kuratidza njodzi yekukasira kugomera. [cite: 522]",
-        "zvekuronga_pavhiki": "Tsvagai vanopa dzidziso dzezvekuzvibatsira. [cite: 525] Edzai kupedza zvidzidzo izvi vhiki re 37 risati rapera. [cite: 526]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nemaviri mwana anenge akutaridzika sekamucheche chaiko kunyangwe achiri kukura hake .Iyi inguva yakanaka yekutanga kuenda kuzvidzidzo zvemaererano nekubatsirwa mwana. Kunyangwe murikuwedzera kusimba runako rwenyu rwakawandudzwa kupfura chero ipi nguva zvayo! Pamuviri panokonzera kuti bvudzi rikore nekupenya uye nzara dzikasike kukura zvichitevera kuchengeta chikafu kwemuviri. Ganda repadumbu penyu rinogona kuoma nekuita kakurwadza nekuda kwekukura kwedumbu. Munogona kunzwa chibereko chenyu ¾ inch (2cm) mukabata pamusoro peguvhu renyu. Sezvatamboreva ,vakadzi vazhinji vanofadzwa zvikuru nechikamu ichi chekuzvitakura.",
+        "zvingabatsire": "Madzimai mazhinji vanotanga kufunganya kuti vanogona kukasikira kutanga kugomera mwana kunyanya kana vachinzwa marwadzo pasi peguvhu ne kubuda mvura kuzasi .Izvi zvinogona zvichiratidza kutanga kugomera kana kusareva chinhu. Pane ongororo inogona kuitwa kutiratidza zvinenge zvichiitika chaizvo. Fetal fibronectin inowanikwa mu amniotic sac nemuma fetal membranes. Fibronectin iyi inowanikwa kusvika pavhiki remakumi maviri nemaviri uye kubva pavhiki remakumi matatu nemasere. Kana fibronectin iyi ikaonekwa mumvura dzemunzira yemwana pama vhiki aripakati pemakumi maviri nemaviri nemakumi matatu nemasere zvinogona kuratidza njodzi yekuti munogona kukasikira kugomera mwana asati asvika. Kana ikashaikwawo zvinoratidza kuti njodzi yekukasikira kuita mwana ishoma zvikuru kwema vhiki maviru anotevera. Ongororo iyi inoitwa inonzi pap smear.",
+        "zvekuronga_pavhiki": "Tsvagai vanopa rudzidziso rwezvekuzvibatsira .Rudzidziso urwu runopa ruzivo ruzere maererano nezvamungatarisire pakubatsirwa kwenyu uye neanonzi ma relaxation techniques amungashandise pakubatsirwa. Izvi zvinokupai zvekare mukana wekutaurawo nemamwe madzimai anenge akazvitakura .Edzai kupedza zvidzidzo izvi vhiki remakumi matatu nemanomwe risati rapera kuitira kuti panosvika nguva yekubatsirwa munge mapedza. Zvipatara ,ma community centers nema pregnancy centers vanowanzopa zvidzidzo izvi."
       }
     },
     {
       "vhiki": 23,
       "kukura_kwemwana": {
-        "urefu": "11-14 inches (28-36cm) [cite: 538]",
-        "uremu": "1 pound (0.45kg) [cite: 538]",
-        "pfupiso": "Mwana arikuwedzera kusimba. [cite: 538] Bvudzi riri paganda ('lanugo') richatanga kusvibira, zvoita kuti rioneke pa'ultrasound scan.' [cite: 538] Mwana wenyu akutaridzika sekamucheche. [cite: 538]"
+        "urefu": "28-36cm",
+        "uremu": "0.45kg",
+        "pfupiso": "Mwana wenyu ave kurema 1 pound (0,45kg) uye areba 11 -14 inches (28-36cm) .Mwana arikuwedzera kusimba .Mumavhiki anotevera acharamba achifuta .Bvudzi riripaganda remwana rinonzi lanugo richatanga kusvibira izvo zvinabatsira kuti mwana anatsooeneke pamunovhenekwa padumbu (ultrasound scan) .Mwana wenyu akutaridzira sekamucheche."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chenyu chakura kusvika 3.8cm kubva paguvhu, uye mawedzera kurema ne 5.4kg - 6.8kg. [cite: 533] Chibereko chakagara pamusoro pedundira, zvinogona kukonzera kuti weti ibude yega. [cite: 534] Mvura yekuputika shupa haina hwema; kana mukafungidzira kuti haisi weti, fonerai vanoona nezveutano. [cite: 535, 536]",
-        "zvingabatsire": "Kunwa mvura yakawanda kwakakosha. [cite: 540] Kana muchinwa mvura yakakwana, weti yenyu inenge yakacheneruka. [cite: 542] Izvi zvinobatsira kudzivirira kutemwa nemusoro, kurwadza kwechibereko, nehosha yenzira yeweti. [cite: 543, 544]",
-        "zvekuronga_pavhiki": "Kana muchishanda, munofanira kunge makupedzisa kugadzirisa mapepa ezororo. [cite: 546] Munofanira kuudzwa nezvekodzero dzenyu panguva yekuzvitakura. [cite: 547] Zvakakosha kukurukura nemurume wenyu kuti ndiani achachengeta mwana kana madzokera kubasa. [cite: 549]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nematatu mwana anoramba achikura. Vhiki iri rinopa mukana wekuronga pamusoro pekutora zororo kubasa pamwe chete na baba rekuti muzobatsirwe makasununguka. Kukura kwedumbu kunogona kuti guvhu renyu ribude panze asi musatye zvenyu nekuti zvinozodzozesereka pazvaive zviri. Panguva ino munogona kunetsekana ne kurwadza kwemakumbo nemusana ,kutemwa nemusoro ,kubuda zvimvura kuzasi ,kuita madzvanga padumbu nezvimwe zvakadaro zvinowanikwa pachikamu chechipiri chekuzvitakura. Parizvino chibereko chenyu chakura kusvika 1 ½ inches (3.8cm) kubva paguvhu tichienda kumusoro uye mawedzera kurema ne 12-15 ounces(5,4kg -6.8kg ). Hama neshamwari vanogona kukuudza kuti masimbisa or uchiri wakaonda zvisingaenderane nekukura kwepamuviri penyu asi imi musafunganya nezvazvo ,taurai nevanoona nezveutano musati mashandura kudya kwenyu. Chibereko chenyu chakagara pamusoro pedundira rinochengeta weti zvinogona kukonzera kuti weti ibude yega .Dzimwe nguva zvinonetsa kuziva musiyano weweti ne mvura yekuputika shupa .Mvura yekuputika kweshupa inobuda zvine simba uye inoramba ichierera pamusoro pazvo haina hwema. Mukaona mvura ichibuda kuzasi ,edzai kuongorora kuti ine hwema seweti here kana kuti haina .Kana mukafungidzira kuti haisi weti edzai kufonera vanoona nezveutano vakubatsirei.",
+        "zvingabatsire": "Kunwa zviniwa zvakawanda zvikuru mvura zvinokosha chaizvo panguva iyi .Pamusoro pemvura munogona kunwa vegetable juice, fruit juice mukaka nema herbal tea. Musanwe coffee nema sodas nekuti mune caffeine. Pane imwe mishonga inoita kuti muviri wenyu urase mvura zvakanyanya. Kana muchinwa mvura yakakwana weti yenyu inenge yakacheneruka asi kana muchinwa mvura shoma ,inenge yakatsvukurika. Kunwa mvura kunobatsira kudzivirira: Kutemwa nemusoro. Kurwadza kwechibereko. Hosha yenzira yeweti. kuzvimba.",
+        "zvekuronga_pavhiki": "Kana muchishanda munofanira kunge makupendera kugadzirisa mapepa ekuti mupihwe zororo. Taurai nemukuru wepabasa penyu nevekubazi re human resources kuti munge muri pamwe chete. Munofanira kuudzwa nezvekodzero dzenyu panguva yekuzvitakura .Madzimai mazvinji havanatsozivi kuti vanofanira kuguma kushanda rinhi kana vazvitakura .Vamwe vanozoguma mumwedzi wechinomwe kana wechisere asi vamwe vanoshanda kusvika pazuva yekubatsirwa. Hapana chakaipa pazviri zvose .Munofanira kushanda kusvika makuona kuti hamuchazvikwanise kana kuti pane zvinenge zvanetsa pamuri. Munofanira zvakare kufunga pamusoro pezvinotevera: Kana mwana achinge azvarwa muchadzokera kubasa here kana kuti muchambogara kumba? Mukadzokera kubasa ko ndiani achachengeta mwana? Murume wenyu here ?Hama yenyu here ?Mungade kuendesa mwana wenyu ku daycare kana ku mother’s day out program here ?Zvakakosha kusanoronga nyaya idzi nemurume wenyu kuti zvisazokunetsei."
       }
     },
     {
       "vhiki": 24,
       "kukura_kwemwana": {
-        "urefu": "kupfuura 12.5 inches (32 cm) [cite: 559]",
-        "uremu": "1.25-1.5 pounds (0.6-0.7kg) [cite: 559]",
-        "pfupiso": "Pfungwa dzemwana dziri kukura chaizvo. [cite: 560] Ma'taste buds' ave kugadzirwawo, uye mapapu arikuumba zvakakomba. [cite: 560] Mushonga unonzi 'surfactant' unobatsira mapapu kupinza mweya uri kugadzirwawo. [cite: 561]"
+        "urefu": "32cm",
+        "uremu": "0.6-0.7kg",
+        "pfupiso": "Mwana wenyu areba zvinopfuura 12 ½ inches (32 cm) uye ave nehuremu 1 ¼ -1 ½ pounds (0.6- 0.7kg). Pfungwa dzemwana dziri kukura chaizvo panguva ino .Ma taste buds ave kugadzirwawo uye mapapu arikuumba zvakakomba. Mapazi enzira dzinofamba nemweya dzemumapapu ave kugadzirwawo uye nezvinozogadzira mushonga unonzi surfactant .Uyu mushonga unobatsira mapapu kuti apinze mweya zvakanaka .Vana vanozvarwa nguva yavo isati yakwana vanoita dambudziko pakufema nekuda kwekuti zvinogadzira surfactant zvinenge zvisativzvavepo."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Munogona kunzwa chibereko chenyu 5cm pamusoro peguvhu. [cite: 555] Ganda repadumbu nepamazamu rinotatamuka, zvichikonzera kutswinya. [cite: 555] Shandisai mafuta ekuzora. [cite: 556] Maziso enyu anogonawo kuoma kana kurwadza. [cite: 557]",
-        "zvingabatsire": "Kana muchiita dambudziko rechirungurira, munofanira kudya kashoma kashoma. [cite: 563] Kuregedza kudyira dyira kana kudya mave kuda kurara kunobatsirawo. [cite: 563]",
-        "zvekuronga_pavhiki": "Pakati pevhiki 24 ne 28, vanoona nezveutano vanoongorora shuga yenyu muropa. [cite: 565] Ongororo iyi inoona kana mune chirwere cheshuga chepamuviri, icho chinokonzerwa nekutadza kushanda kwe'insulin.' [cite: 566]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nemana ,pfungwa dzemwana dziri kukura nekukasikira uye mapapu ari kukurawo .Mogona kunzwa chirungurira uye kuona kushanduka kweganda renyu. Kunyangwe mamwe madzimai achiri kunzwa havi dzakawanda dzepabonde ,vazhinji vavo vanonzwa kudzikira kwe havi idzi. Munogona kunzwa chibereko chenyu 2 inches (5cm) pamusoro peguvhu renyu. Ganda repadumbu nepamazamu enyu rinotatamuka zvichikonzera kutswinya .Nguva zhinji kutswinya kunokonzerwa nekuomarara kweganda .Kana mukaona izvi zvichiitika shandisai mafuta ekuzora anonyorovesa ganda renyu. Maziso enyu anogona zvekare kuoma kana kurwadza .Munogona kubatsirika nekushandisa misodzi yekutenga kare kuti munyorovese maziso enyu.",
+        "zvingabatsire": "Kana muchiita dambudziko rechirungurira munofanira kudya kashoma kashoma .Madzimai mazhinji vanoti kudya kashanu kana katanhatu kunovabatsira kusaita chirungurira. Kuregedza kudyira dyira kana kudya mave kuda kurara kunobatsira zvakare kurwisa chirungurira.",
+        "zvekuronga_pavhiki": "Pakati pevhiki remakumi maviri nemana nemakumi maviri nemasere vazoona nezveutano vazhinji vanoongorora kuti shuga yenyu yakamira sei muropa .Ongororo iyi inoitwa kuti vaone kuti hamuna chirwere cheshuga chinokonzereswa nepamuviri here. Chirwere cheshuga yepamuviri chinowanzopera hacho panobatsirwa munhu uye chinokonzereswa nekutadza kushanda zvakanaka kwekamushonga kanonzi insulin mumuviri menyu .Zvinogona kuratidza chirwere ichi. Shuga yakawandisa mu weti (izvi hazvirevi kuti matove nechirwere ichi). Kunzwa nyota yakapfurikidza. Kunyanyoenda kunorasa mvura. Kunzwa kuneta. Kunzwa kusvotwa 2-5% yemadzimai akazvitakura inoita chirwere cheshuga .Vanachiremba vanoita ongororo yekutsvaga chirwere ichi pakati pevhiki remakumi maviri nemana nevhiki makumi maviri nemasere nekuti ndipo panogadzirwa mishonga yakawanda wanda nechevakuru .Kana zvikaonekwa kuti shuga yenyu yakakwira panoita zvakare ongororo yepamusoro kuti zvinatsozivikanwa kuti mune shuga iyi here kana kuti hamuna."
       }
     },
     {
       "vhiki": 25,
       "kukura_kwemwana": {
-        "urefu": "13 inches (33cm) [cite: 578]",
-        "uremu": "1.5-1.75 pounds (0.7-0.8kg) [cite: 578]",
-        "pfupiso": "Mwana ari kusimba, izvo zvinoita kuti ganda rake risanuke. [cite: 578] Kana mwana aine bvudzi, ruvara rwacho runenge rwava kuoneka. [cite: 579] Kuona kuti mwana mukomana here kana musikana kunogona kuitwa ne'ultrasound' kana 'NIPT' (noninvasive prenatal testing). [cite: 580, 581]"
+        "urefu": "33cm",
+        "uremu": "0.7-0.8kg",
+        "pfupiso": "Mwana wenyu areba 13 inches (33cm) uye ave kurema 1 ½ -1 ¾ pounds (0.7 -0.8kg). Mwana wenyu arikusimba kunyangwe zvikasaoneka nemaziso enyu .Izvi zvinoita kuti ganda rake ritasanuke. Kana mwana wenyu aine bvudzi ,ruvara rwacho nekusimba kwaro kwave kuoneka panguva ino kunyangwe zvazvo zvichizokwanisa kushanduka pakuzvarwa kwake. Kuona kuti mwana mukomana here kana kuti musikana zvinogona kuitwa ne ultrasound, amniocentesis, chorionic villi sampling (CVS) ne noninvasive prenatal testing (NIPT) .NIPT kuongororwa kunoitwa ropa kunoratidza kuti mwana mukomana here kana kuti musikana uye zvimwewo zvirwere .Inogona kuitwa kubva pavhiki repfumbamwe asi inonyanyokurudzirwa kuitwa mumadzimai ari panjodzi chete. Amniocentesis inoitwa nekushandisa tsono kutora mvura yemushupa (amniotic fluid) uye inogona kuitwa pakati pevhiki regumi neshanu nevhiki remakumi maviri .Chorionic villi sampling ndeyekutora kanyama pane chevakuru uye inogona kuitwa pakati pevhiki rechisere nere gumi .Ongororo idzi ,amniocentesis ne CVS dzine njodzi kumimba dzakaita sekupfuudza saka hadzifanhirwe kushandiswa pamunhu wese akazvitakura. Kana uchifunga kuti ungade kuitwa ongororo idzi ,taura nachiremba wako maererano nenjodzi dzawo."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chenyu chakura kunge bhora renhabvu, uye pamusoro pacho pasvika pakati peguvhu nebhonzo rinobatanidza mbabvu. [cite: 576] Munogona kunzwa chiveve mumaoko, chinonzi 'carpal tunnel syndrome,' chichikonzerwa nekuzvimba nekuwanda kwemvura mumuviri. [cite: 574]",
-        "zvingabatsire": "Munofanira kutanga kufunga nezvezita rekupa mwana. [cite: 585] Zvibvunzei kuti mungade mazita ake atange nemavara api, uye kana paine mazita emadunhurirwa angabve pazita iri. [cite: 588, 589]",
-        "zvekuronga_pavhiki": "Munogona kunzwa kuda kuchengeta mifananidzo ye'ultrasound,' asi zvinogona kuva nenjodzi kuutano. [cite: 592] Munofanira kupihwa mvumo nachiremba kuti mutorwe 'ultrasound scan.' [cite: 592]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nemashanu chibereko chenyu chakura kunge bhora rinotambiswa nhabvu .Mwana wenyu arikuita mafuta uye munogona kuziviswa kuti mukomana here kana kuti musikana. Munombonzwa chiveve mumaoko here ?Kana zvirizvo munogona muine chirwere chinonzi carpal tunnel syndrome chinokonzereswa nekuzvimba nekuwanda kwemvura mumuviri. Chiveve ichi chinopera pamunobatsirwa .Edzai kusararira maoko enyu uye kuzunza maoko mukuswera kwenyu. Chibereko chenyu chakura kunge bhora renhabvu uye pamusoro pacho pasvika pakati peguvhu nebhonzo rinobatanidza mbabvu dzenyu.",
+        "zvingabatsire": "Kunyangwe mukange musati maziva kuti mwana mukomana here kana musikana munofanhira kutanga kufunga nezve zita rekumupa. Munogona makatombokurukurirana nemurume wenyu maererano nenyaya iyi. Zvibvunzei zvinoteverera pamusoro pezita ramuchapa mwana: Mungade mazita ake atange nemavara api? Pane mazita emadunhurirwa angabve pazita iri here? Mamwe mazwi api angaenderane nezita iri?",
+        "zvekuronga_pavhiki": "Munogona kunzwa kuda kuchengeta mifananidzo ye ultrasound yamakaitwa kare .Kunyangwe izvi zvakanaka kuitira kuzorangarira mune ramangwana ,zvinogona kuva nenjodzi kuutano .Ultrasound inoshandisa magetsi kugadzira mifanidzo .Munofanira kupihwa mvumo na chiremba kana nevamwe vanoona nezveutano kuti mutorwe ultrasound scan. Mapoka mazhinji akataura maererano nekeepsake ultrasounds."
       }
     },
     {
       "vhiki": 26,
       "kukura_kwemwana": {
-        "urefu": "13.38 inches (34cm) [cite: 602]",
-        "uremu": "2 pounds (0.9kg) [cite: 602]",
-        "pfupiso": "Tsinga dzemagetsi dzemunzeve dzave kugadzirwa, dzichibatsira kuti mwana atange kunzwa. [cite: 604] Mwana achiri kumedza 'amniotic fluid,' izvo zvinobatsira kugadzira mapapu. [cite: 604] Kana mwana ari mukomana, mabhora ake akutanga kudzika kwaanogara. [cite: 604]"
+        "urefu": "34cm",
+        "uremu": "0.9kg",
+        "pfupiso": "Mwana wenyu areba 13.38 inches (34cm) uye ave kurema 2 pounds (0.9kg). Kukura kurikuita mwana panguva ino kunogona kusanyanyooneka asi imi zivai kuti mwana arikukura zvikuru ave kugadzirira kuzozvarwa. Tsinga dzemagetsi dzemunzeve make dzavekugadzirwa dzichibatsiridza kuti mwana atange kunzwa .Mwana wenyu achiri kumedza amniotic fluid izvo zvinobatsira kugadzira mapapu zvakanaka. Kana mwana wenyu ari mukomana, mabhora ake akutanga kudzika kwaanogara."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chenyu chave kusvika 6.3cm kubva paguvhu. [cite: 599] Panguva yasara, pamuviri penyu panenge pachikura 1.25cm pavhiki. [cite: 599] Munogona kunge mawedzera kurema ne 7.25-10kg. [cite: 600] Kana kutswinya kwakanyanya, munofanira kuona chiremba nekuti zvinogona kunge zviri 'cholestasis of pregnancy.' [cite: 597]",
-        "zvingabatsire": "Munokurudzirwa kudya derere, rine macalories mashoma nema vitamins mazhinji. [cite: 606] Rinobatsira kuti musaite tsvina yakaomarara. [cite: 607] Beans dzine maproteins akawanda uye 'folic acid,' 'iron,' nezvimwe zvakakosha. [cite: 608]",
-        "zvekuronga_pavhiki": "Pamuchanoonekwa, gadzirirai kuongororwa ropa, masoja emuviri ('Rh factor'), ne 'glucose tolerance test' kutarisa chirwere cheshuga. [cite: 611, 612, 613, 614]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nematanhatu mave kutoda kusvika muchikamu chechitatu chekuzvitakura. Pamuchanoona chiremba vachaita ongororo dzavo pamuri. Kuwana hope kunogona kunetsa muchikamu chechitatu ichi zvichikonzerwa nekufunganya ,kurwadziwa nemakumbo nekunyanya kuita weti .Mogona kunzwa kuyswinya mumaoko nemumakumbo .Kana kutswinya uku kusina kunyanya mogona kushandisa mapiritsi anonzi ma antihistamines kana mishonga yekuzora ,asi kana kutswinya kwakanyanya makafanira kuona chiremba nekuti zvinogona zvichikonzerwa nechirwere chechiropa chinonzi cholestasis of pregnancy. Chibereko chenyu chave kusvika 2 ½ inches (6.3cm) kubva paguvhu. Munguva yasara yekuzvitakura pamuviri penyu panenge pachikura ½ inch (1.25cm) pavhiki roga roga .Kana manga muchicherechedza uremu hwenyu uye muchidya zvine utano ,munogona mawedzera kurema ne 16 -22 pounds (7.25 -10kg).",
+        "zvingabatsire": "Munokurudzirwa kudya derere ,rinozivikanwa zvikuru mu Sub Saharan Africa .Derere rine ma calories mashoma zvinobatsira kuti musasimbise uye rine ma vitamins mazhinji (vitamin A, B6,C, thiamine ,riboflavin uye ne zinc ne calcium) .Muderere munowanikwa zvakare dietary fibre inobatsira kuti musaite tsvina yakaomarara. Munokurudzirwa zvekare kudya chikafu chine maproteins akawanda .Beans dzine ma proteins akawanda uye nezvimwe zvakakosha zvinosanganisira folic acid, iron, magnesium, potassium ne ma essential fatty acids. Dzinopa zvekare fibre inodzivirira ma haemorrhoids nekuomarara kwetsvina kunowanzoitika kuvanhu vakazvitakura.",
+        "zvekuronga_pavhiki": "Pamuchanoonekwa zvekare kuchipatara munofanirwa kugadzirira nhaurirano ne ongororo yezvinotevera: Kuongororwa ropa. Kuno ongoororwa masoja mumuviri kutsvaga Rhe negative (Rh factor ). Glucose tolerance test inoitwa kutarisa chirwere cheshuga muvanhu vakazvitakura. Kuchecheudzwa kwemwana. Zvamunofanira kuita nekudya kana mabatsirwa. Kuchengeta ropa rinobva mune chevakuru. Braxton –Hicks contractions."
       }
     },
     {
       "vhiki": 27,
       "kukura_kwemwana": {
-        "urefu": "13.5 inches (35cm) [cite: 630]",
-        "uremu": "2.25 pounds (1kg) [cite: 630]",
-        "pfupiso": "Mwana akugona kuvhara nekuvhura maziso ake. [cite: 631] Ave nenguva yekurara nekumuka, iyo ingasiyana neyenyu. [cite: 631] Munogona kunzwa munhikwi wemwana, izvo zvinoitika uye zvisingafanire kutyiwa. [cite: 632]"
+        "urefu": "35cm",
+        "uremu": "1kg",
+        "pfupiso": "Mwana wenyu areba 13 ¾ inches (35cm) uye ave kurema 2 ¼ pounds (1kg). Pavhiki regumi nerimwe maeyelids emwana anenge akabatana asi kuma vhiki anemakumi maviri nenanomwe nevhiki remakumi maviri nemasere mwana akugona kuvhara nekuvhura maziso ake .Mwana ave nenguva yekurara nekumuka asi inenge yakasiyana neyenyu .Munogona kutanga kunzwa kutamba tamba muchibereko chenyu moshaya kuti chiyi. Zvinogona zvichikonzerwa nemunhikwi wemwana. Izvi zvinhu zvinoitika saka hamufanire kutya uye zvinogona kuitika kakawanda zvikuru pamuviri penyu pakuda kunosvika panova ndipo mapapu emwana ave kuramba achigadzirwa."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Panguva ino, makunzwa mwana achitamba zvikuru. [cite: 627] Pamavhiki anotevera, munogona kuzonzi muverenge kuti arikutamba kangani. [cite: 627] Pamusoro pekurwadziwa musana nemakumbo, vamwe vakadzi vanoita 'haemorrhoids.' [cite: 624]",
-        "zvingabatsire": "Kana muine mota, munokurudzirwa kutenga chigaro chemwana chemumota. [cite: 634] Mucherechedze kuti chinoenderana nemota yenyu uye chakanatsogadzikwa. [cite: 635]",
-        "zvekuronga_pavhiki": "Kana manga musati matanga zvidzidzo zvekubatsirwa nekurera mucheche, munokurudzirwa kuti mutange. [cite: 637] Munofanira kunge mapedza zvidzidzo izvi vhiki re 37 risati rapera. [cite: 637]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nemanomwe matanga chikamu chichitatu chekuzvitakura .Panguva ino mavekunzwa mwana achitamba tamba zvakawedzerwa .Inguva yakanaka kuti mutenge chigaro chemwana chemumota. Pamusoro pekurwadziwa musana nemakumbo ,vamwe vakadzi vanoita ma haemorrhoids muchikamu chechipiri chekuzvitakura. Idzi itsinga dzinofambisa ropa dzinobuda nekunobuda tsvina dzichitswinya ,izvi zvose zvinokonzerwa nekuwanda kweropa mutsinga idzi uye zvichizowedzerwa nekuomarara kwetsvina .Munogona kuderedza marwadzo nekubuda ropa nekushandisa chando, kugara mumvura ine munyu nekushandisa ma hazel pads. Panguva ino makunzwa mwana achitamba tamba zvikuru. Dzimwe nguva mwana anotamba tamba nekuda kwemunhikwi asi dzimwe nguva anenge achingotambawo hako kutedzera kufamba kwemuviri wenyu. Madzimai mazhinji anonyaradzwa zvikuru nekutamba tamba kwemwana uku uye zvinowedzera rudo pakati pemwana namai vake .Madzimai mazhinji anobvunza kuti anofanira kunzwa kutamba uku kakawanda sei .Pamavhiki anotevera munogona kuzonzi muverenga kuti mwana arikutamba kangani asi pari zvino chingoenzanisai kuti aritamba zvakafanana mazuva ose here. Mukaona kutamba kwadzikirira pane zvaaimboita tsvagai rubatsiro kune vanoona nezveutano.",
+        "zvingabatsire": "Kana muine mota munokurudzirwa kutenga chigaro chemwana chemumota .Kana manga musati matsvaga ibvai matomhanyamhanya .Bvunzai mamwe madzimai kana chiremba anoona nezve vana kuti mhando dzinokurudzirwa kutenga dzakaitasei. Kune mhando zhinji asi munofanira kutora inonatsoenderana nemi. Mucherechedze zvakare kuti chigaro ichi chinoenderana nemota yenyu uye kuti chanatsogadzikwa zvakanaka here.",
+        "zvekuronga_pavhiki": "Kana manga musati matanga zvidzidzo zvekubatsirwa nekurera mucheche munokurudzirwa kuti mutange .Rangarirai kuti munofanira mapedza zvidzidzo izvi vhiki makumi matatu nenomwe isati yapera. Kunzai kune vanoona nezve utano kuti zvidzidzo izvi munogona kuzviwana kupi. Kana musina murume ,munogona kukumbira shamwari ,hama kana munhu zvake anogona kuenda nemi kuzvidzidzo izvi kana kuti munotsvaga zvidzidzo zvinongopihwa madzimai ari oga chete .Taisa ma links emapato anogona kukubatsirai pazvidzidzo izvi ,matarisei mugoashandisa."
       }
     },
     {
       "vhiki": 28,
       "kukura_kwemwana": {
-        "urefu": "14 inches (36cm) [cite: 650]",
-        "uremu": "2.5 pounds (1.13kg) [cite: 650]",
-        "pfupiso": "Pfungwa dzemwana dzave kuita mihomba mihomba. [cite: 652] Kukura kwepfungwa kunowedzera. [cite: 653] Ma 'eyebrows' nema 'eyelashes' zvave kuoneka, uye bvudzi riri kuramba richikura. [cite: 653] Mwana ari kuramba achisimbasimba sezvo ari kuita mafuta pasi peganda. [cite: 653]"
+        "urefu": "36cm",
+        "uremu": "1.13kg",
+        "pfupiso": "Mwana wenyu areba 14 ¼ inches (36cm) uye ave kurema 2 ½ pounds (1.13kg). Izvi zvinoratidzika sekunge zvishoma asi rangarirai kuti mwana wenyu achawedzera uremu zvikuru pamavhiki ekupedzisira ekuzvitakura. Pfungwa dzemwana dzakunatsovandudzwa dzichinatsogadzirwa panguva ino. Kubva kare dzanga dzakangotswasanuka asi kutanga vhiki rino dzave kuita mihomba mihomba .Kukura kwepfungwa kunowedzera zvekare. Ma eyebrows nema eyelashes zvave kuoneka zvekare pavhiki28 .Bvudzi rinoramba richikura .Mwana wenyu akuramba achisimbasimba sezvo arikuita mafuta pasi peganda rake .Ichi chikamu chekukura chinoramba chichienderera mberi kusvika mabatsirwa."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Panoperera chibereko pave kusvika 8.9cm kana kupfuura pamusoro peguvhu. [cite: 647] Munogona kunge mawedzera kusimba ne 7.7-10.8kg. [cite: 647] Madzimai mazhinji anotanga kurwadziwa makumbo, kuita tsvina yakaomarara, kushaya hope, nema 'haemorrhoids.' [cite: 648] Mwana anogona kurarama kana akazvarwa kubva pavhiki rino nerubatsiro rwe ICU. [cite: 643] Kubuda ropa pashure pemavhiki 28 kunogona kukonzerwa ne 'placenta previa,' iyo inoisa njodzi kuna amai nemwana. [cite: 643]",
-        "zvingabatsire": "Zvakanaka kutanga kugadzirira rwendo rwekuenda kunobatsirwa kuchipatara. [cite: 655] Ngwarirai kuti mugare nenhamba dzerunhare dzemurume wenyu, uye gadziriraiwo nzira dzekuenda kuchipatara. [cite: 656, 657]",
-        "zvekuronga_pavhiki": "Pamuchaenda kunoongororwa, gadzirirai kupihwa 'Rhogam' kana muine 'Rh factor.' [cite: 661] Pachavewo nehurukuro pamusoro pekucherechedza kutamba kwemwana, zvidzidzo zvekubatsirwa, uye kusarudza pakati pekuyamwisa kana kushandisa bhodhoro. [cite: 662, 663]"
+        "kushanduka_kwemuviri": "Pavhiki 28 munenge makuenda kuchipatara kakati wandei .Ndiyo nguva zvekare yekuronga rwendo rwamuchazoita makuenda kunobatsirwa. Mave muchikamu chechitatu chekuzvitakura zvino! Mave kusvika kumagumo kudai muchatanga kunzwa kuneta neta nekusagadzikana .Kurwadziwa rwadziwa kunoitika kazvhini uye mamwe madzimai anoita inonzi symphysis pubis dysfunction (SPD) iyo inoitika kana ma ligaments epa pubic bone anyanyopfawisa. Vhiki rino rinonzi vhiki re age of viability ,zvichireva kuti kana mwana akazvarwa kutanga pavhiki rino anogona kurarama nerubatsiro rwe ICU.Kubuda ropa kuzasi ma vhiki 28 apfuura kunogona kukonzerwa nechirwere chinonzi placenta previa icho chinoisa njodzi kuna amai nemwana. Placenta previa inoitika kana chevakuru chisiri kuvhara zvachose kana kuti kuvhara mbijana muromo wechibereko. Tsvagai chiremba kana mukaona ropa richibuda kuzasi sezvo zvichigona kukuisai panjodzi. Vhiki nevhiki chibereko chenyu chirikuramba chichikura .Panoperera chibereko pave kusvika 3 ½ inches (8.9cm) kana kupfura pamusoro peguvhu. Munogona mawedzera kusimba ne 17-24 pounds (7.7-10.8kg ). Kurukurai nezvekusimba kwenyu pamuchaenda kunoonekwa zvekare kuchipatara .Muchikamu chechitatu chekuzvitakura umu ,munogona kuona zvamave kunzwa zvasiyana nezvamaisimbonzwa .Madzimai mazhinji anotanga kurwadziwa makumbo, kuita tsvina yakaomarara ,kushaya hope nema haemorrhoids.",
+        "zvingabatsire": "Munogona kunzwa sekuti kubatsirwa kwenyu kuchiri kure asi zvakanaka kuti mutange kugadzirira rwendo rwekuzoenda kunobatsirwa kuchipatara .Izvi zvinobatsira kunyanya mukazotanga kugomera nguva isati yakwana. Ngwarirai kuti mugare ne number dzerumbozharunhare rwe murume wenyu kuitira kuti muzomufonere kana nguva yenyu yasvika. Zvakanaka kuronga kuti mungabate ani mumwe kuitira kana murume wenyu asina kudaira runhare. Pamusoro pezvo munogona kutanga kutarisa kuti mungashandise nzira ipi kuenda kuchipatara .Vamwe varume vanofarira kuita izvi sezvo zvichivapa mukana wekuratidza ungwaru hwawo kutsvaga nzira inochimbidza kukusvitsai.",
+        "zvekuronga_pavhiki": "Pamuchaenda kunoongororwa kukura kwemwana kuchipatara ,makafanira kugadzirira zvinotevera: Kupihwa Rhogam kana makaonekwa mune Rh factor .Kana makaonekwa musina Rh antibody ,munozopihwa rhogam iyi pavhiki 28 uye pamunozobatsirwa. Nhaurirano pamusoro pekuita chart rekutamba kwemwana. Nhaurirano pamusoro pekunyora pasi muchiverenga pamunonzwa kukava kwemwana. Zvidzidzo zvekubatsirwa. Nhaurirano pamusoro pekuyamwisa nekushandisa bhodhoro pakunwisa mwana mukaka. Muchange makunoonekwa kuchipatara panopera mavhiki maviri pega pega kusvika masvika pavhiki makumi matatu nenhanhatu. Kumberi kwevhiki makumi matatu nenhanhatu muchange makuonekwa vhiki rega rega."
       }
     },
     {
       "vhiki": 29,
       "kukura_kwemwana": {
-        "urefu": "14.5 inches (37cm) [cite: 676]",
-        "uremu": "2.75 pounds (1.25kg) [cite: 676]",
-        "pfupiso": "Mwana wako ava kukura nekukasika. [cite: 677] Musoro wake uri kuramba uchikura nekuda kwekukura kwepfungwa. [cite: 677, 678] Mhasuro nemapapu zviri kuramba zvichikura. [cite: 678]"
+        "urefu": "37cm",
+        "uremu": "1.25kg",
+        "pfupiso": "Mwana wako anenge areba 14 1/2 inches(37cm) achirema 2 3/4 pounds(1.25kg). Mwana wako ava kukura nekukasika panguva iyi. Sezvinotarisirwa, mwana wako ari kuramba achiwedzera uremu uye musoro wake uri kuramba uchikura. Izvi zvikonzerwa nekukura kuri kuita pfungwa izvo zvakatanga pavhiki remakumi maviri nesere. Mhasuro nemapapu zviri kuramba zvichikura. Nokuti pane kukura kwakanyanya kuri kuitika panguva iyi, zvakakosha kuti uwane kudya kwakakwana nekuzorora kwakakwana. Unofanira kunge uchiwana kudya kwakaita semaprotein, vitamin C, folic acid, iron and calcium. Zvinhu zvaungadya zvinowanikwa paEssential Nutrients and Vitamins for pregnancy. Kana uchine mubvunzo pamusoro pezvekudya nemavitamins ekutora, bvunza chiremba wako."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Kurema kwako kunenge kwawedzera ne 8.6-11.3kg. [cite: 672] Kumusoro kwechibereko chako kunenge kuri 8.9-10cm kubva paguvhu. [cite: 672] Constipation inogona kukonzera marwadzo mudumbu. [cite: 673] 'Colostrum,' mukaka wekutanga, unogona kutanga kubuda mumazamu. [cite: 669]",
-        "zvingabatsire": "'Dawa community healthcare worker' anobatsira mai kuti vazvare zvakanaka. [cite: 683] Vanokushanyira kakawanda uye vanouya kuzokuona pachavo. [cite: 685, 687]",
-        "zvekuronga_pavhiki": "Kuti udzivirire 'constipation,' idya zvikafu zvine 'fibre,' imwa mvura yakawanda, uye ita ma'exercises.' [cite: 690, 691, 692] Dzikisa kana kumira kutora 'iron supplement.' [cite: 694]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi maviri nepfumbamwe zvakakosha kuti unge une kudya kwakakwana uchiwana kuzorora kwakakwana. Iyi inguva huru yekutaurirana nemurume wako panyanya dzeurongwa hwekuzvara mwana. Sezvo muviri wava kugadzirira kuzoyamwisa mwana unogona kuona mukaka weyellow uchibuda kubva kumazamo ako. Pamukaka uyu ndipo panozobva mukaka wemwana, uye unobetsera kuti mwana akwanise kuzorarama panze kana achinge azvarwa. Panguva ino kurema kwako kunenge kwawedzera ne19-25pounds(8,6-11.3kg). Kumusoro kwechibereko chako kunenge konzikwa 3 1/2-4inches(8.9-10cm) kubva pamusoro peguvhu rako. Vhiki rakapera takataura nezvemarwadzo anowanza kuita kana pamuviri pavakunopera. Constipation muenzaniso wezvinowanza kuitika kana une pamuviri, uye inogona kukonzera marwadzo kana kusagadzikana mudumbu, kusabudisa tsvina kwenguva refu nekubudisa tsvina yakaomarara. MaLaxative pills nemamineral oils haafanire kushandiswa kurapa constipation kana munhu ane pamuviri.",
+        "zvingabatsire": "Dawa community healthcare worker anobatsira mai kuti vazvare zvakanaka, kunyange mai vachida un-medicated birth kana kuita ceaserian section yakarongwa. MaCommunity health workers anokurudzira kubatikana kwemurume nekusimbisa mukadzi. Dzidza zvakakoshera kuita Dawa community healthcare worker. Anokushanyira kakawanda. Anouya kuzokuona iye pachake. Akadzidzira basa iri zvakakwana.",
+        "zvekuronga_pavhiki": "Tevedzera zviri pasi apo kana uchida kudzivirira constipation kana kuzvirapa kana ichinge yakubata. Idya zvikafu zvine fibre yakawanda zvakaita semichero, miriwo, breakfast cereals, whole grain bread, prunes and bran. Imwa mvura yakawanda, imwa pakati pemakapu gumi kusvika gumi nemaviri. Ita maexercises:famba-famba, dhidha, ita maexercises ari pakati nepakati kwe20-30 minutes katatu pavhiki, izvi zvinobatsira kufamba kwetsvina mumatumbu. Shandisa mishonga inoti Colace neMetamucil inowanika over-the-counter kana zvichibvumirwa nachiremba wako. Dzikisa kana kumira kutora mairon supplement. Vamwe vakadzi vanogona kuudzwa kuita zvavasingatarisire nana chiremba wavo. Izvi zvinosanganisira zvakasiyana-siyana sekunzi varare pamubhedha nguva dzose. Kana usinganzwisise zvauri kunzi uite nachiremba wako mubvunze kuti zvinobatsireyi zvauri kunzi uite. Piwa ruzivo rwakakwana pane zvauri kuda."
       }
     },
     {
       "vhiki": 30,
       "kukura_kwemwana": {
-        "urefu": "15.15 inches (38.5cm) [cite: 707]",
-        "uremu": "3 pounds (1.4kg) [cite: 707]",
-        "pfupiso": "Maziso emwana anenge akura, uye anenge ava kuziva musiyano wechiedza nerima. [cite: 709] Vana vepavhiki 30 vanogona kutevera chiedza nemaziso avo. [cite: 710] Vachangozvarwa vanogona kungotarisa zvinhu zviri mainches mashoma kubva kumeso kwavo. [cite: 711]"
+        "urefu": "38.5cm",
+        "uremu": "1.4kg",
+        "pfupiso": "Mwana wako akura kusvika pa15.15 inches(38,5cm) pakureba achirema zvinogona kusvika 3pounds(1.4kg). Apo mwana wako ari kuramba achikura anenge ava kutora nzvimbo yakakura muchibereko chako. Unogona kunzwa kunge muviri wako usingachakwane mwana, asi unozvigadzirisa nokutendera kuti chibereko chako chikure kusvika pasi pembabvu. Maziso emwana wako anenge akura, uye mwana wako anenge ava kuziva musiyano wechiedza nerima. Vana vava pavhiki remakumi matatu vanogona kutevera chiedza nemaziso avo. Kana mwana achinge azvarwa anopedza nguva yake zhinji akavhara maziso. Izvi ndizvo zvinotarisirwa kuitika. Vana vachangozvarwa vanogona kungotarisa zvinhu zviri mainches mashoma kubva kumeso kwavo. Kuona kwemunhu mukuru i20/20,yemwana achangozvarwa i20/400."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Unogona kutanga kunzwa kukurumidza kuneta. [cite: 701] Kana uri kutadza kurara, unogona kunoona chiremba wako. [cite: 702] Muviri wako unenge uchigadzira mahormones anoita kuti majoints apere simba, izvo zvinogona kuita kuti tsoka dzikure. [cite: 703, 704]",
-        "zvingabatsire": "Iyi inguva yekufunga nezvenzira dzekupodza marwadzo dzaungawana panguva yekuzvara. [cite: 714] Ita tsvakurudzo yako wega kuti uite sarudzo ine uchenjeri. [cite: 715] Nzira dziripo dzinosanganisira 'natural childbirth,' 'local anesthesia' (epidural), 'narcotics,' uye 'patterned breathing.' [cite: 718, 719, 20, 722]",
-        "zvekuronga_pavhiki": "Vakadzi vakawanda vanochema nekurwadziwa nemusana panguva iyi. [cite: 714] Funga nezvenzira dzekupodza marwadzo paunozvara. [cite: 714]"
+        "kushanduka_kwemuviri": "Pavhiki iri unogona kutanga kunzwa kuneta nekupera simba pamajoints. Iyi inguva yekufunga nezvenzira dzekupodza marwadzo achaitika kana wozvara. Kuvava, nekuzvimba, nekutema nechirungurira hazvisati zvapera. Mascratch marks aya kuita achinatsa kuoneka zvakare. Mastreaks ered kana pink haadziviririke asi anozopera panounozvara. Unotanga kuona kuti wava kukurumidza kuneta panguva iyi yekupedzisira kwepamuviri. Zvinogona kuva izvo kana uri kutadza kurara zvakanaka pausiku. Vamwe vakadzi vanozama kuchinja mativi ekurara nawo kuti varare zvakanaka. Kana uri kurwara nekushaya hope zvichiramba zvichiwedzera, ugona kunoona chiremba vako. Patrimester yechitatu unogona kuita mamood swings. Vamwe venyu vanogona kunge vatombozvinzwa pamuviri pachangotanga. Pamusoro pazvo, muviri wako unenge uchigadzira mahormones anoita kuti majoints ako apere simba. Izvi zvinokonzera kuti tsoka dzako dzikure. Vamwe vakadzi vanotaura kuti tsoka dzavo dzinowedzera neone shoe size panguva yekuzvitakura. Izvi zvinozoramba zvakadaro.",
+        "zvingabatsire": "Vakadzi vakawanda vanochema nekurwadziwa nemusana panguva iyi yepamuviri.",
+        "zvekuronga_pavhiki": "Iyi yava nguva yekuti ufunge nezve nzira dzekupodza marwadzo dzaungawana panguva yekuzvara. Haufanire kungotaurirana chete nachiremba pamusoro penzira idzi chete, asi ita tsvakurudzo yako wega pamusoro penzira dzakasiyana-siyana kuti ugoita sarudzo ine uchenjeri. Nzira dziripo dzaungawana dzinoti: Natural childbirth technique. Local anesthesia - inosanganisira pudendal nerve block, spinal block ne epidural. General anesthesia - haiwanze kushandiswa pakuzvara nekuti inokonzera complete loss of sensation neconsciousness. Narcotics - anowanza kushandiswa pakuzvara nevakadzi vanenge vachida nzira dzekupedza marwadzo dzisina kubaiwa-baiwa mukati. Donzvo remanarcotics ndere kubvisa kutya nekuita kuti akwanise kutiwira macontractions. Patterned breathing - inzira dzakasiyana-siyana dzekufema nadzo dzine marates nemadepths akasiyana kuitira kuti mukadzi adzikame. Relaxation techniques for labour - inoshandiswa ichiwedzera pane ari pamusoro kuti ma masenses ose abatanidzwe. Kuchengetedza ropa record yemwana inzira yekudzivirira mwana pane ramangwana rake kubva kuzvirwere zvinozobatwa mangwana zvichida kuzorapwa nemastem cells ari muropa record rakachengetedzwa."
       }
     },
     {
       "vhiki": 31,
       "kukura_kwemwana": {
-        "urefu": "kupfuura 15.5 inches (39.4 cm) [cite: 735]",
-        "uremu": "3.5 - 4 pounds (1.6 - 1.8 kg) [cite: 735]",
-        "pfupiso": "Mwana ari kuramba achiwedzera uremu nekukura. [cite: 735] Mafuta ari pasi peganda rake arikuwedzera, izvo zvinomupa chitarisiko chemwana achangoberekwa. [cite: 736] Pakuzvarwa, vana vazhinji vanenge vave kurema 3-3.4kg. [cite: 736]"
+        "urefu": "39.4cm",
+        "uremu": "1.6-1.8kg",
+        "pfupiso": "Mwana ave neuremu unosvika 1.6-1.8kg, iye achireba 39cm. Mumavhiki anotevera achanyanya kuwedzera uremu nekukura. Pakuzvarwa vana vazhinji vanenge vave kurema 3- 3.4kg uye vavekureba 48.3-53.3 cm. Mafuta emuviri arikuwedzera zvakare kuzobatsira kuchengetedza kudziya kwemuviri achinge azvarwa."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Munogona kuona mukaka wekutanga ('colostrum') uchibuda mumazamu. [cite: 729] Munogona kushandisa 'nurse pads' kuti usatotesa hembe. [cite: 730] 'Braxton Hicks contractions' (kumonya kwechibereko) dzinoitika kwechinguva chipfupi, uye dzinoita kuti chibereko chigadzirire kuzvara. [cite: 731, 732] Zvimwe zviratidzo zvekutanga kwenhumbu zvinogona kudzoka. [cite: 727]",
-        "zvingabatsire": "'Haemorrhoids' dzinowanzoitika pachikamu chechitatu chekuzvitakura. [cite: 740] Munogona kuzvirapa nekushandisa 'baking soda,' kugeza mumvura inodziya, kana kushandisa 'lemon juice.' [cite: 742, 743, 745] Zvinonyanyobatsira kudzivirira 'constipation.' [cite: 748]",
-        "zvekuronga_pavhiki": "Inguva yakanaka yekuongorora kana muchazoda kuyamwisa kana kushandisa bhodhoro. [cite: 750] Munogonawo kukurukura nachiremba nezvekuchengeta 'cord blood' yemwana. [cite: 750]"
+        "kushanduka_kwemuviri": "Pavhiki rino munogona kutanga kunzwa kumonya monya kwenhumbu (Braxton Hicks contractions) uye kutanga kubuda mukaka mumazamu. Zvimwe zvaiitika muchirikwekutanga kwenhumbu sekurwadza kwemazamu, kurukutika, kuita weti kakanyanya zvinogona kumbodzoka futi, asi zvinozopera. Munogona makaona mukaka uchibuda mumazamu. Uyu mukaka wekutanga kubuda panguva yekuzvitakura uye panozvarwa mwana kugadzirira pamunenge makuzoyamwisa. Munoshandisa manurse pads kuti mukaka uyu kana uchibuda usatotese hanzu. Braxton Hicks contractions kumonya monya kunoita chibereko panguva yekuzvitakura. Kumonya uku kunoitika kwega, kwechinguva chipfupi pfupi zve30-60 seconds kusvika maminitsi maviri zvekuti dzimwe nguva hamutombozvinzwi. Zvinoita zvichiwedzera apo mavhiki achiwedzera kusvika panguva yekuzvara. Chibereko chinenge chichigadzirira nguva yekuzozvara. Zvakanaka kudzidzira ma breathing exercises kuitira pamunge mavekuzvara mwana kugomera kuita nyore.",
+        "zvingabatsire": "Panguva yamunenge makazvitakura ,kubuda musana(haemorrhoids) kunogona kuitika. Mahaemorrhoids maveins anobuda kunzira inobuda netsvina. Dimwe nguri anogona kurwadza kana kuita kuti mutadze kunyatsogara zvakanaka. Anowanzobuda pachikamu chechitatu chekuzvitakura zvichikonzerwa nekutsimbirira kwemwana, kunzwa kufufutirwa mudumbu kakawanda, kuramba makamira kwenguva yakareba kana kuti muine makore akatiwandei. Mahaemorrhoids anopera muchinge mazvara, asi munogona kuita izvi kuti musanyanye kunetsekana nawo: Kushandisa baking soda panzvimbo inovava yacho. Kugeza mumvura inodziya ine baking soda. Kushandisa lemon juice. Herbal sitz bath. Kushandisa matucks pads. Zvinonyanyobatsira kudzivirira kufufutirwa(constipation). Kurukurai nachiremba wenyu kana paine mushonga ungashandiswe pakubatsira izvi.",
+        "zvekuronga_pavhiki": "Inguva yakanaka kuongorora kana muchazoda kuyamwisa kana kushandisa bhodhoro. Mokwanisa kukurukura nachiremba kana zvichiita kuchengeta cord blood kuzoshandisa muupenyu hwemwana kana chinge aita zvimwe zvirwere kana zvichiitwa munyika yenyu."
       }
     },
     {
       "vhiki": 32,
       "kukura_kwemwana": {
-        "urefu": "40.6cm [cite: 759]",
-        "uremu": "1.8-2kg [cite: 759]",
-        "pfupiso": "Zvigunwe zvemumaoko nemutsoka zvaumbwa. [cite: 760] Mapapu achiri kukura. [cite: 760] Mabhonzo emuviri avepo, kunyange asati anyatsosimba. [cite: 760]"
+        "urefu": "40.6cm",
+        "uremu": "1.8-2kg",
+        "pfupiso": "Mwana ave neuremu unosvika 1.8-2kg, iye achireba 40.6cm Zvigunwe zvemumaoko nemutsoka zvaumbana, Mapapu achiri kukura. Mabhonzo emuviri avepo nyangwe hazvo asati anyatsosimba."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chenyu chinenge chakura 12cm kudarika pamusoro peguvhu. [cite: 756] Kukura uku kunogona kukonzera chirungurira nekukufemerai. [cite: 756] Muviri uri kuwedzera huremu hunosvika 0.5kg vhiki rega rega. [cite: 757]",
-        "zvingabatsire": "Zvimwe zvingabatsire kuderedza 'Braxton Hicks contractions' zvinosanganisira kushandura chimiro, kugeza nemvura inodziya, uye kunwa mvura kana mukaka. [cite: 763, 764, 765, 766, 767]",
-        "zvekuronga_pavhiki": "Kana pasina zvikonzero, manga muchiona chiremba mwedzi wega wega, asi izvi zvinogona kushanduka kuita mavhiki maviri ega ega. [cite: 770, 771] Mukufamba kwenguva, munogona kutanga kuenda vhiki rega rega. [cite: 772]"
+        "kushanduka_kwemuviri": "Panguva ino munenge kuenda kunotariswa mavhiki maviri ega ega. Ndiyozve nguva yekukurukura nachiremba kana zvichikwanisika kuchengeta cord blood remwana. kubva pavhiki makumi maviri pamwe manga muchinzwa kumonyana kwechibereko kunge mave munguva yekuzvara. Zvinowanzoitika kwechinguva chipfupi pfupi, Hazvifaniri kurwadza kana kuitika kwenguva refu, zvikadaro munogona kunge nave kukurumidzisa kuzvara, munofanira kuudza chiremba wenyu nekukurumidza. Ikozvino chibereko chenyu chinenge chakura 12cm kudarika pamusoro peguvhu. Kukukura uku kunowedzera kutsimbirira pane dumbu renyu zvinokenzera chirungurira uye kutsimbirira chipfuva mukati zvinogona kuita kuti mufemereke. Muviri urikuwedzera huremu hunosvika 0.5kg vhikiii rega rega uye ropa remuviri richiwandawo zvichienderana nezvinoda muviri wevakazvitakura.",
+        "zvingabatsire": "Vhiki rapfuura takatanga kukurukura nezvekumonya monya kwechibereko (Braxton hicks contractions). Ndezvipi zvimwe zvingabatsire kuti zviite nani: Kushanduka chimiro: kana manga makamira munogona kugara pasi, kana kufamba famba zvichidaro. kugeza nemvura inodziya kwemaminitsi asingadariki makumi matatu. kumwe mvura, nyota inogona kuita kuti umonya uku kuwedzera. kumwa mukaka kana svutugadzike. kana izvi zvisina kubatsira munogona kunotaura nachiremba wenyu.",
+        "zvekuronga_pavhiki": "kana pasina zvikonzero pamimba yenyu manga muchiona chiremba wenyu mwedzi wega wega. Izvi zvogona kushanduka kana paine zvikonzero kutanga vhiki rino kuita mavhiki maviri ega ega. Mukufamba kwenguva chiremba anogona kuti muuye vhiki rega rega."
       }
     },
     {
       "vhiki": 33,
       "kukura_kwemwana": {
-        "urefu": "42cm [cite: 787]",
-        "uremu": "2-2.3kg [cite: 787]",
-        "pfupiso": "Mabhonzo emuviri ari kuita achisimba. [cite: 787]"
+        "urefu": "42cm",
+        "uremu": "2-2.3kg",
+        "pfupiso": "Mwana aveneuremu unosvika 2-2.3kg, iye achireba 42cm asi zvinogona kusiyana siyana pavana. Mabhonzo emuviri arikuita achisimba."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Muviri wenyu unenge wawedzera ne 10-12kg. [cite: 782] Kana shupa ikaputika, munoona tumvura tunoerera nemumakumbo. [cite: 783, 784] Kana mvura iyi ichinhuwa kana kuva neruvara, zvinogona kuratidza 'infection,' saka kurumidzai kuzivisa chiremba. [cite: 785]",
-        "zvingabatsire": "Hapana chingakutadzisei kuenda pabonde kana muine mimba, kunze kwekunge paine chikonzero chamunenge maudzwa nachiremba. [cite: 789]",
-        "zvekuronga_pavhiki": "Munogona kukurukura nachiremba nezve 'episiotomy' (kuchekwa panzira inobuda nemwana). [cite: 775] Mazuva ano, 'episiotomy' haichanyanyo kushandiswa. [cite: 791] Zvingabatsire kuti musaitwe 'episiotomy' zvinosanganisira kudya kwakakwana, 'Kigels,' uye kupuruzira imba yechibereko. [cite: 792, 793, 794, 797]"
+        "kushanduka_kwemuviri": "Munguva ino mungade kutora matanho ekuti musazoitwe episiotomy. Episiotomy kucheka panzira inobuda nomwana kuti kana kuzvara kuchinetsa mwana akwanise kubuda zvakanaka. Episiotomi inogona kudiwa kana: kari kekutanga kuzvara mwana. Mwana akakurisa. Mwana asina kubuda zvakanaka: (breech position). Kuzvara kuchinetsa zvinoda rubatsiro nemuchina unokweva. Kusvika parizvino muviri wenyu wawedzera ne10-12kg. Pamwe makufunga nezvenguva yekuzvara kuti muchaziva sei kana nguva yacho yasvika. Kana zvavekuda kuitika kunotanga shupa kuputika. Izvi munoona netumvura tunoerera nemumakumbo. Tumvura utwu hatwunhuwi kana kuva neruvara. Asi mukaona ichinhuwa kana ineruvara inogona chiri chirwere(infection), kurumidzai kuzivisa chiremba wenyu.",
+        "zvingabatsire": "Vakadzi vazhinji vanogona kunetsekana panyaya dzebonde. Hapana chingakutadzisei kuenda pabonde kana muine mimba kusatoti paine chikonzero chamunenge maudza nachiremba wenyu.",
+        "zvekuronga_pavhiki": "Munogona kunokurukura nachiremba wenyu maererano nezveepisiotomi. Mazuva ano episiotomi haichanyanyokushandiswa kusatoita inenge yakakoshesa panguva yacho. Zvingabatsire kuti musazoitwe episiotomy: Kudya kwakakwana (ganda rine hutano rino dairira/tatanuka nyore). Kigeu (chiitiko chekusimbisa tsandanyama dzechibereko chako). Chikamu chepiri pagomero rekusungunuka mwana chakanonokera nekudzorereka. Rubatsiro nekudzvanyiwa kwakadziiswa panguva yekusungunuka. Mazano ekupuruzira imba yechi bereko."
       }
     },
     {
       "vhiki": 34,
       "kukura_kwemwana": {
-        "urefu": "44cm [cite: 805]",
-        "uremu": "2.3-2.5kg [cite: 805]",
-        "pfupiso": "Mafuta emuviri wemwana arikuwedzera, izvo zvinozobatsira kuchengetedza kudziya kwemuviri wake achinge azvarwa. [cite: 805] Pfungwa dzake dzichiri kuumbwa. [cite: 806] Mwana akazvarwa panguva ino (gavamwedzi) anokwanisa kurarama. [cite: 806]"
+        "urefu": "44.5cm",
+        "uremu": "2.3-2.5kg",
+        "pfupiso": "Mwana ave kurema 2.3-2.5kg uye areba 44cm. Mumazuva asara aya mafuta emuviri wemwana arikuwedzera, izvi zvinozobatsira kut akwanise kuchengetedza kudziya kwemuviri wake achinge azvarwa. Pfungwa dzake dzichiri kuumbana. Mwana anozozvarwa kwakwana mavhiki makumi matatu nesere kana kupfuura, asi akazvarwa panguva ino (gavamwedzi) anokwanisa kurarama."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Chibereko chenyu chinenge chakura 14cm kudarika pamusoro peguvhu. [cite: 802] Munogona kuona guvhu rave kunyanya kubudikira; munogona kushandisa kabhandeji kana tepi kurivhara. [cite: 803]",
-        "zvingabatsire": "Danho rekutanga regomero rinotanga kusvika muromo wechibereko wavhurika kusvika pa 10cm. [cite: 808] Danho rechipiri nderekuzvarwa kwemwana, uye danho rechitatu nderekubuditsa chevakuru. [cite: 811]",
-        "zvekuronga_pavhiki": "Panguva ino, chiremba wenyu anokurukura nemi nezve 'Group B strep infection,' mazuva ekuonekwa, uye mishonga yamungade pakugomera. [cite: 813, 814, 815, 817]"
+        "kushanduka_kwemuviri": "Panosvika vhiki rino mapapu emwana anenge akura zvakafanira. Chiremba wenyu anogona kukukurudzirai kuti mutange kupuruzira nzira yechibereko kuti pasazode episiotomy pakuzvara. Kwangosara mavhiki mashomani kuti hosha dzemimba dzichipera. Mwana avekuita achiwedzera kutamba- tamba munhumbu. Ikozvino chibereko chenyu chinenge chakura 14cm kudarika pamusoro peguvhu. Zvakakosha kuziva kut zvionogona kusiyana siyana pavakadzi asichikuru ndechekuti chibereko chirikukura zvakafanira. Munogona kuona guvhu rave kunyanya kubudikira chero makapfeka hembe. Zvinobatsira kana muchida, kushandisa kabhandegi kana tepi kuvhara.",
+        "zvingabatsire": "Danho rekutanga regomero- rinotanga panotanga kugomera kusvika muromo wechibereko wavhurika kusvika pa10cm. izvi zvinotoranguva inoita maawa gumi kusvika makumi maviri zvichienderana nekuti inhumbu yekutanga here kana dzinotevera. Kan iri nhumbu yekutanga zvinotora nguva yakatirebei. Panguva iyi ndipo panoenda vakadzi vazhinji kuchipatara, chibereko chichimonya-monya zvakawedzera. Danho rechipiri regomero- kuzvarwa kwemwana. Zvinotoranguva ndefu isangadariki awa Danho rechitatu regomero-kubuditsa chevakuru, zvinotora maminutes mashoma, kana shanu.",
+        "zvekuronga_pavhiki": "Panguva ino chiremba wenyu anokurukura nemi pane zvinotevera: Kutariswa Group B strep infection. Mazuva ekuonekwa nachiremba kusvika pakuzvara uye mushure mekunge mazvara. Kuronga chipatara chamuchazonozvarira. Mishonga yamungade kuzoshandisa kupedza marwadzo pamuchange muchigomera. Kana muchachekwa dumbu. Nzira dzekudzivirira pamuviri dzamungade kushandisa muchinge mazvara."
       }
     },
     {
       "vhiki": 35,
       "kukura_kwemwana": {
-        "urefu": "46cm [cite: 829]",
-        "uremu": "2.5-2.7kg [cite: 829]",
-        "pfupiso": "Kukura kwake kwave kutotsaruka. [cite: 830] Itsvo dzanyatsokura, uye chiropa chave kutanga kushanda. [cite: 830] Kutamba kwake hakufaniri kushanduka, kunyange nzvimbo yave shoma. [cite: 831]"
+        "urefu": "43.2-45.7cm",
+        "uremu": "2.5-2.7kg",
+        "pfupiso": "Mwana ave kurema 2.5-2.7kg uye areba zvinosvika 46cm. Kukura kwake kwavekutotsaruka panosvika vhiki rino. Itsvo dzanyatsokura, chiropa yave kutanga kushanda. Kutenderera kwake munhumbu kunogona kushanduka nekuti nzvimbo yave shoma asi kutamba tamba kwake hakufaniri kushanduka."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Muviri hauchanyanyo kuwedzera huremu; unenge wawedzera ne 10.9-13.2kg. [cite: 825] Kushaya hope kunogona kutanga. [cite: 826] Kufemereka pamusoro kunodzikira kana mwana adzika mutsandanyama ('pelvis'), asi izvi zvinowedzera kuenda kuchimbuzi. [cite: 826, 827]",
-        "zvingabatsire": "Zvakanaka kugadzirira chiremba wevana ('paediatrician') achazomuona. [cite: 833] Munogona kufanobvunza nezve maimyunisesheni uye zvekuita kana paine dambudziko nemwana. [cite: 835]",
-        "zvekuronga_pavhiki": "Chiremba wenyu anogona kutanga kukuonai vhiki rega rega. [cite: 837] Vachiongorora kutamba kwemwana, uye munogona kuzviitawo mega, muchiverenga nguva yaanotora kutamba kagumi. [cite: 837, 838] Munofanira kunzwa kutamba kwake kagumi mumaawa maviri. [cite: 840]"
+        "kushanduka_kwemuviri": "Panosvika vhiki rino kufemereka pamusoro kunogona kwawedzera, uye muchinzwa mwana kutamba zvakawedzera. Yave nguva yakanaka chose kutanga kutarisa kuti mwana anotamba kakawanda zvakadii pazuva Sezvo nguva yekugomera yavekuswedera pedyo, muchaona kuti kumonyana-monyana kwemudumbu kuya kurikuita kuchiwedzerao. Tinovimba kuti panguva ino mavekuziva musiano wekumonya uku (Braxton Hicks contractions) ne kumonya kwemunhu ave kuda kuzvara (labor). Ikozvino muviri hauchanyanyokuwedzera huremu, Pakuzvitakura mawedzera huremu hunosvika 10.9-13.2kg. Kana musiri kunyatsonzwisisa huremu hwenyu, muchifungidzira kuti yakanyanyisa bvunzai chiremba wenyu. Kushaya hope kunogona kutanga kuitika pamavhiki ano. Kufemereka pamusoro kunogona kuchiripo, nekufamba kwenguva mwana anodzika mutsandanyama (pelvis) izvi zvoita kuti kutsimbirira kwemwana nechibereko pachipfuva zvoita kut mukwanise kufema zvakanaka. Asi kudzika kwemwana uku kunotsimbirira dundira zvoita kuti muende kuchimbuzi zvakanyanya.",
+        "zvingabatsire": "Sezvo mwana avepedyo kuuya, zvakanaka chose kugadzirira chiremba wevana( paediatrician) achazomuona. Kururkurai nachiremba wenyu, hama neshamwari kana paine wavanoziva munzvimbo yamunogara. Munogona kufanobvunza nezve maimmunisation, zvekufonera chiremba panguva dzakafanira kana maita dambudziko nemwana.",
+        "zvekuronga_pavhiki": "Pamavhiki ano chiremba wenyu anogona avekukuonai vhiki roga roga kusvika pamunozvara. Uye achiongorora kutamba tamba kwemwana. Munogana kuongorora kutamba tamba kwemwana mega, muchiverenga nguva yaanotora kufamba, kukika kana kutendera kagumi. Pamunocherechedza kutamba kwake tarisai izvi. Munofana kunzwa kukika kwake kagumi mumahour maviri. Zvinyorei pasi. Kana musina kunzwa kukika uku mumahour maviri munombomira kweamwe mahour mashomane mozotangidza zvakare. Mukaona kutamba kwakwe kwakadzikira kwemazuva udzai chiremba wenyu."
       }
     },
     {
       "vhiki": 36,
       "kukura_kwemwana": {
-        "urefu": "44.5-48.3cm [cite: 850]",
-        "uremu": "2.6-3.1kg [cite: 850]",
-        "pfupiso": "Vhudzi ('lanugo') riri paganda remwana ravekupera. [cite: 850] Mwana anofanira kunge aine musoro wakatarisa kuzasi ('cephalic position'). [cite: 851] Kana asati, chiremba anogona kushandisa nzira dzekuti abude zvakanaka. [cite: 852]"
+        "urefu": "44.5-48.3cm",
+        "uremu": "2.6-3.1kg",
+        "pfupiso": "Mwana ave kurema 2.6-3.1kg uye areba zvinosvika 44.5-48.3cm. Vhudzi (lanugo) riri paganda remwana ravekupera kuchisara pamafuta anochengetedza ganda remwana. Ikozvino mwana musoro wavekuzasi(cephalic position), Kana asati adaro mupei mavhiki rimwe kana maviri anotevera kuti agadzirike zvakanaka. Kana asina pakuzvara chiremba vanogona kushandisa nzira dzekuti akwanise kubuda. Muzoverenga nezvemabreech position."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Pamwe marukutika nekukura kwedumbu. [cite: 847] Munogona kunzwa kuti kumonya ('Braxton Hicks contraction') kuri kuwedzera. [cite: 848] Mwana ari kudzika mutsandanyama, zvoita kuti mufeme zvakanaka. [cite: 845]",
-        "zvingabatsire": "Shandisai 'nursing bra' kana mazamu achirwadza makarara. [cite: 854]",
-        "zvekuronga_pavhiki": "Gadzirirai zvamungade kuzoshandisa kuchipatara. [cite: 844] Zvingadiwe naAmai zvinosanganisira 'medical insurance card,' 'breast pads,' uye 'sanitary pads.' [cite: 856, 857, 858, 860] Zvingadiwe neMwana zvinosanganisira chigaro chemota, zvipfeko, nemanapukeni. [cite: 861, 862, 864, 865]"
+        "kushanduka_kwemuviri": "Masarwa ne mwedzi kuti mwana achiuya. Zvakanaka chose kugadzirira zvamungade kuzoshandisa mave kuchipatara. Mwana arikudzika mutsandanyama, zvoita kuti mufeme zvakanaka nekuti kutsimbirira chipfuva kunenge kwadzikira. Ndofunga mave kunzwa kut nzvimbo yave shoma yekuti mwana atenderere, uye pamwe marukutika nekukurisa kwedumbu, asi musanyanya kubatikana, Kukura kwemwana nekuti mwana kuva munhumbu anenge akachengeteka. Munogona kunzwa kuti kumunya kuya (Braxton Hicks contraction) kurikuwedzera, zvekuti dzimwe nguri munofunga kuti matosvika pakuzvara iyo nguva isati yasvika.",
+        "zvingabatsire": "Shandisai manursing bra kana mazamu enyu achirwadza makarara.",
+        "zvekuronga_pavhiki": "Zvingadiwe naAmai. Medical insurance card. Breast pads- aya anoshandiswa chero muchizoyamwisa mwana kubatsira kuti mukaka usabude wega. Zvipfeko muchinge mabuda muchipatara- sarudzai hanzu dzinoenderana nepanguva yamaive nemwedzi nhanhatu. Sanitary pads anokwanisa kuzobata zvakawanda. Zvingadiwe neMwana. Chigaro chomwana mumotokari (infant car seat and head support). Zvipfeko. Manapukeni."
       }
     },
     {
       "vhiki": 37,
       "kukura_kwemwana": {
-        "urefu": "44.5-48.3cm [cite: 876]",
-        "uremu": "2.7-3.2kg [cite: 876]",
-        "pfupiso": "Nyangwe mwana akura kusvika pakukwanisa kuzvarwa, zvakanaka kuti arambe ari munhumbu kusvika nguva yanyatsokwana. [cite: 876]"
+        "urefu": "45.7cm",
+        "uremu": "2.7-3.2kg",
+        "pfupiso": "Mwana ave kurema 2.7-3.2kg uye areba zvinosvika 45.7cm. Nyangwe hazvo mwana akura kusvika pakukwanisa kuzvarwa zvakanaka kuti arambe arimunhumbu kusvika nguva yanyatsokwana."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Muviri hauchanyanyo kuwedzera huremu, unenge wawedzera ne 11.3-15.9kg. [cite: 872] Mvura yemunhumbu ('amniotic fluid') yave kudzikira. [cite: 872] Munogona kuita 'discharge' yechidzihwa, chinovhara pamuromo wechibereko; izvi zvinoratidza kuti muromo wechibereko wave kuvhurika. [cite: 873, 874]",
-        "zvingabatsire": "Pedzisai kugadzirira kuuya kwemwana. [cite: 877] Zvakanaka kugadzirira kana paine achazokubatsirai nebasa mumba uye kubika. [cite: 879]",
-        "zvekuronga_pavhiki": "Pedzisai zvidzidzo zvekuzvara uye gadzirirai imba yamuchazova nemwana. [cite: 878]"
+        "kushanduka_kwemuviri": "Kutanga vhiki rino muromo wechibereko wave kuvhurika. Munogona kunzwa tsandanyama kurwadza kana kutsimbirira mudumbu pamusaka pekugarisika kwomwana. Panogona kuita kadischarge keropa shomanana kana maita bonde nekuti muromo wechibereko wakura, hazvifaniri kuvhundutsa kusatoti maona pabuda ropa rakawanda. Pakadaro munofanira kuonekwa nachiremba nekukurumidza zvichida Chevakuru chinenge chisina kugara zvakanaka zvinozokanganisa mwana. Torai nguva ino kupedzisa kugadzirira kuuya kemwana. Ikozvino muviri hauchanyanyokuwedzera huremu, Pakuzvitakura mawedzera huremu hunosvika 11.3-15.9kg. Mvura yemunhumbu (Amniotic fluid) yave kudzikira. Kumonya monya kurikuwedzera (Braxton hicks contractions). Munogona kuita discharge yechidzihwa, chinovhara pamuromo wechibereko kudzivirira kut zvinokonzera urwere(infection) zvisapinde. Chidziwa ichi chakakora uye chichgona kutsvukuruka kunge ropa. Izvi zvinoratidza kut muromo wechibereko wavekuvhurika, kugadzirira kuzvara mwana kungangoitika mumahour, kana mazuva kana mavhiki anotevera.",
+        "zvingabatsire": "Kubva panguva ino, mave kungomirira kuti mwana azvarwe. Kana paine zvimwe zvamusati mapedza kugadzirira mwana asati auya, iyi inguva yakanaka yekuzvipedza. Munogona kubika chikafu chakawanda chinogona kuchengetwa mufiriji (freezer), kuti muzochidya kana madzoka kumba nemwana.",
+        "zvekuronga_pavhiki": "Pedzisai kugadzirira kuuya kwemwana uye kupedzisa zvidzidzo zvekuzvara kana manga muchimaita. Uye kugadzirira mumba pamuchazove nemwana. Zvakanaka kugadzirira kana paine achazokubatsirai kuita basa mumba uye kubika, kana kusano gadzirira zvichazodyiwa pamunodzoka nomwana."
       }
     },
     {
       "vhiki": 38,
       "kukura_kwemwana": {
-        "urefu": "43.2-50.8cm [cite: 885]",
-        "uremu": "2.8-3.4kg [cite: 885]",
-        "pfupiso": "Muviri wemwana wanyatsokura, kwangosara uropi nemapapu, ayo anoramba achikura kunyange azvarwa. [cite: 885]"
+        "urefu": "43.2-50.8cm",
+        "uremu": "2.8-3.4kg",
+        "pfupiso": "Muviri womwana wanyatsokura zvino, kwangosara uropi nemapapu ayoa noramba achikura chere azvarwa. Ave kurema 2.8-3.4kg uye areba zvinosvika 43.2-50.8cm."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Tsoka dzenyu dzinogona kuzvimba. [cite: 883] Asi kana maoko, chiso, nemakumbo zvikazvimba zvisinganzwisisike, kurumidzai kuudza chiremba, nekuti zvingave 'preeclampsia.' [cite: 883]",
-        "zvingabatsire": "Kana mwana asina kugara zvakanaka ('breech position'), chiremba anogona kuti muitwe imwe 'scan.' [cite: 887] Munogona kuitwa 'non-stress test' kuti muongorore utano hwemwana. [cite: 888, 889]",
-        "zvekuronga_pavhiki": "Chiremba wenyu anogona kukurukura nemi nezvemunhu wekufonera kana matanga kugomera, uye zvekuita kana mwana akurumidza kubuda. [cite: 891, 892]"
+        "kushanduka_kwemuviri": "Panosvika vhiki rino, muviri womwana unenge wave kunyatsoshanda woga, anogona kuzvarwa chero nguva. Zororai henyu, makamirira kuti nguva isvike. Tsoka dzenyu dzinogona kuzvimba mbichana panguva ino. Asi mukaona maoko, chiso nemakumbo zvatanga kuzvimba zvisinganzwisisiki, kurumidzai kuudza chiremba wenyu, zvingadaro iri pregnancy induced hypertension/ preeclampsia.",
+        "zvingabatsire": "Kana mwana asina kugara zvakanaka (breech position) chiremba anogona kuti muitwe imwe scan kunyatsotarisisa. Munogona kuitwa inonzi non-stress test kuchipatara kana ne muzivi wezveutano. Inotarisa kushanda kwemoyo womwana paanenge achitamba tamba munhumbu, vachishandisa muchina(fetal monitor) unenge wakaiswa padumbu renyu .Izvi kuongorora utano hwemwana.",
+        "zvekuronga_pavhiki": "Chiremba wenyu anogona kukurukura nemi maererano neizvi. Munhu wekuzofonera muchinge matanga kunzwa kugomera. Zvekuita kana mwana akurumidza kubuda muchirikumba. Zvirwere zvamungave munazvo. Kusagarisika komwana (breech position)."
       }
     },
     {
       "vhiki": 39,
       "kukura_kwemwana": {
-        "urefu": "18-20.5 inches (45.7-52cm) [cite: 903]",
-        "uremu": "6.5-8 pounds (2.9-3.6kg) [cite: 903]",
-        "pfupiso": "Mafuta epasi peganda remwana ari kuramba achikura, izvo zvakakosha kuti akwanise kuchengetedza tembiricha yakanaka. [cite: 904] Mwana anenge atanga kugadzira 'skin cells' matsva. [cite: 905]"
+        "urefu": "45.7-52cm",
+        "uremu": "2.9-3.6kg",
+        "pfupiso": "Mwana wako ava 18-20 1/2 inches(45.7-52cm) pakureba, achirema zvingasvika 6 1/2 to 8 pounds(2.9-3.6kg). Mafuta epasi peganda remwana ari kuramba achikura. Izvi zvakakoshera kuti mwana wako akwanise kuchengetedza temperature yakanaka. Mwana wako anenge atanga kugadzira maskin cells matsva kuti atsive masharu."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Unogona kusaona shanduko yakawanda. [cite: 898] Kana wosvika pakupera kwepamuviri, muromo wechibereko unoita 'effacement,' kureva kuti unopfava, wopfupika, nekuonda, uchigadzirira kuzvarwa kwemwana. [cite: 899, 900, 901] Zviratidzo zvelabour zvinosanganisira 'regular contractions,' 'pelvic pressure,' uye marwadzo emusana. [cite: 896]",
-        "zvingabatsire": "Ramba uchiterera kutamba-tamba kwemwana. [cite: 907] Unogona kumira kumbovhura zvipo zvemwana, nekuti zvinogona zvisingakwane kana kuva zverudzi rusiri iro. [cite: 908]",
-        "zvekuronga_pavhiki": "Panguva iyi, unofanira kuronga kuti zvikuitire nyore. [cite: 911] Iva nenguva yako, neyemurume wako, neyemhuri yako. [cite: 912]"
+        "kushanduka_kwemuviri": "Pavhiki remakumi matatu nepfumbamwe unogona kusaona shanduko kubva pamavhiki akapfuura. Mwana wako anogona kusvika nyange nguva, saka wana nguva yekuzorora nekufara. Kana shupa ichinge yadambuka, unoona nekunyorova kuchidzira negumbo rako. Zviratidzo zvinoratidza labour zvinoti regular contractions, pelvic pressure, marwadzo emusana nekunzwa kusagadzikana. Early labour inogona kutora mahours akawanda:vana chiremba vazhinji vanokurudzira kuenda kuchipata kana macontractions oitika pamaminitsi mashanu oga oga, akareba miniti rimwe achiramba achiitika kweawa rimwe chete(the 5-1-1 rule). Pavhiki remakumi matatu nepfumbamwe unogona kusaona shanduko yakawanda kubva pavhiki rimwe kana maviri akapfuura. Unogona kunge usina kuwedzera kurema kwako, asi pane shanduko dzinenge dzichiri kuitika. Kana wosvika kunopera kwepamuviri pako, muromo wechibereko unoita effacement. Effacement inoitika nokuti chibereko chinenge chogadzirira kuzvarwa kwemwana. Kana mwana wako achinge oda kubuda, anototanga kudzika zvishoma zvishoma achienda pedyo nemuromo wechibereko. Muromo wechibereko unobva wapfava, wopfupika nekuonda. Unogona kunzwa chiremba wako oshandisa mazwi anoti, \"cervical ripening\" kana \"cervical thinning\" mazwi aya anongotaura pamusoro peeffacement.",
+        "zvingabatsire": "Kunyange wava pedyo nekuzvara mwana, ramba uchiterera kutamba-tamba kwake. Vana chiremba vazhinji vanokurudzira kuti urambe uchiverenga panotamba-tamba mwana sezvambotaurwa pavhiki remakumi matatu nemashanu. Unogona kunge watenga kana kupiwa zvipo zvizhinji zvemwana wako. Unogona kumira kumbovhura zvipo izvi. Zvimwe zvipo zvinogona zvisingakwane, zvine mavara asiri iwo kana zviri zverudzi risiri iro. Nekusavhura zvipo izvi zvinokudzivirira pakuzoshungurudzika.",
+        "zvekuronga_pavhiki": "Pachokwadi, panguva iyi unofanira kuronga kuti zvikuitire nyore. Angava mwana wekutanga kana wechina, upenyu hwako hunoshanduka pamusoro pemwana awedzerwa uyu. Iva nenguva yako, neye murume wako neye mhuri yako."
       }
     },
     {
       "vhiki": 40,
       "kukura_kwemwana": {
-        "urefu": "48.3-53.3cm [cite: 944]",
-        "uremu": "3 - 4.5kg [cite: 944]",
-        "pfupiso": "Mabhonzo emwana aomarara, kunze kweedehenya. [cite: 945] Mabhonzo edehenya anofanira kuramba akapfava kuti agomanikidzika munzira yemwana. [cite: 945] Nekuda kweizvi, musoro wake unogona kuita kunge 'cone' pamazuva ekutanga. [cite: 946] Mwana achiri nenhova mbiri ('fontanelles') dzinobatsira pakuzvara. [cite: 947]"
+        "urefu": "48.3-53.3cm",
+        "uremu": "3-4.5kg",
+        "pfupiso": "Mwana wako ava 48.3-53.3cm pakureba, achirema 3 - 4.5kg. Mabhonzo emwana wako aomarara, kusara kwedehenya. Mabhonzo edehenya anofanira kuramba akapfava kuitira kuti agomanikidzira nzira yemusoro munzira yemwana. Nekuti musoro wemwana wakagadzirwa nenzira iyi, pamazuva ekutanga musoro wake unenge wakaita kunge cone. Mwana wako achiri nenhova mbiri (fontanelles), dzinoita kuti kuzvara mwana kuite nani. Nhova yekumberi yemwana inovhara pakati pemwedzi wechisere newegumi neshanu. Nhova yekumashure inovhara pamwedzi wechitatu kana kuti wechina."
       },
       "shanduko_kuna_amai": {
-        "kushanduka_kwemuviri": "Paunogomera, musoro wemwana unotanga kubuda. [cite: 939] 'Crowning' ndiko kubuda kwemusoro wemwana usingachadzokere shure. [cite: 939] Paunoita 'crowning,' unonzwa kakutsva; paunongonzwa izvi, mira kugomera kuti usazviisa panjodzi yekuita ronda. [cite: 940, 941] 'Postpartum haemorrhage' (kubuda ropa rakawanda) ndechimwe chezvinogona kuitika, uye chinokonzerwa nekudambuka kwetsinga dzeropa kana matambudziko ne 'placenta.' [cite: 917, 920, 923]",
-        "zvingabatsire": "Uchangobva kuzvara, mwana wako anoongororwa ne 'APGAR test,' iyo inoratidza chimiro chake. [cite: 950, 952] Zvibodzwa zvacho zvinotorwa pamineti rekutanga nerechishanu. [cite: 952] Mazano ekurwisa kuda kugomera anosanganisira kuzorora wakazembera nemusana uye kuisa simba pakufema. [cite: 954, 955, 957]",
-        "zvekuronga_pavhiki": "Paprenatal visit yako yekupedzisira, gadzirira matests anoti 'Non-stress test' ne 'Amniotic fluid index.' [cite: 960, 961, 962] Chiremba achataura newe pamusoro pekupfuudza mazuva epamuviri, 'induction,' uye 'caesarean birth.' [cite: 964, 965, 966, 967]"
+        "kushanduka_kwemuviri": "Makorokoto nekusvika pamagumo pepamuviri pako! Unogona kubatsirwa mwana wako pavhiki rino. Dzidza mazano ekuzoita kana wasvika pakugomera(labour). Ucharamba uchinzwa zviya zvinowanzoitika kune akazvitakura zvinoti kushaya hope, kuzvimba, kunoita weti kakawanda nepelvic discomfort kusvikira mwana asvike. Kana wakamirira kuitwa induction kana C-section, zvinogona kuitika pamuzuva kana mavhiki mashoma anotevera. Imwe yezvinokanganisika palabour iPostpartum heamorrhage, kubuda ropa rakapfurikidza pakuzvara mwana. Inokonzera 35% yekufa kwemadzimai kune chekuita nekuzvitakura(maternal deaths). Zvikonzero zve post partum haemorrhage. Ronda pamuromo wechibereko. Kudambuka kwetsinga dzeropa kana chibereko. Kubuda kweropa richienda panhengo nenzvimbo dzakavanzika mutsandanyama. Kuungana kweropa uku kunonzi heamatoma. Zvinowanza kuonekwa pamuromo wechibereko. Blood clotting disorders. Placental problems/ chevakuru. Zvinoisa panjodzi ye post partum haemorrhage (Risk factors). Placenta abruption- kubva kwechevakuru pachibereko nguva isati yakwana. Placenta previa-chevakuru chinenge chiri pamuromo wechibereko kana pedyo nemuromo wechibereko. Overdistended uterus - chibereko chinenge chakakurisa nemhaka yeamnoitic fluid yakawandisa kana kuva nemwana akakurisa zvakapfurikidza mwero. Multiple baby pregnancy. High blood pressure disorders of pregnancy. kuzvara kakawanda. kugomera kwenguva yakarebesa. utachiona. Obesity. Kushandisa maforceps kana vacuum assisted delivery. Zvinokonzerwa nePostpartum Heamorrhage. Kudzikira kweblood pressure. cardiovascular shock kana kusvika pakufa kana isina kugadziriswa. Paunogomera panguva dzelabour musoro wemwana ndiwo unotanga kubuda pamuromo wechibereko nekugomera kwega kwega. Crowning kubuda kwemusoro wemwana wako usingashadzokere shure. Kana musoro wemwana waita crowning nekutatamura muromo wechibereko unonzwa kakutsva kuzasi. Paunongonzwa izvi chimira zvako kugomera. Ukaramba uchigomera unozviisa panjodzi yekuita ronda nekuzoda kusonwa (episiotomy). zvinongoitika kwenguva doko chete zvobva zvateverwa nechiveve. Izvi zvinokonzerwa nemusoro wemwana unenge uchitatamura panzira yemwana zvichikonzera kutsimbirirwa kwetsinga dzemagetsi emuviri zvokonzera chiveve.",
+        "zvingabatsire": "Uchangobva kuzvara mwana wako anoongororwa kekutanga inonzi APGAR.usatarisira zvizhinji panguva doko. Kashoma kuti mwana akwanise kuita zvese zvinodikanwa pekutanga. Sezvo iri ongororo yemwana wako yekutanga, haitaridze hunhu kana pfungwa dzemwana wako pane ramangwana rake. APGAR inoratidza chimiro chemwana nekukasika. Zvibodzwa zvacho zvinotorwa pamineti rekutanga nerechishanu kubva panozvarwa mwana. Pamineti rekutanga nerechishanu anofana kuitwa zvibodzwa zviri pakati pezvinomwe nezvikumi Mazano ekurwisa kunzwa kuda kugomera. zororai makazembera nemusana. ZamaI kuzorodza tsandanyama yenyu. Isa simba rako pakufema; breathing techniques. Bvumira kumonya kwechibereko kukuitire basa iri panguva iyi.",
+        "zvekuronga_pavhiki": "Paprenatal visit yako yekupedzisira, gadzirira matests anoti: Non-stress test. Amnoitic fluid index. Sonogram biophysical profile score. Chiremba wako achataura newe pamusoro pezvinotevera: Kupfurikidza mazuva epamuviri. Induction(zvichienderana nemaonero achiremba). Ceasarian birth. Late and Post term(kupfurikidza mavhiki makumi mana) Late term pregnancy inoitika pakati pemavhiki makumi mana nerimwe kusvika mavhiki makumi mana nerimwe ane mazuva matanhatu. Post term pregnancy mavhiki makumi mana nemaviri zvichienda mberi. Kupfurikidza kwemazuva hakuwanze kwakonzerwa nechevakuru kana mwana. Kuzvarwa kwevana vakafa kunowanza kuitika pavhiki remakumi matatu nepfumbamwe zvichienda mberi, zvichizowedzera zvakanyanya pamavhiki makumi mana. Izvi zvinogona kudzivirirwa neinduction of labour mavhiki asati asvika makumi mana nenhatu, induction ikaramba munochekwa dumbu; caesarean section Late term zvinoreva kuti pamuviri papfurikidza mavhiki mana. Zvingakonzera kuti zviitike zvinoti: Kana ari mwana wekutanga. Kana wakamboita pamwe pamuviri pakapfurikidza mavhiki makumi mana nemaviri. Kana une pamuviri wakakurisa. Kana wakatakura mwana mukomana. Njodzi inouya ne Late and Post term pregnancy kuna amai. Mapost term pregnancy anokonzera njodzi kuna amai. Njodzi idzi dzinouya nekuzvara pamavhiki makumi mana nemaviri dzinoti: postpartum hemorrhage. dystocia(difficult birth). Maternal infections (chorioamnionitis and endometritis). Severe vaginal tears. Njodzi yePost term pregnancy kumwana. Kana pamuviri pachinge papfurikidza mazuva, mwana anoenda panjodzi yekuita zvinotevera: Kukura zvakapfuura mwero(fetal macrosomia), zvichiva zvinokonzera operational vaginal delivery, C-section kana shoulder dystocia(kubatirira kwebendekete remwana pamabhonzo emupelvis yamai). Post maturity syndrome inova kushomeka kwemafuta pasi peganda remwana, nekushomeka kwemafuta anoputira mwana(vernix caseosa), kudzikira kupfava kwemwana, vhudzi(lanungo), nekuwanikwa kwetsvina yekutanga yemwana(meconium) muamniotic fluid, paganda nepaumbilical cord. Amnoitic fluid shoma (oligohydramnios) zvinochinja kurova kwemoyo wemwana uye nekutsimbirirwa kweumbilical cord panguva dzekugomera. Kuisa ziso pamimba yako Prenatal inoenderera mberi kunyange mazuva apfurikidza. Pamavisiti apa chiremba wako achatarisa kukura kwemwana, kurova kwemoyo, pakagara mwana nekubvunza kutamba-tamba kwemwana. Kana wapfurikidza mazuva ako nevhiki rimwe, chiremba wako anogona kuita fetal heart rate monitoring(nonstress test) neamnoitic fluid volume assessment kana kuti mubatanidzwa wenonstress test nefetal ultrasound (biophysical profile). Pane vamwe panogona kuitwa induction of labour. Labour induction kuita kuti kumonya kwechibereko kuitike labour isati yatanga yoga, kuti mwana azvarwe. kubatsira mwana Kana iwe nachiremba wako muchinge masarudza induction of labour, uchapiwa mishonga inoita kuti muromo wechibereko uibve. Kana shupa yako isati yadambuka, chiremba wako anogona kuidambura neplastic hook. Kana zvichibvira unogona kupiwa mishonga inogona kuti macontractions ako atange."
       }
     }
   ]

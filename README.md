@@ -28,17 +28,19 @@ The dataset provides structured pregnancy and maternal health information to sup
 
 ## Languages and authors
 
-Each language set covers 40 weeks of pregnancy and was written and reviewed by first-language speakers. The authors are health and development professionals: medical doctors, midwives, medical licentiates, clinical officers, physiotherapists and development officers.
+Each language set covers 40 weeks of pregnancy and was written and reviewed by first-language speakers. The authors are health and development professionals: medical doctors, medical licentiates, clinical officers, a midwife, a physiotherapist and development specialists.
 
 | Language | Files | Authors |
 |---|---|---|
-| English | `data/pregnancy/json/DawaMom_English_dataset.json`, `data/pregnancy/jsonl/dawamom_english.jsonl` | Tafadzwa K Munzwa, Takunda G Mugwagwa, Farai V Mutanga |
-| Shona | `data/pregnancy/json/DawaMom_Shona_dataset.json`, `data/pregnancy/jsonl/dawamom_shona.jsonl` | Tinowimba Katsumbe, Tafadzwa Muchoza, Wisdom Mukoko, Charles Zhou |
-| Ndebele | `data/pregnancy/json/DawaMom_isiNdebele_dataset.json`, `data/pregnancy/jsonl/dawamom_isindebele.jsonl` | Zanele Dube, Vezilizwi Maphosa, Sibongikhosi Moyo, Talent Mujombi, Nobukhosi Ndlovu |
-| Nyanja | `data/pregnancy/json/DawaMom_chiNyanja_dataset.json`, `data/pregnancy/jsonl/dawamom_chinyanja.jsonl` | Charity S Phiri, Aaron Chiwala, Precious Milanzi |
-| Tonga | `data/pregnancy/json/DawaMom_chiTonga_dataset.json`, `data/pregnancy/jsonl/dawamom_chitonga.jsonl` | Angela S Chikambwe, Mercy Musonda, Judy Mweemba |
-| Bemba | `data/pregnancy/json/DawaMom_Bemba_dataset.json`, `data/pregnancy/jsonl/dawamom_bemba.jsonl` | Mumbi Chileshe, Audrine Chitalu |
-| Lozi | `data/pregnancy/json/DawaMom_lozi_dataset.json`, `data/pregnancy/jsonl/dawamom_lozi.jsonl` | Hilda M Lifumbo, Kamutumwa S Imanga |
+| English | `data/pregnancy/json/DawaMom_English_dataset.json`, `data/pregnancy/jsonl/dawamom_english.jsonl` | Tafadzwa K Munzwa (MD), Takunda G Mugwagwa (MD), Farai V Mutanga (MD) |
+| Shona | `data/pregnancy/json/DawaMom_Shona_dataset.json`, `data/pregnancy/jsonl/dawamom_shona.jsonl` | Tinowimba Katsumbe (MD), Tafadzwa Muchoza (MD), Wisdom Mukoko (MD), Charles Zhou (MD) |
+| Ndebele | `data/pregnancy/json/DawaMom_isiNdebele_dataset.json`, `data/pregnancy/jsonl/dawamom_isindebele.jsonl` | Zanele Dube (MD), Vezilizwi Maphosa (MD), Sibongikhosi Moyo (MD), Talent Mujombi (MD), Nobukhosi Ndlovu (MD) |
+| Nyanja | `data/pregnancy/json/DawaMom_chiNyanja_dataset.json`, `data/pregnancy/jsonl/dawamom_chinyanja.jsonl` | Charity S Phiri (ML), Aaron Chiwala (DS), Precious Milanzi (ML) |
+| Tonga | `data/pregnancy/json/DawaMom_chiTonga_dataset.json`, `data/pregnancy/jsonl/dawamom_chitonga.jsonl` | Angela S Chikambwe (CO), Mercy Musonda (CO), Judy Mweemba (DS) |
+| Bemba | `data/pregnancy/json/DawaMom_Bemba_dataset.json`, `data/pregnancy/jsonl/dawamom_bemba.jsonl` | Mumbi Chileshe (CO), Audrine Chitalu (CO) |
+| Lozi | `data/pregnancy/json/DawaMom_lozi_dataset.json`, `data/pregnancy/jsonl/dawamom_lozi.jsonl` | Hilda M Lifumbo (MW), Kamutumwa S Imanga (PT) |
+
+Key to qualifications: **MD** medical doctor · **ML** medical licentiate · **CO** clinical officer · **MW** midwife · **PT** physiotherapist · **DS** development specialist
 
 English terms inside the local-language text were kept on purpose, because speakers code-switch.
 

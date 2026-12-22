@@ -430,6 +430,25 @@ The pregnancy information was used to train Dawa Health's MedGemma maternal heal
 
 Those adapters were also trained on cervical cancer FAQs, on question-and-answer pairs drawn from documents and on simulated user conversations (both in the [question-answering data](#question-answering-data) folder), and on a contraception question-and-answer set that is not part of this dataset and is not open source.
 
+## Maintenance
+
+**Maintainer.** Tafadzwa K Munzwa (MD), Dawa Health, is the main maintainer. Contact: developers@dawa-health.com.
+
+**Where the dataset lives.** This repository, [Dawa-Health/zambezi-nlu](https://github.com/Dawa-Health/zambezi-nlu), is the single source of the data. Copies elsewhere may be out of date. Each version is published as a GitHub release.
+
+**Reporting a problem.** Open a GitHub issue for errors in the data or documentation, such as a wrong clinical statement, a translation mistake or a broken file. If personal information has been published by mistake, do not open a public issue; email developers@dawa-health.com, and the information will be removed in a new release. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose corrections and additions.
+
+**Versions.** Versions are numbered MAJOR.MINOR:
+
+- A **minor** version (1.1, 1.2) corrects or adds content without changing the file formats or field names.
+- A **major** version (2.0) changes file formats, field names or the train/val/test split, and the changelog says how to move to it.
+
+Every version is listed in the [changelog](#changelog). Older versions stay available as GitHub releases, so published results can always be traced to the data they used.
+
+**What stays stable.** Within a major version, ids do not change, rows keep their split assignment in `split_manifest.json`, and the benchmark and test split are never used for training. New rows are added to a split without moving existing ones.
+
+**Priorities.** Safety corrections to clinical content, privacy removals, and corrections from first-language speakers and clinicians are handled first, as set out in the [charter](CHARTER.md).
+
 ## Changelog
 
 **1.1 (22 December 2026).** Released as Zambezi NLU. Changes since 1.0:
@@ -437,7 +456,7 @@ Those adapters were also trained on cervical cancer FAQs, on question-and-answer
 - **Added:** the cervical cancer FAQ in all seven languages (JSON and JSONL), including new Shona and Ndebele sets and a Tonga set converted from the translator's document; the 1,729 multi-turn conversations with a train/val/test split; the question-answering data; the benchmark; the charter, contributing guide and code of conduct.
 - **Pregnancy information:** Shona, Ndebele, Nyanja and Lozi rebuilt from the translators' source documents; Tonga and Bemba corrected in place; the baby-size error in weeks 6 to 8 fixed in every language and in the question-answering rows; empty fields filled with translations awaiting review; dataset name set to "Zambezi NLU".
 - **Multi-turn conversations:** clinician review of the 446 conversations with an AI protocol check (460 clinician reviewed in total, including every emergency conversation); four ECHO openers checked against the audio, one corrected; town names removed from two openers; review notes restored after a find-and-replace error that had changed "check" to "Confirmed".
-- **Documentation:** authors' qualifications, ECHO source and licence, intended use, ethics and privacy, and this changelog.
+- **Documentation:** authors' qualifications, ECHO source and licence, intended use, ethics and privacy, maintenance, and this changelog.
 
 **1.0 (26 August 2025).** First release as the DawaMom NLP datasets: week-by-week pregnancy information in English, Shona, Ndebele, Nyanja, Tonga, Bemba and Lozi.
 

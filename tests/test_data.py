@@ -34,6 +34,9 @@ def test_jsonl_parses(path):
         ("data/cervical-cancer/source/cervical_cancer_data_bemba.py", "cervical_cancer_data_bemba"),
         ("data/cervical-cancer/source/cervical_cancer_data_chinyanja.py", "cervical_cancer_data_chinyanja"),
         ("data/cervical-cancer/source/cervical_cancer_data_lozi.py", "cervical_cancer_data_lozi"),
+        ("data/cervical-cancer/source/cervical_cancer_data_shona.py", "cervical_cancer_data_shona"),
+        ("data/cervical-cancer/source/cervical_cancer_data_ndebele.py", "cervical_cancer_data_ndebele"),
+        ("data/cervical-cancer/source/cervical_cancer_data_tonga.py", "cervical_cancer_data_tonga"),
     ],
 )
 def test_cervical_cancer_faq_is_assigned_once(path, variable):
@@ -48,3 +51,15 @@ def test_cervical_cancer_faq_is_assigned_once(path, variable):
         )
     ]
     assert len(assignments) == 1
+
+
+FAQ_SOURCES = sorted((ROOT / "data/cervical-cancer/source").glob("cervical_cancer_data*.py"))
+
+
+@pytest.mark.parametrize("path", FAQ_SOURCES, ids=lambda p: p.name)
+def test_cervical_cancer_faq_has_100_separate_questions(path):
+    # a missing comma between two items makes Python join them into one string
+    value = ast.literal_eval(ast.parse(path.read_text(encoding="utf-8")).body[0].value)
+    assert len(value) == 100
+    for n, item in enumerate(value, 1):
+        assert item.count("*Question ") == 1, f"item {n} holds more than one question"

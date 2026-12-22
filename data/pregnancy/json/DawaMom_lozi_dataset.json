@@ -1,5 +1,5 @@
 {
-  "dataset": "NLP Maternal Health Dataset",
+  "dataset": "Zambezi NLU",
   "language": "Lozi",
   "authors": [
     "Hilda M Lifumbo",
@@ -15,9 +15,9 @@
         "pfupiso": "Mbututu asikakala kale kubupeha."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Musali ukabona lisupo za kuya kwa kweli zeo ka; kutamoka malo, kunyapa wamba, tutombo kwa mazwele, sizuhela mane cwalo ni zemu.",
-        "mikwa_yakumbweshafaza": "Kubutokwa kuli mutu yaitwezi a chinche lika zemu kamaino ahae kuli abe ni mbututu yanani buiketo[cite: 1142]. Zemu zeswanelwa kueziwa ki ze ka; kuikenya mwa lipapali zematafaza mubili, licho ze butokwa mwa mubili, ni licho ze butokwa ku mbututu[cite: 1144, 1145, 1146]. Muima uswanela kuambuka bucwala, milyani yekola, ni milyani yetabisa mibili[cite: 1148, 1150, 1151].",
-        "zakuitukiseza_sunda_ye": "Kucha hande [cite: 1153] ni kueza lipapali ze matafaza mubili[cite: 1154]."
+        "linchincheho_za_mubili": "Mwa sunda ya pili ya mulwalo, mutu hasikaitwala luli. Lusupo za kweli likaba teni mwa tukiso ya zwalo kuba ni mbututu. mutu hasikaitwala kakuli baalafi bakala kukopanya lisunda za mulwalo kuzwa lizazi la mafelelezo leo musali nainzi kwa kweli. Musali ukabona lisupo za kuya kwa kweli zeo ka; kutamoka malo, kunyapa wamba, tutombo kwa mazwele, sizuhela mane cwalo ni zemu.",
+        "mikwa_yakumbweshafaza": "Kubutokwa kuli mutu yaitwezi a chinche lika zemu kamaino ahae kuli abe ni mbututu yanani buiketo amoho cwalo ni kutamuluha kusina ziyezi. Zemu zeswanelwa kueziwa ki ze ka; Kuikenya mwa lipapali zematafaza mubili; Licho ze butokwa mwa mubili; Licho ze butokwa ku mbututu. Muima uswanela kuambuka kuze ka; Bucwala; Licho ze natafalizwe ki milyani; Milyani yekola; Milyani yetabisa mibili.",
+        "zakuitukiseza_sunda_ye": "Kucha hande; Kueza lipapali ze matafaza mubili."
       }
     },
     {
@@ -25,12 +25,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": null,
         "buima": null,
-        "pfupiso": "Kanako ye, mbututu hasikakala kale kubupeha[cite: 1173]. Lii la musali lipila mwahali a lihola ze lishumi ka zepeli kufita fa lizazi liliñwi[cite: 1162]. Hañata, musali uzusanga lii lililiñwi ka kweli[cite: 1163]."
+        "pfupiso": "Kanako ye, mbututu hasikakala kale kubupeha."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Lisupo za kuya kwa kweli likona kuba; kunyapa kwaatasi a mba, bunolo bwa mazwele, kulotisa sitipwitipwi sesiswana sina lii lakuhu kwa busali, ni kuekeza kwa kufutuma kwa mubili[cite: 1167, 1168, 1169, 1170]. Basali babamu babanga ni mali kwa busali[cite: 1171].",
-        "mikwa_yakumbweshafaza": "Muima uswanela kuipabalela sina yazibile kale kuli uitwezi[cite: 1175].",
-        "zakuitukiseza_sunda_ye": "Kucha kaswanelo [cite: 1177] ni kuikenya mwa lipapali ze matafaza mibili[cite: 1178]."
+        "linchincheho_za_mubili": "Sina mwa sunda yapili, maniti kikuli musali hasikaitwala kale pili. Mwalisunda zepeli, mubili umwabuitukiso bwa kuya kwa kweli. Mwa sunda ye, lii limwa tibelelo yaku kopana ni bweze bwa muuna kuli bupilo bwa mutu bukale mwa zwalo. Bukima bwa mamota a zwalo aekezanga kakuitukiseza kukala kwa mulwalo. Haibanji mai amusali a sikakopana ni bweze, mamota a zwalo a liulukanga. kuliuluka kwa mamota kutobonanga sinamali kwa busali kanako yeo mutu ainzikwa kweli. Kunani buniti bo mutu uswanezi kuziba kuama ka litaba za kwa kweli; Mai a musali apila mwahali a lihola ze lishumi ka zepeli kufita fa lizazi liliñwi; Hañata, musali uzusanga lii lililiñwi ka kweli; Litaba za kwa kweli likona kuziezwa ki lika zeswana sina; Minahano, makulano, misipili amoho cwalo ni za mikwa ya kalobalelo. Zemu kazeo ki; Kunyapa kwaatasi a mba(kwatuko ni sinya); Bunolo bwa mazwele; Kulotisa sitipwitipwi sesiswana sina lii lakuhu kwa busali; Kuekeza kwa kufutuma kwa mubili; Basali babamu babanga ni mali kwa busali.",
+        "mikwa_yakumbweshafaza": "Muima uswanela kuipabalela sina yazibile kale kuli uitwezi. Mise, sikatisa pukelezo ku mbututu ye mwamba hamoho cwalo niyena mahe kasibili.",
+        "zakuitukiseza_sunda_ye": "Kucha kaswanelo; Kuikenya mwa lipapali ze matafaza mibili."
       }
     },
     {
@@ -38,12 +38,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "0.48mm",
         "buima": null,
-        "pfupiso": "Mbututu ye mwamba isali yo muinyani mane ubonahalanga feela sina tukoto[cite: 1190]. Toho yahae ipima butelele bobufita fa 0.48mm[cite: 1190]. Mukubu wakala kubateñi, mi wakalanga kuzusanga mulyani wa human chorionic gonadotropin (hCG) o bonahala falipimiso za mulwalo[cite: 1191, 1192]. Lilama zebutokwa zeka boko, moko mwa mongola , pilu mane amoho cwalo ni za mwamba kamukana zaekeza kuhula[cite: 1194]."
+        "pfupiso": "Mbututu ye mwamba isali yo muinyani mane ubonahalanga feela sina tukoto. Toho yahae ipima butelele bobufita fa 0.48mm. Mukubu wakala kubateñi. Mukubu haseubile teni, mukubu wakalanga kuzusanga milyani yeo ibizwa human chorionic gonadotropin. Mulyani wo kiwona otisanga kuli mulwalo ubonahale falipimiso za mulwalo mwa miluto ya muima. Mezi a mwa zwalo niona aekezanga. Mezi a afanga silelezo ku mbututu mwamba. Mwa sunda ye, Lilama zebutokwa zeka boko, moko mwa mongola, pilu mane amoho cwalo ni za mwamba kamukana zaekeza kuhula."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Buñata bwa basali hakuna lichincheho zeo balemuhanga[cite: 1186]. Kono basali babamu babanga nikunyapa mwamba mane ni kulotisa mezi kwa busali[cite: 1186]. Babamu ba lotanga mali kwa busali mwabuinyani[cite: 1187]. Haibanji mikwa ye iba yefitelezi, muima abuze baalafi[cite: 1187].",
-        "mikwa_yakumbweshafaza": "Mubili ukena mwa lichincheho[cite: 1196]. Muima uelezwa kuba ni pumulo yeñata ni kucha licho ze matafaza mubili[cite: 1197]. Muima uelezwa kuambuka kwa minahano yemiñata[cite: 1197].",
-        "zakuitukiseza_sunda_ye": "Lipapali ze matafaza mubili libutokwa ahulu ku muima[cite: 1199]. Lico ze matafaza mubili nizona libutokwa[cite: 1200]. Muima ambuke bucwala, kwai, ni milyani yekola[cite: 1202, 1204, 1205]."
+        "linchincheho_za_mubili": "Mwa sunda ye, Mbututu ya mwamba wakala kuhula cwale. Zemu kalilama zekalanga kuhula ki boko ni moko wa mwa mongola. Mwa sunda yabulalu, lii la musali lelikopani ni bwenze bwa muuna liyo lamatelanga kwa mamota a zwalo. Bwenze bwa muuna ni lii la musali linani likalulo ze mashumi amabeli ka amalalu(23). Hamoho halikopani li panga mashumi amane katotusilezi(46). Lika zeswana sina mubala wa meeto, milili nizemu cwalo li bangateni famakopanelo a lii la musali ni bwenze bwa muuna mwa zwalo. Buñata bwa basali hakuna lichincheho zeo balemuhanga. Kono basali babamu babanga nikunyapa mwamba mane cwalo ni kulotisa mezi kwa busali. Mane babamu ba lotanga mali kwa busali mwabuinyani. Kono mamela kikuli haibanji mikwa ye iba yefitelezi, muima abuze baalafi fa luwaile. Seo sikona kutalusa kuli mwendi mbututu mwa zwalo uinzi koo asaswaneli kuba teñi.",
+        "mikwa_yakumbweshafaza": "Mubili ukena mwa lichincheho kabubebe maswe mise sikona ku bilaeza muima. Muima uelezwa kuba ni pumulo yeñata ni kucha licho ze matafaza mubili. muimi uelezwa kuambuka kwa minahano yemiñata.",
+        "zakuitukiseza_sunda_ye": "Lipapali ze matafaza mubili libutokwa ahulu ku muima. Kaseo kubutokwa kuli muima akupe kelezo kwa lichaziba kuli afiwe kelezo yelukile kuamana ka lipapali ze. Lico ze matafaza mubili nizona libutokwa. Milyani ya mali niyona ibutokwa ku mee ni mbututu. Muima ambuke zecwalo ka; Bucwala; Lico zemu; Kwai; Milyani yekola."
       }
     },
     {
@@ -51,12 +51,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "1.98mm",
         "buima": null,
-        "pfupiso": "Mbututu mwamba isali yeinyani[cite: 1217]. Kabutele, ieza libiba za 1.98mm[cite: 1217]. Unani likalulo zetalu; ectoderm (izwelanga pili kuba boko, litalo, milili), mesoderm (izwelanga pili sina pilu, misinga ya mali, masapo), ni endoderm (izwelanga pili sina maswafu, za mwamba, sibiti)[cite: 1218, 1219, 1220]. Mali akala kuzamaya mwa mubili wa mbututu[cite: 1222]."
+        "pfupiso": "Mbututu mwamba isali yeinyani. Kabutele, ieza libiba za 1.98mm. Mbututu unani likalulo zetalu; kalulo yapili iliyona ectoderm, kalulo ye izwelanga pili kuba boko, litalo, milili, meeno mane nizemu cwalo. Kalulo yabubeli iliyona mesoderm. Ye yona izwelanga pili sina pilu, misinga ya mali, masapo, likalulo za mali, misifa mane hamoho cwalo ni lilama ze kauhanya muuna ku muusali. Kalulo ya bulalu ki endoderm. Kalulo ye yona izwelangapili sina maswafu, za mwamba, sibiti mane amoho cwalo nyoko ni lubete. Nihaike kuli kanako ye, likalulo ze halikoni kukauhanya ka meeto. Mwa mubili wa mbututu kanako ye, mali akala kuzamaya mwa mubili wa mbututu."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Babamu basali bakona kubonahaza lisupo za mulwalo zeswana sina kunolofala kwa mazwele, kuopa toho, kuopa mukokoto mane cwalo ni kunyembunya[cite: 1212]. Babamu mane basali bona hababangi ni lisupo ze kwanda a kusaya kwa kweli[cite: 1214]. Haiba nji musali kweli imutulile, kikwabutokwa aitatube mulwalo[cite: 1215].",
-        "mikwa_yakumbweshafaza": "Haiba nji ausikakala kueza lipapali, uelezwa kuli azibise baalafi[cite: 1224]. Licho zahae liswanela kuba ni milyani ya folic acid[cite: 1225]. Kikwabutokwa kuli sina kamuima ube ni tokomelo kulikana ka milyani yeo unwa[cite: 1226].",
-        "zakuitukiseza_sunda_ye": "Haiba nji kuya kwa kweli kuliyehile, kikwa butokwa kuli uitatubise mulwalo mwa mushamo[cite: 1229]. Haibanji kufumaneha kuli mulwalo uteni, kikwabutokwa kuli ukopane ni mualafi[cite: 1230]."
+        "linchincheho_za_mubili": "Buñata bwa basali ba lemuhanga kuli baitwezi mwahala a lisunda zenee ni zeesupile. Muima ukona kubona lisupo zeshutana. Zemu ka lisupo mwa sunda ye ikona kuba libyana za mwahali kuñaña mazwele. Zemu ikona kuba kusautwana ni myunko yemimu kapa mane lico zemu, mukatalo, kusaya kwa mutabani, kutameha mba mane cwalo ni sizuhela. Muima asike a bilaela asina lisupo ze za mulwalo. Babamu basali bakona kubonahaza lisupo za mulwalo zeswana sina kunolofala kwa mazwele, kuopa toho, kuopa mukokoto mane cwalo ni kunyembunya. Kubutokwa kuziba kuli buñata bwa lisupo za mulwalo zeo muima uswanezi kubona liswana sina zeo musali ya sa sutelezi kwa kweli alukela kubona. Babamu mane basali bona hababangi ni lisupo ze kwanda a kusaya kwa kweli. Haiba nji musali kweli imutulile, kikwabutokwa aitatube mulwalo.",
+        "mikwa_yakumbweshafaza": "Haiba nji ausikakala kueza lipapali ze matafaza mubili, uelezwa kuli uzibise baalafi kuli bakufe mufuta wa lipapali zeukona kueza. Licho zahao liswanela kuba ni milyani ya folic acid yeo itusa mbututu ni bomahe kwa neku la mali. Kikwabutokwa kuli sina kamuima ube ni tokomelo kulikana ka milyani yeo unwa. Kikwabutokwa kuli ubuze baalafi usikanwa kale mulyani ufi kamba ufi.",
+        "zakuitukiseza_sunda_ye": "Haiba nji kuya kwa kweli kuliyehile kapanji mazazi asika otoloha hande kamo uyelanga kwa kweli, kikwa butokwa kuli uitatubise mulwalo mwa mushamo. Haibanji kufumaneha kuli mulwalo uteni, kikwabutokwa kuli ukopane ni uikambote ni mualafi. Nihaike kuli buñata bwa baalafi ba libelelanga kubona muima akwanisize lisunda ze ketalizo ka zetalu(8) ni kalisunda ze lishumi kaze peli(12). Haibanji hasamulaho wakuitatubasi mulwalo kufumaneha kuli hausikaitwala kono inge usikaya kwa kweli, uelezwa kuli uitatubise hasamulaho wa sunda iliñwi. Basali babamu bainanga lisunda zetalu kapa mane zene kuli mulwalo wabona ubonahale fa lipimiso za mushamo."
       }
     },
     {
@@ -64,51 +64,51 @@
       "kuhula_kwa_mbututu": {
         "butelele": "3mm",
         "buima": null,
-        "pfupiso": "Kanako ye, mbututu isali yomuinyani mi ueza libima ze 3mm[cite: 1242]. Tikanyo yahae itusiswanga kuyofita fa lisunda ze mashumi amabeli[cite: 1244]. Mbututu ye mwamba ibonahalanga feela inge simbotwe[cite: 1245]. Lilama zetobanga meeto ni mazebe zakala kuiponahayahaza hamoho cwalo ni masapo[cite: 1246]."
+        "pfupiso": "Kanako ye, mbututu isali yomuinyani mi ueza libima ze 3mm. Mbututu yakona kulikanywa kuzwa kwa toho mane esi kuyoli tii kwa muhata. Tikanyo ye itusiswanga kuyofita fa lisunda ze mashumi amabeli. Mbututu ye mwamba ibonahalanga feela inge simbotwe. Pilu ya mbututu keikala kubonahala hainata. Lilama zetobanga meeto ni mazebe zakala kuiponahayahaza hamoho cwalo ni masapo."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Sizuhela sesitiswa ki mulwalo sikona kutisa minahano yemiñata[cite: 1238]. Lisupo likona kuba mukatalo ni bunolo bwa mazwele[cite: 1239]. Haiba nji muima uipumana inge ataza kuswalelela, uelezwa kuli azibise baalafi[cite: 1240].",
-        "mikwa_yakumbweshafaza": "Baalafi ba lakaza muima kuba ni kekezo ya bukiti bobufita fa 11.3kg kufita fa 15.9kgs[cite: 1248].",
-        "zakuitukiseza_sunda_ye": "Haibanji amusikakopana kale ni baalafi, muelezwa kuli mupange zazi mukopane ni bona[cite: 1250]."
+        "linchincheho_za_mubili": "Mwa sunda yabuketa lizoho, muima wakona kuutwana ni mualafi kuli bakopane kakuli hañata muima mwa sunda ye uikutwanga inge yakula mwa linako za kakusasani. Buñata bwa baima baikutwanga kuba bakuli mwa nako ya kakusasasni. Hañata, bukuli bo bukalanga mwa sunda ye silezi. Sizuhela sesitiswa ki mulwalo sikona kutisa minahano yemiñata. Muima wakona kuba yatabile kapa yanyemile mwa nako yeinyani. Zemu ka lisupo likona kuba mukatalo ni bunolo bwa mazwele. Haiba nji muima uipumana inge ataza kuswalelela, uelezwa kuli azibise baalafi kuli utusehe.",
+        "mikwa_yakumbweshafaza": "Muima wakona kukomoka kanunelo kao akona kuipumana teñi bakeñisa a mulwalo. Baalafi ba lakaza muima kuba ni kekezo ya bukiti bobufita fa 11.3kg kufita fa 15.9kgs kuzwa fa nako yeo mutu aitwezi kutofita fanako ye.",
+        "zakuitukiseza_sunda_ye": "Haibanji amusikakopana kale ni baalafi, muelezwa kuli mupange zazi mukopane ni baalafi."
       }
     },
     {
       "sunda": 6,
       "kuhula_kwa_mbututu": {
-        "butelele": "19.05mm",
+        "butelele": "5mm",
         "buima": null,
-        "pfupiso": "Kanako ye, mbututu u libima ze kwana 19.05mm[cite: 1262]. Zwelopili ya maswafu, mitahali mane ni ngo lisweli zanga sibaka[cite: 1263]. Mazoho, minwana amoho cwalo ni mahutu zaiponahaza[cite: 1263]. Likalulo za boko nizona zaikalula[cite: 1263]."
+        "pfupiso": "Kanako ye, mbututu u libima ze kwana 5mm. Zwelopili ya maswafu, mitahali mane ni ngo lisweli zanga sibaka. Mazoho, minwana amoho cwalo ni mahutu zaiponahaza. Likalulo za boko nizona zaikalula."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Baima babamu balemunga kuli baekelize kwa kununa nihaike kuli babamu bakona kulemuha kuli ba fokozi[cite: 1257]. Lichincheho zekona kuiponahaza kazemu ki kununa, bunsu bwa ñolu ya mazwele kapa kululuha kwa yona ñolu[cite: 1258]. Babamu bona bakona kuba ni sungulelwa[cite: 1259].",
-        "mikwa_yakumbweshafaza": "Baima babañata babulaelanga kuli milwani yebafilwe kwa sipatela ibautwisanga butuku mwamba[cite: 1265]. Haibanji matata akeza, kikwa butokwa kuli muikambote ni mualafi[cite: 1267].",
-        "zakuitukiseza_sunda_ye": "Kikwabutokwa kuziba mufuta wa mali ahao amoho cwalo nia muuna ahao[cite: 1269]. Mifuta ya mali kiyemine; A, B, AB, O[cite: 1270, 1271, 1272, 1273]."
+        "linchincheho_za_mubili": "Mwasunda ye, muima ukona kuikutwanga kunyembunya, kuba nili chincheho kwa mazwele, sungulelwa mane nizemu cwalo. Kubabamu baima, sunda itisanga lichincheho ze maswe kakufitisisa ze ka; kuikutwanga kukula kakusasani, sitoyo sa myunko mane nitakazo ya lico zamifuta. Kuikutwanga kukula kwa kakusasani kwainanga mane fokumwi esi kuyofita mwa likweli zabune kapa mane zemu kwa pata. Baima babamu balemunga kuli baekelize kwa kununa nihaike kuli babamu bakona kulemuha kuli ba fokozi. Lichincheho zekona kuiponahaza kazemu ki kununa, bunsu bwa ñolu ya mazwele kapa kululuha kwa yona ñolu. Babamu bona bakona kuba ni sungulelwa. Babamu basali bona babanga ni kunokola kwa busali mwa buinyani. Se hakisesisabisa, kono hasifitelela tikanyo, kubutokwa kuli baalafi bazibiswe kakuli kunokola kokufitelezi kukona kuba sisupo sa mulwalo kusinyeha.",
+        "mikwa_yakumbweshafaza": "Baima babañata babulaelanga kuli milwani yebafilwe kwa sipatela ibautwisanga butuku mwamba. Haiba nji se siekeza, kikwa butokwan kuli munwanga milyani ye hamuca mulalelo kappa musikaya kale kwa kulobala. Haibanji matata akeza, kikwa butokwa kuli muikambote ni mualafi.",
+        "zakuitukiseza_sunda_ye": "Mwa sunda ye, kikwabutokwa kuziba mufuta wa mali ahao amoho cwalo nia muuna ahao. Mifuta ya mali kiyemine; Mufuta wa A; Mufuta wa B; Mufuta wa AB; Mufuta wa O. Mali a anazeo libizwa kuli ma rhesus, Ma rhesus likona kuba + kapa -. kikwabutokwa kuziba mufuta wa mali eunani kakuli matata abanga teni haibanji muima unani mufuta wa mali onani -."
       }
     },
     {
       "sunda": 7,
       "kuhula_kwa_mbututu": {
-        "butelele": "2.54cm",
+        "butelele": "1.3cm",
         "buima": null,
-        "pfupiso": "Mbututu kanako ye ukulubelwa kuba fa libima za 2.54cm mwa butelele[cite: 1284]. Lilama zamubili kaufeela litukufalezwi kubupeha[cite: 1284]. Milili, liñobyo ni lulimi nizona zakala ku bupeha[cite: 1285]."
+        "pfupiso": "Mbututu kanako ye ukulubelwa kuba fa libima za 1.3cm mwa butelele. Kanako ye, lilama zamubili kaufeela litukufalezwi kubupeha. Milili, liñobyo ni lulimi nizona zakala ku bupeha. Linsiye ni minwana kanako ye selibonahala."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Kushama swalele nikona ki sisupo sesiñwi sa mulwalo mwa lisunda zapili[cite: 1279]. Kushama kwa kutiswa ki mulwalo osweli kusina sinya[cite: 1280]. Mwanako ye, muima ubanga yanuna kapa kufokola[cite: 1282].",
-        "mikwa_yakumbweshafaza": "Zemuswanela kueza kuli mutuse kukusufaza kunyembunya; kucha licho mwabuinyani hañata [cite: 1288], kucha bubeke kakusasana [cite: 1289], kupumula katata ni kulobala[cite: 1291].",
-        "zakuitukiseza_sunda_ye": "Haibanji amusikabe mukopana ni baalafi, ki hande kuli mubonane nibona[cite: 1296]."
+        "linchincheho_za_mubili": "Mwa sunda ye, lilama zebutokwa mwa mubili kaufela litukufalezwi kuhula. Kuhula kwakona kufa muima mbangany. Kunami mikwa yeo mukona kukusufazwa mbanganyi. Kushama swalele nikona ki sisupo sesiñwi sa mulwalo mwa lisunda zapili. Kushama kwaa kutiswa ki mulwalo osweli kusina sinya auinze uhula amoho cwalo ni lipiyo zesweli kuzusa ze masila mwa mubili. Mwanako ye, muima ubanga yanuna kapa kufokola.",
+        "mikwa_yakumbweshafaza": "Zemuswanela kueza; Kucha licho mwabuinyani hañata; Kucha bubeke kakusasana; Kucha kapa kununka ginger kapa ma lemons. Zeo sikatusa kwa kukusufaza kunyembunya; Kupumula katata ni kulobala; Kucha makwili anani kazwai; Kuambuka kucha licho zenani ma linunkiso; Kukupa baalafi kuli bakufe zemu zekakutusa.",
+        "zakuitukiseza_sunda_ye": "Haibanji amusikabe mukopana ni baalafi, ki hande kuli mubonane nibona kakuli mwendi mukabe muzielizwe ki kukula kwa kakusasani. Buñata bwa basali ba ziezwanga ki kukula kwa kakusasani bakeñisa a lichincheho mwa mibili yabona habaitwezi. Haibanji kukula kwa kuya mubano, muima uelezwa kuli a zibise baalafi kuli atusiwe."
       }
     },
     {
       "sunda": 8,
       "kuhula_kwa_mbututu": {
-        "butelele": "2.54cm",
+        "butelele": "1.6cm",
         "buima": null,
-        "pfupiso": "Mbututu isali yo muinyani ka libima zeeza 2.54cm[cite: 1307]. Kanako ye, zeo kaufela zeli ku yomuhulu liteni niku mbututu[cite: 1308]. Lilama za buuna kapa busali halisika bonahala kale[cite: 1309]."
+        "pfupiso": "Mbututu isali yo muinyani ka libima zeeza 1.6cm. Kanako ye, zeo kaufela zeli ku yomuhulu liteni niku mbututu. Mazebe, masapo, minwana, mahutu mane nizemu cwalo. Muhata wa mbututu uzamaya ufeela mi mubili uzamaya uotoloha. Kanako ye, lilama za buuna kapa busali halisika bonahala kale."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Usikaitwala kale zwalo yahao neilikana feela inge ñindi yahao, kono fa keiekeza maswe[cite: 1304]. Mazwele niona a nolofala, se kibuitukiso bwa kuanyisa[cite: 1305]. Chincheho yemu kikuekeza kwa mali mwa mubili[cite: 1305].",
-        "mikwa_yakumbweshafaza": "Baima babamu babanga ni tutombo kwa sifateho mane cwalo ni kususuma kokufitelezi[cite: 1311].",
-        "zakuitukiseza_sunda_ye": "Hauya kwa sipimo, baalafi bakakubuza kaza; buiketo bwahao, lupepo lwahao, zazi la mafelezo leo nemuinzi kwa kweli, ni milyani yemunwa[cite: 1314, 1315, 1316, 1318]."
+        "linchincheho_za_mubili": "Mwa sunda ye, muima wakona kuzwela pili kuikutwanga kukula kakusasani. Mi hape Zwelopili ya mbututu itukufalezi. Lisupo za mulwalo liponahalisa kamaata, lisupo zeka; Kunyembunya, kunolofala kwa mazwele, mukatalo, kushamashama, sizuhela mane ni mati amañata mwa hanu. Nihaike kuli mubili wahao aubonali kuli uchinchize fande kono buniti kikuli uchinchize maswe mwahali. Usikaitwala kale zwalo yahao neilikana feela inge ñindi yahao. Kono fa keiekeza maswe. Mazwele niona a nolofala, se kibuitukiso bwa kuanyisa. Chincheho yemu kikuekeza kwa mali mwa mubili.",
+        "mikwa_yakumbweshafaza": "Baima babamu babanga ni tutombo kwa sifateho mane cwalo ni kususuma kokufitelezi .Haibanji ulakaza kuitusisa mulyani kwa sifateho, kubutokwa kuziba zeo limwa mulyani o.",
+        "zakuitukiseza_sunda_ye": "Hauya kwa sipimo, baalafi bakakubuza kaza; Buiketo bwahao; Lupepo lwahao; Zazi la mafelezo leo nemuinzi kwa kweli; Haibanji nemukile mwaswalwa mwa sipatela; Milyani yemunwa; Za lusika lwamina; Mane nikumifa kolo kuli mubuze lipuzo."
       }
     },
     {
@@ -116,12 +116,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "4.24cm",
         "buima": null,
-        "pfupiso": "Mbututu unani libima zefita fa 4.24cm[cite: 1335]. Seabonahala inge mutu kakuli muhata kaufela keuyunda[cite: 1330]. Pilu ya mbututu niyona cwale yakala kuikaba mwa limpanko zayona ze ne[cite: 1332]."
+        "pfupiso": "Mbututu neali yomuinyani, unani takazo yakuli abe ya nuna. Seabonahala inge mutu kakuli muhata kaufela keuyunda. Liñobyo kelifela kubupeha. Lingongo za mbututu ze ka liñokolwa, mañwele ni maheta kaufela zona keli feela kubupeha. Sesilumelezanga kuli mbututu mwamba akone ku zamaya kusina sesipalelwisa. Pilu ya mbututu niyona cwale yakala kuikaba mwa limpanko zayona ze ne. Ku mbututu, misebezi ya pilu ikalanga fa mazazi a mashumi amabeli ka amane(24 days). Mbututu unani libima zefita fa 4.24cm."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Wakona kuba ni sizuhela, sungulelwa nikuikutwa kutameha mba[cite: 1328]. Ukona kuisileleza kwa sungulelwa kakuchanga lico zeinyani[cite: 1329]. Basali babañata bafumananga butata bwa kupalelwa kuya kwa mutabani[cite: 1325].",
-        "mikwa_yakumbweshafaza": "Mulwalo aufita fa, muima ukona kuba yaikutwa kufenyeha maswe[cite: 1337]. Sesikona kutiswa ki lichincheho za milyani mwa mubili amoho cwalo ni kusalobala ka swanelo[cite: 1337].",
-        "zakuitukiseza_sunda_ye": "Haibanji munani lilimo ze fitelela 35, mubone mualafi kuamana kazamatuku a zamaya mwa masika[cite: 1340]."
+        "linchincheho_za_mubili": "Fa lisunda ze, mbututu seahulile mimane ukona kukala kuanya munwana wahae. Sesibutokwa ku muima kiku fumana mikwa yeo akona kufelisa siungulelwa seo sikatisa kuli mane abanga ni buloko bo bunde. Kana mwaziba kuli mulwalo uezanga lika zeñata fa nzila yeo lico zemucha lifita teñi? Basali babañata bafumananga butata bwa kupalelwa kuya kwa mutabani mane ni kubiteha fahalimu alisupo za kunyembunya ni kuikutwanga kukula kakusasani. Hamubona ze, Musike mwabilaela. Buñata bwa lisupo ze za yundanga likweli za mulwalo alinze lisuta. Mubili wahao ukona kubonahala inge yasikaitwala kono buniti kikuli uitwezi. Wakona kuba ni sizuhela, sungulelwa nikuikutwa kutameha mba. Ukona kuisileleza kwa sungulelwa kakuchanga lico zeinyani kufita lico zeñata. Ukona kuisileleza kwa sungulelwa kakutokolomoha ku patama hasamulaho wakuca.",
+        "mikwa_yakumbweshafaza": "Mulwalo aufita fa, muima ukona kuba yaikutwa kufenyeha maswe. Sesikona kutiswa ki lichincheho za milyani mwa mubili amoho cwalo ni kusalobala ka swanelo. Kusalobala hande busihu kukona kutiswa ki mapalelwi aku fumana malonalelo hande.",
+        "zakuitukiseza_sunda_ye": "Haibanji munani lilimo ze fitelela mashumi amalalu kaze ketalizoho, mubone mualafi kuamana kazamatuku a zamaya mwa masika. Mimuka elezwa kuli mueze lipatisiso sa matuku a mwa masika."
       }
     },
     {
@@ -129,12 +129,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "5.08cm",
         "buima": null,
-        "pfupiso": "Mbututu yamina isali yeinyani ka libima zeeza 5.08cm mwa butelele[cite: 1350]. A kona mafeelelezo a buinyani bwa mbututu (embryonic stage), sesitama kiyemo sesimu seo lilama likala feela kuhula (fetal stage)[cite: 1351, 1352]. Manala akwa mazoho nikwa mahutu amoho cwalo ni milili likalanga kubonahalanga mwa sunda ona ye[cite: 1355]."
+        "pfupiso": "Mbututu yamina isali yeinyani ka libima zeeza 5.08cm mwa butelele. A kona mafeelelezo a buinyani bwa mbututu wamina ili yona yebabiza kuli embryonic stage. Kuzwafa, sesitama kiyemo sesimu seo lilama likala feela kuhula mwa butuna, siyemo se sibizwa kuli fetal stage. Fasiyemo se, lilama ze kabo sibiti, maswafu, boko ni liyo libeleka hande. Toho ya mbututu inani seemba sesituna kufita mubili kakamukana iliyona nto yelumelezanga kuli boko buhule hande. Manala akwa mazoho nikwa mahutu amoho cwalo ni milili likalanga kubonahalanga mwa sunda ona ye."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Zwalo yamina iekelize kuhula[cite: 1346]. Baima babamu bakona kuikumusa ni kubulela za mulwalo wabona[cite: 1347]. Mwa myamyata ima? Basali babamu banana milwalo yemyamyata mwa likweli zapili[cite: 1344].",
-        "mikwa_yakumbweshafaza": "Kapa nji neu beleka usikaitwala kale kapa neusabeleki, kubutokwa kuli ubuzi kelezo kwabaalafi[cite: 1358]. Baelezanga baima kuzamaya kappa mane kunyeluka[cite: 1359].",
-        "zakuitukiseza_sunda_ye": "Bupoti bwa bubeli bwakwa sipatela bukaezwa mwahala ali sunde ze 12 ni 16[cite: 1361]. Mwa bupoti bo, mualafi wakona kueza ultrasound kuli ubone mwana ahao[cite: 1362]."
+        "linchincheho_za_mubili": "Lilama kaufela lifelile kupangeha, kuzwafa likabe lihulile kufita mane muima ayotamuluha. Nihakuli cwalo, lipapali zematafaza mibili lisike zatuhelwa. Mwa myamyata ima? Basali babamu banana milwalo yemyamyata mwa likweli zapili. Nihaike babamu bona babanga ni tutombo kwa meto libaka lka milyani mwa mubili. Mukabe mubona mazwele ni mba kuhula sunda ni sunda. Zwalo yamina iekelize kuhula, Kona nihaike kuli kubonahala kwa mulwalo kuitingile kumañinimañi. Baima babamu bakona kuikumusa ni kubulela za mulwalo wabona kono babamu bona bakona kumiza taba ye bakeñisa amaikuto ashutana. Kubutokwa ku bulela mouikutwela ku bakumina ni baalafi kusina kupata sika neka silisiñwi.",
+        "mikwa_yakumbweshafaza": "Nihaike kuli uitwezi, kizeñata zeu ukona kuikenya kuzona kuli ube ni buiketo mwa buima bwahao. Kapa nji neu beleka usikaitwala kale kapa neusabeleki, kubutokwa kuli ubuzi kelezo kwabaalafi kuli bakufe zeo uswanela kueza. Babañata baalafi baelezanga baima kuzamaya kappa mane kunyeluka kakuli likezo ze likona kuezwa mwanako ya mulwalo kaufeka.",
+        "zakuitukiseza_sunda_ye": "Bupoti bwa bubeli bwakwa sipatela kuamana kaza sipimo. Bupoti bo bukaezwa mwahala ali sunde mashumi amabeli kazepeli(12) ni lisunda ze mashumi amabeli ka ze silezi. Mwa bupoti bwabubeli bo, mualafi wakona kueza maswaniso amulwalo ili yona ultrasound kuli ubone mwana ahao. Mwa bupoti bwabubeli bo, muswanisi wakona kuambola ni muualafi wamina kuamana kaza li zikinyeho za mbututu wamina. Lizikinyeho ze likalanga kuutwahalanga mwahala alisunda zekeana mashumi amabeli ka zepeli ni lisunda ze mashumi amabeli ka ze silezi."
       }
     },
     {
@@ -142,12 +142,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "6.35cm",
         "buima": "14.17g",
-        "pfupiso": "Mbututu kanako ye, unani buima bobufita fa 6.35 mwa butelele mi uakalezwa kuli unani bukiti bobufita fa 14.17 grams[cite: 1375]. Toho ya mbututu inani seemba sesituna mwa butelele[cite: 1376]. Minwana yakwa mazoho niya kwa mahutu mwasunda mo ibile iabani kale[cite: 1376]."
+        "pfupiso": "Mbututu kanako ye, unani buima bobufita fa 6.35cm mwa butelele mi uakalezwa kuli unani bukiti bobufita fa 14.17 grams. Toho ya mbututu inani seemba sesituna mwa butelele. Minwana yakwa mazoho niya kwa mahutu mwasunda mo ibile iabani kale. Litalo la mbututu lisa belela mi masapo akala kutiya. Lilama za buuna kappa buusali nizona likatwa lifeela kubupeha mi mwa lisunda zetatama mukatwa muziba kuli mbututu ya mina kiya muuna kapa ya musali."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Mbututu wamina anze ahula mwa zwalo, mubili wamabomahe wabonahanga lichincheho[cite: 1371]. Babamu lichincheho ibanga mwa mili, manalana akwa mazoho mane ni manala akwa mahutu[cite: 1372].",
-        "mikwa_yakumbweshafaza": "Hakubile hakuna matata abonahalile kwa mulwalo, muima wakona ku mwa musipili nako ifi kamba ifi[cite: 1379].",
-        "zakuitukiseza_sunda_ye": "Haibanji mwa lisunda zapili nebitehile ki kukula kwa kakusasani, muakalezwa kuli mufiokozi[cite: 1383]. Nemufokozi, musike mwa bilaela[cite: 1383]."
+        "linchincheho_za_mubili": "Mwa sunda ye, usiyezi feela ni lisunda zeinyani kuli uzwe mwa seemba sapili sa mulwalo. Lizikinyeho za mbututu nizona zaipa maata. Kuhula kwa mbututu nikona kutisa kunyapa mwamba. Zemu likona kuba kuzuza mezi alembutuka kwa busali zeo likona kuna kubonahala mwa tunekunda. Sesikona kuba sisupo kuli mubili ubata kuikambusa tukokwani twa matuku mwamubili. Mbututu wamina anze ahula mwa zwalo. Mubili wamabomahe wabonahanga lichincheho. Babamu lichincheho ibanga mwa mili, manalana akwa mazoho mane ni manala akwa mahutu. Manala ni milili hañata libanga zehula ahulu mutu aitwezi. Libaka leo lika ze lihulanga ka bubebe mutu aiitwezi alizibwi hande kono baalafi banuanga kuli litiswa ki lichincheho za milyani mwa mubili.",
+        "mikwa_yakumbweshafaza": "Buñata bwa baima babanga nilipuzo kuamana kataba ya misipili. Hakubile hakuna matata abonahalile kwa mulwalo, muima wakona ku mwa musipili nako ifi kamba ifi. Nako yende kakufitisisa yeo muima aelezwa kuzamaya mwa misipili ki mwahala a likweli zenee kuyofita mwa kweli yabu silezi. Libaka kikuli mwa likweli ze, kukula kwa kakusani kufelile.",
+        "zakuitukiseza_sunda_ye": "Haibanji mwa lisunda zapili nebitehile ki kukula kwa kakusasani, muakalezwa kuli mufiokozi. Nemufokozi, musike mwa bilaela. Litaba zakununa likona fiwa kubaalafi. Kakubata kuziba zeñata, mubuze baalafi kuli bakone kumitusa hande."
       }
     },
     {
@@ -155,12 +155,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "8cm",
         "buima": null,
-        "pfupiso": "Mbututu yamina ikaekeza kubonahala inge mutu[cite: 1395]. Meeto ni mazebe lika suta katata kutaha mwa sibaka seoaswanela kuba teñi[cite: 1395]. Lipiyo za mbututu cwale zakona kukala kumina miluto[cite: 1396]."
+        "pfupiso": "Kanako ye, mbututu ikalezwa kuba ni libiba zeza 8cm ni bukiti bobuekelize. Mwa sunda ye, mbututu yamina ikaekeza kubonahala inge mutu. Meeto ni mazebe lika suta katata kutaha mwa sibaka seoaswanela kuba teñi. Mala niona ahula katata. Lipiyo za mbututu cwale zakona kukala kumina miluto. Tuto yakuanya ihulanga ahulu mwa sunda onaye."
       },
       "linchincheho_kwa_mahe": {
-        "linchincheho_za_mubili": "Zwalo yamina cwale seihulile mi baalafi cwale mane bakona kuibabatela mwatasa amba[cite: 1390]. Litalo lamina likona kuba keli usumfala kappa mane nikuba ni bibali kwa sifateho ni mulala[cite: 1391].",
-        "mikwa_yakumbweshafaza": "Buñata bwa basali bafunanga tuso kwalipapali zeamana ni kutisa lilama ze mwa manoka (Kegel exercises)[cite: 1398].",
-        "zakuitukiseza_sunda_ye": "Yecwale kiyona nako yende yakubata licho zemaatafaza mubili[cite: 1401]. Mukona ku tokomela mubili wamina kakutokolomoha ze mucha[cite: 1403]."
+        "linchincheho_za_mubili": "Mukabe mufelize kalilo ya pili ya mulwalo wamina! Mbututun yamina isweliyahula mi sin aka muima uswanela kuca katata kuli kaufeela mina mufumane zemutokwa. Kana mwaziba kuli buñata bwa mali bwaekezanga ka semba mutu aitwezi? Kiseo sesitisanga kuli misinga ibonahalange sina munapa ye tala kubabanani matalo amasweu. Zwalo yamina cwale seihulile mi baalafi cwale mane bakona kuibabatela mwatasa amba. Kanako ye, libyana za buima liitingile kwa tato yamina. Litalo lamina likona kuba keli usumfala kappa mane nikuba ni bibali kwa sifateho ni mulala. Bibali bye bya feelanga hasamulaho wa kutamuluha.",
+        "mikwa_yakumbweshafaza": "Buñata bwa basali bafunanga tuso kwalipapali zeamana ni kutisa lilama ze mwa manoka. Lipapali ze libutokwa mutu aitwezi mane neba akatamuluha. Basali babaezanga batamuluhanga hande ahulu kusina matata.",
+        "zakuitukiseza_sunda_ye": "Yecwale kiyona nako yende yakubata licho zemaatafaza mubili. Taba yemuswanela kuziba kikuli amuswaneli kuichela feela zeo kaufeela mubata. Bukima nibona buswanela kubonwa. Mukona ku tokomela mubili wamina kakutokolomoha ze mucha."
       }
     },
     {
@@ -168,21 +168,25 @@
       "kuhula_kwa_mbututu": {
         "butelele": "9.5cm",
         "buima": "35g",
-        "pfupiso": "Toho cwale yakala kuba yeinyani kilikanyisa lilama zemu[cite: 1415]. Lipiyo za mwana mbututu zelibeka kokosina mapalelwi[cite: 1416]. Mbututu yamina yona iapesizwe ki kakata kakabizwa kuli lunugo[cite: 1416].",
-        "linchincheho_za_mubili": "Mwa sunda ye, muelezwa kuli mutinange libyana zesakami[cite: 1410]. Minyama ikona kubonahala fa malupi, mba mane ni mazwele[cite: 1410]. Kukula kwa kakusasana kwa feela kono sungulelwa sikona kuba nto yemu ye kataza[cite: 1411].",
-        "mikwa_yakumbweshafaza": "Buñata bwa basali babanga ni minyana[cite: 1418]. Muima uelezwa kuli minyama yafeela hasamulaho wakutamuluha[cite: 1420].",
-        "zakuitukiseza_sunda_ye": "Musali afeeza kalulo ya pili mwa musipili wa mulwalo, takazo ya litaba zakwa miseme yakona kuekeza[cite: 1422]. Litaba za kwa miseme liambukwe haiba nemukile mwa puluha nako isikakwana kale[cite: 1426]."
+        "pfupiso": "Nakoye, mbututu ifita fa 9.5cm ni bukiti bobufita fa 35g. Toho cwale yakala kuba yeinyani kilikanyisa lilama zemu. Lipiyo za mwana mbututu zelibeka kokosina mapalelwi. Mbututu yamina yona iapesizwe ki kakata kakabizwa kuli lunugo."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Hamufeza kalulo yamina ya pili, mukabona lichincheho zeñata ze cwalo sina munyama. Mbututu yamina seinani miñolo kwa minwana. Mwanako ye, matata enemufumana mwa lisunda za pili seafeela. Butata bomukona kuba nibona kiku zingulukanga. Sesikona kutiswa ki mizamaelo ya mali mwa mubili. Mukona kukusufazase kaku hohanga moya ni kuulula. Mwa sunda ye, muelezwa kuli mutinange libyana zesakami. Minyama ikona kubonahala fa malupi, mba mane ni mazwele. Kukula kwa kakusasana kwa feela kono sungulelwa sikona kuba nto yemu ye kataza. Kanako ye, mazwele amina akona kuba abile amatuna maswe kakuli seainzi mwa tukiso ya kuanyisa. Mabisi mane akona kuiponahaza kwa ñolu hamuipikita.",
+        "mikwa_yakumbweshafaza": "Buñata bwa basali babanga ni minyana. Minyama ye ibonahalanga sina minapa yefubelu fa mba ni mazwele. Kununa kwakona kuzusa yona minyama ye mi se sibutokwa ku muima amoho cwalo ni mbututu. Muima uelezwa kuli minyama yafeela hasamulaho wakutamuluha mi hasike abilaela.",
+        "zakuitukiseza_sunda_ye": "Musali afeeza kalulo ya pili mwa musipili wa mulwalo, takazo ya litaba zakwa miseme yakona kuekeza. Hañata babanyezi babanga nili puzo zeñata za kuama taba ya somano yomumu haiutwa. Babañata abalemuhangi kuli mbututu uiketile mi usilelelizwe ki mezi a mwa zwalo. Banyalani bakona kupeta litaba za kwa miseme. Litaba za kwa miseme liambukwe haiba: Haibanji nemukile mwa puluha nako isikakwana kale; Haibanji nemukile mwa sinyehelwa ki mulwalo; Haibanji mezi nazwilei kanako yakupepa; Haibanji musweli kususa lwenge kapa mali asina hande bupaki; Haibanji mukubu wa mbututu utibile mwa nzila yeo mbututu aswanela kuzwela teñi; Haibanji busali bwamina bunamuluhile kusina libaka hande; Haibanji bakumima banani matuku asihule."
       }
     },
     {
       "sunda": 14,
       "kuhula_kwa_mbututu": {
         "butelele": "10cm",
-        "buima": "0.5kgs",
-        "pfupiso": "Mbututu yamina isweli yahula katata mi kanako ye ieza libima zefita fa 10cm ni siemba sabukiti bobufita fa 0.5kgs[cite: 1442]. Mazoho a mbututu akala kuhula mwa swanelo kakulikanyeza[cite: 1443]. Sibiti nisona cwale sakala kuzusa nyoko[cite: 1443].",
-        "linchincheho_za_mubili": "Kubabamu libyana za mulwalo zesakami kinto yebutokwa[cite: 1438]. Mulwalo wapili wakona kuliyeha kubonahala, kono yetatama yona ailiyehi kubonahala[cite: 1440].",
-        "mikwa_yakumbweshafaza": "Muima ukona kuba ni tukoto kwa zwalo[cite: 1446].",
-        "zakuitukiseza_sunda_ye": "Ukona kuikutwa kuba nisizuhela sesiñata maswe kanako ye[cite: 1448]. Musibilaeli, sizuhela kinto ye bangateni mwanako ya mulwalo[cite: 1448]."
+        "buima": "0.05kg",
+        "pfupiso": "Mbututu yamina isweli yahula katata mi kanako ye ieza libima zefita fa 10cm ni siemba sabukiti bobufita fa 0.05kgs. Mazoho a mbututu akala kuhula mwa swanelo kakulikanyeza. Sibiti nisona cwale sakala kuzusa nyoko. Lubete nilona lwakala kuzusa mali amafulu. Kuhula kwa boko kwatisanga kuli mbututu akone kumenya nikueza zemu cwalo kwa sifateho."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Hamunyakalale kakukala kalulo yamina ya bubeli. Mina ni mbututu musweli mwahula. Cwale haimuitute kazakuipabale. Mwa sunda ye, basali babañata babanga ni nyolelo yakuca ahulu, maata mane nitakazo ya kupeta litaba zakwa miseme. Muima uelezwa kuambola ni baalafi kuli azibe mo aipabalela hande hanze aitukiseza mbututu yahae. Kubabamu libyana za mulwalo zesakami kinto yebutokwa nihaike kuli akinto yakuhapilikeza. Mubili wahao moualabela kwa mulwalo kuitingile kapa nji neukile waitwala fateni kapa ne. Mulwalo wapili wakona kuliyeha kubonahala, kono yetatama yona ailiyehi kubonahala kakuli zwalo ni mubili kelitwela.",
+        "mikwa_yakumbweshafaza": "Muima ukona kuba ni tukoto kwa zwalo. Tukoto kitwa butokwa kuli mualafi abe yatutatuba sihulu haibanji tunani mubala oshutana.",
+        "zakuitukiseza_sunda_ye": "Ukona kuikutwa kuba nisizuhela sesiñata maswe kanako ye. Musibilaeli, sizuhela kinto ye bangateni mwanako ya mulwalo. Mane fokumu mukona kuipuza lipuzo kaze: Kana nikaba mushemi wangana?; Nikakona cwani kumufepa mwana ya mwamba mo?; Kana mbututu yaka ikaba yeiketile na?; Kana nieza nto yende kuitukiseza za mbututu ye. Mulwalo kinto yechincha mutu mwabupilo bwahae, mwa minahano mane ni mubili."
       }
     },
     {
@@ -190,10 +194,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "12cm",
         "buima": "57g",
-        "pfupiso": "Kwamafelelezo asunda ye, mbututu wamina unani libima zefita fa 12cm ni buima bobufita fa 57g[cite: 1462]. Litalo la mbututu lisali lelibunolo mi misinga yabonahala[cite: 1463].",
-        "linchincheho_za_mubili": "Mwakona kuba babanunile kapa babaotile[cite: 1459]. Hauswala kwatasa a mukubu, zwalo yakona kuutwaha[cite: 1460].",
-        "mikwa_yakumbweshafaza": "Baima ba elezwa kulobalela mwa lineku[cite: 1465]. Kukanama kutiisa kuli zwalo ilimbe fa misinga yemituna[cite: 1466].",
-        "zakuitukiseza_sunda_ye": "Bualafi bakona kukala kupima zwalo yamina[cite: 1469]. Ba pimanga yeo ibizwa kuli fundal length[cite: 1469]."
+        "pfupiso": "Kwamafelelezo asunda ye, mbututu wamina unani libima zefita fa 12cm ni buima bobufita fa 57g. Litalo la mbututu lisali lelibunolo mi misinga yabonahala. Meeto ni masapo lisweli zahula katata."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Kanako ye, baalafi bakona kukala kupima zwalo kuli babone mo mbututu ahulela. Kalulo yabubeli ya mulwalo itahanga nilisupo ze shutana. Fokumu mutu ukona kuba ni libelenge mane niku siyeleha kwa busisini. Kulonda nikona kwakona kuekeza. Mwakona kuba babanunile kapa babaotile seo akisesikomosa. Balafi ni bona bakona kuambola za lico zamina. Hauswala kwatasa a mukubu, zwalo yakona kuutwaha ka minwana.",
+        "mikwa_yakumbweshafaza": "Basali babañata babanga ni lipuzo zeñata kuamana ka kalobalelo kao baswanela kulobala teni. Baima ba elezwa kulobalela mwa lineku. Kukanama kutiisa kuli zwalo ilimbe fa misinga yemituna mi hape kukanama kutisa kufipelwa ku muima. Kupatama nikona kwakona kutisa bukiti ku mbututu ya mwamba. Sesibunolo kiku lobalela mwa lineku.",
+        "zakuitukiseza_sunda_ye": "Bualafi bakona kukala kupima zwalo yamina. Baalafi ba pimanga yeo ibizwa kuli fundal length ili butele bobuzwa fa lisapo lasinya kuyofita fazwalo. Se sikona kufa siswaniso sa ko italimezi toho ya mbututu. Mi maswaniso amulwalo akona ku taleleza taba ye."
       }
     },
     {
@@ -201,21 +207,25 @@
       "kuhula_kwa_mbututu": {
         "butelele": "13.5cm",
         "buima": "0.07kg",
-        "pfupiso": "Kwamafelelezo a sunda ye, mbututu ukaba ni lilima ze fita fa 13.5cm ni muima bobufita fa 0.07kg [cite: 1479]. kwalisunda zetatama , mwana amina uitukiseza kuhula ka bubebe[cite: 1480].",
-        "linchincheho_za_mubili": "Zwalo yaekeza kuhula amoho cwalo nibuima[cite: 1475]. Hamuitwezi, mubili wamina ubanga ni mali amañata mi se sitisanga kuli sifateho sibe sesituna[cite: 1475].",
-        "mikwa_yakumbweshafaza": "Wakona kuutwa mizamaelo ya mbututu[cite: 1483]. Kulobala ka kupatama kanako ye ibanga nto yebutokwa ahulu[cite: 1486].",
-        "zakuitukiseza_sunda_ye": "Mwabupoti bwa sipimo mukona kueza kuswanisa mbututu yamina ye mwamba mane nili patisiso zemu cwalo[cite: 1489, 1490]."
+        "pfupiso": "Kwamafelelezo a sunda ye, mbututu ukaba ni lilima ze fita fa 13.5cm ni muima bobufita fa 0.07kg. kwalisunda zetetama, mwana amina uitukiseza kuhula ka bubebe. Toho kanako ye inangungile kufita sapili mi ni mbututu sesabonahala kuli seli mutu. Lika zemu sekatazanga ku mbututu kaufela kelifela kubupeha mimane pili seinata katata."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Haukuna mwa sunda ye, mali amina aekelize maswe. Mi mwakona kususuma kwa sifateho. Mi mbututu uitukiseza kuhula kabubebe. Buñata bwabasali babaitwezi babanga ni bunsu kwa sifateho, mwahala malupi, mañafwa mane ni mukubu. Zwalo yaekeza kuhula amoho cwalo nibuima, mukubu niona usweli wahula mi mubili niona usweli kuzusa mezi amañata mo mbututu atapanga teni mwamba yabomahe. Hamuitwezi, mubili wamina ubanga ni mali amañata mi se sitisanga kuli sifateho sibe sesituna amoho cwalo ni mubili. Libaka la kuchincha kwa milyani ye mwa mubili, sifateho sikona kuba sesusuma maswe. Muima uelezwa kuitusisa mafula aswanela haiba nji taba yeo yamubilaeza.",
+        "mikwa_yakumbweshafaza": "Wakona kuutwa mizamaelo ya mbututu. Mahe mbututu ukona kuutwa kuli mwendi ki moya. Mwendi mane semukile mwautwa fateni cwalo musalemuhi kuli ki mbutut wamina. Kazamaelo ka mbututu kaitingile kuyaka mulwalo omunani nihaike kuli kunyakisa taba ye kwa baalafi akinto yebutokwa luli kwa baalafi. Kulobala ka kupatama kanako ye ibanga nto yebutokwa ahulu.",
+        "zakuitukiseza_sunda_ye": "Mwabupoti bwa sipimo mukona kueza zetatama: Kuswanisa mbututu yamina ye mwamba. Mane nili patisiso zemu cwalo."
       }
     },
     {
       "sunda": 17,
       "kuhula_kwa_mbututu": {
-        "butelele": "0.5kgs",
-        "buima": null,
-        "pfupiso": "Mwasunda ye, mbututu unani libima zefita fa 0.5kgs[cite: 1497]. Mukubu wa mbututu akiomutele feela kono mane uekelize kwa kukola[cite: 1498].",
-        "linchincheho_za_mubili": "Mba yamina ainze ihula, lilama zamina ze mwamba zasutanga kufa sibaka zwalo yeshimbile mwana[cite: 1495].",
-        "mikwa_yakumbweshafaza": "Sesikona kutiswa ki musifa obizwa sciatic nerve[cite: 1500].",
-        "zakuitukiseza_sunda_ye": "Haibanji mubili wa mina wahana licho zemucha, kubutokwa ku zibisa mualafi musikanwa kale mulwani[cite: 1502]."
+        "butelele": "14.5cm",
+        "buima": "0.11kg",
+        "pfupiso": "Mwasunda ye, mbututu unani libima zefita fa 14.5cm ni bukiti bobufita fa 0.11kgs. Mukubu wa mbututu akiomutele feela kono mane uekelize kwa kukola. Kukona kuutwa kwa mbututu nikona kwazwelapili kakuli mazebe keafeela kubupeha. Mbututu kanako ye wakala kuba ni mafula ao amutusa kwa kufutumala."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mwa sunda ye, mbututu usweli wahula mi mukona kutelwa ki butuku kwa mainelo. Kuopa mukokoto niku libalaliba kimo yemu yeo ikona kuipa mata mwa sunda. Mbayamina ainze ihula, lilama zamina ze mwamba zasutanga kufa sibaka zwalo yeshimbile mwana. Zwalo seibonahala inge sikwenda fahalimu.",
+        "mikwa_yakumbweshafaza": "Mwendi mu lemuhile kuli fokumu mu utwanga butuku kwa mahutu. Butuku bo bu bizwa sciatic nerve pain. Bu kona ku tiswa ki mbututu ya sweli ku hula ili ya limba fa musifa o bizwa sciatic nerve.",
+        "zakuitukiseza_sunda_ye": "Haibanji mubili wa mina wahana licho zemucha, kubutokwa ku zibisa mualafi musikanwa kale mulwani."
       }
     },
     {
@@ -223,10 +233,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "16cm",
         "buima": "0.16kg",
-        "pfupiso": "Mbututu yamina ifa libima zeeza 16cm nibukiti bobueza 0.16kg[cite: 1507]. Likalulo za buuna kapa busali limwa libaka moliswanela mimane zakona kubonahala fa maswaniso akwa sipatela[cite: 1508].",
-        "linchincheho_za_mubili": "Kanako ye, akuna hakanyeho kuli muitwezi[cite: 1505]. Mba keihula mane amoho cwalo ni mazwele mwatukiso yakuanyisa[cite: 1505].",
-        "mikwa_yakumbweshafaza": "Haibanji mutolanga feela fahae, amuitusize nako ye kakupumula nikulobala mwabuñata[cite: 1511].",
-        "zakuitukiseza_sunda_ye": "Mwasunda mo, kihande mube mwa buitukiso bwa kuya kwa sipimo[cite: 1513]. Baalafi bakona kuswanisa mwana amina kamaswani atunkile maswe[cite: 1513]."
+        "pfupiso": "Mbututu yamina ifa libima zeeza 16cm nibukiti bobueza 0.16kg. Kanako likalulo za buuna kapa busali limwa libaka moliswanela mimane zakona kubonahala fa maswaniso akwa sipatela. Kono musike mwasaba amusike mwalibona."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mwa sunda ye, muswanela kuba ninako yakupumula ka buñata mwa musihali. Kanako ye, akuna hakanyeho kuli muitwezi. Mba keihula mane amoho cwalo ni mazwele mwatukiso yakuanyisa. Mube mwatibelelo yakununa kufita mupuluha.",
+        "mikwa_yakumbweshafaza": "Haibanji mutolanga feela fahae, amuitusize nako ye kakupumula nikulobala mwabuñata. Haibanji mubamisebezi, amubate nako yeo mukona kupumula.",
+        "zakuitukiseza_sunda_ye": "Mwasunda mo, kihande mube mwa buitukiso bwa kuya kwa sipimo. Baalafi bakona kuswanisa mwana amina kamaswani atunkile maswe. Maswami so ateni akona nyakisisa silama ni silama mbututu mwamba."
       }
     },
     {
@@ -234,10 +246,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "17.8cm",
         "buima": "0.20kg",
-        "pfupiso": "Mbututu wamina uhulile maswe mwa lisunda ze nihaike kuli usainzi mwatasa libima za 17.8cm ni buima bwa 0.20kg[cite: 1522].",
-        "linchincheho_za_mubili": "Kuhanelela kuutwa butuku ikona kuba nto yemu yeo ipanga mata mwa sunda mo[cite: 1520].",
-        "mikwa_yakumbweshafaza": "Buñata bwa baima babilaelanga kuzingulukanga[cite: 1525]. Taba ye itiswangwa ki kuzamaya kwa mali kabunya[cite: 1525].",
-        "zakuitukiseza_sunda_ye": "Muima uelezwa kuambuka kuitusisa milya ya likota zasintu[cite: 1528]."
+        "pfupiso": "Mbututu wamina uhulile maswe mwa lisunda ze nihaike kuli usainzi mwatasa libima za 17.8cm ni buima bwa 0.20kg. Musibilaeli, mbututu wamina usahulu."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mwa sunda ye, mwakona kuutwa kunzinguluka. Kubutokwa kuli muzibisa baalafi musikanwa kale mulyani ufi kappa ufi. Babamu basali babanga nisungulellwa. Baima baelezwa kuambuka lico ze wawata. Kusaya kwa mutabani nikona kwakona kuba teni libaka la kuhula kwa mbututu. Kuhanelela kuutwa butuku ikona kuba nto yemu yeo ipanga mata mwa sunda mo.",
+        "mikwa_yakumbweshafaza": "Buñata bwa baima babilaelanga kuzingulukanga. Taba ye itiswangwa ki kuzamaya kwa mali kabunya. Kuzinguluka kwa kubanga teni muutu a yema kaubebe. Muima uelezwa kunoyemanga kakuiketa.",
+        "zakuitukiseza_sunda_ye": "Muima uelezwa kuambuka kuitusisa milya ya likota zasintu. Musike mwanwa mibisi musika buza lichaziba."
       }
     },
     {
@@ -245,10 +259,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "19.7cm",
         "buima": "0.26kg",
-        "pfupiso": "Butelele bwa mbututu se bu zamaela fa 7¾inches (19.7cm) mi buima bwahae sebuzamaela fa 9 ounces kapa yona (0.26kgs)[cite: 1553]. Mbututu ukaba ni bupi bo busweu falitalo yona Vermix caseosa[cite: 1554].",
-        "linchincheho_za_mubili": "Kwa mahutu mukano utwanga singonyi, mazoho amina ni mahutu za luluha, mwa meto mona ku utwahala ku oma[cite: 1538]. Mukabona kuli ngo ya zwalo seifita famukubu[cite: 1540].",
-        "mikwa_yakumbweshafaza": "Munani kuziba kuli kubutokwa kucha licho zende zefa mubili mata ape ni kuekeza mali mwa mubili[cite: 1566].",
-        "zakuitukiseza_sunda_ye": "Ye kinako yaku kala kunahana za kupepwa kwa mbututu ni za bupilo bwamina[cite: 1591]."
+        "pfupiso": "Butelele bwa mbututu se bu zamaela fa 7¾inches (19.7cm) mi buima bwahae sebuzamaela fa 9 ounces kapa yona (0.26kgs). Mbututu ukaba ni bupi bo busweu falitalo yona Vermix caseosa mwa sikuwa, bupi bo bu babalela litalo la mbututu kuli lisike la sinywa kimezi ao mbutu aombami mwateni, mi hape atusa fanako ya ku puluha kuli mbutu a fite hande mwanzila ya kupepwa .Mbututu apepwa u teyanga mateya a butala bo butibile kapa amansu a lamatela kiona mateya a pili ao, ze mu li mbututu liteyelanga mwamba kapa kanako ya kupepwa. mateya a zwelela fa mezi ainzi mwa sixwalo ana minza mbututu."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Ki tabo ye tuna ahulu kubona kuli kekale mufita fahala musipili wa mulwalo wamina o! ye kinako yende ya kuli mukale kubeya fapili za mulwalo wamina mo ukazamaela. Muswanela kubona kuli muchalicho ze ekeza Mali mwa mubili. Nako ye mbututu sakona ku utwahala alaha, milahelo ya hae iutwahala inge kuli mwamba kwa zamaya. Kwa mahutu mukano utwanga singonyi, mazoho amina ni mahutu za luluha, mwa meto mona ku utwahala ku oma ,misinga ya mwa linumbu ya luluha mane ni buloko ni bona a bu bonahali. Mukabona kuli ngo ya zwalo seifita famukubu, ni mina mwakala kununa, mununo omuka ekeza ukaba fahala 8 ni 10 pondo. Mununo omuswanela ku ekeza kabiki ki ½pondo yona kalulo ya pondo (0.23kgs kufita fa 0.45kgs). Fahala a mulwalo kaufela mubili omukaekeza u ka zamaiswa ki mubili ono munaniona musika yema kale fahali. Ba alafi baba mi babalela kwa sipatela ilibona ba pepisi baka mitaluseza kuli mubili wa mina uiketile kapa utokwa tuso kamo muekeleza mununo wamina baka kona ku mitaluseza haiba nji mutokwa ku nchincha Michelo yamina kapa cwani, baka mi taluseza ni ma exercises (mibapalelo) yeo muswanela kueza kuli mutiise mubili.",
+        "mikwa_yakumbweshafaza": "Munani kuziba kuli kubutokwa kucha licho zende zefa mubili mata ape ni kuekeza mali mwa mubili, sihulu mali kakuli ni mbututu ye inzi mwamba niyona itokwa kuekeza kwa mali ayona kuli a isike yapepwa ili yeinyani kalikweli ni buima. A musa yemi fahali muswanela kucha licho ze ekeza Mali mwa mubili ka zazi ni zazi ze. Licho zeo liswanela kuba fahala hala 27 kapa 30 mg. Licho ze litusa kuekeza kwa buñata bwa mali. Licho ze ekeza mali mwa mubili (iron): Nama yebubebe yefubelu; Nama ya kulube; Manawa a omile; Libowa; Litowana ze omile; Wheat germ; Oatmeal; Bubeke bobukopanyizwe ni milyani ye ekeza Mali mwa mubili (iron).",
+        "zakuitukiseza_sunda_ye": "Ye kinako yaku kala kunahana za kupepwa kwa mbututu ni za bupilo bwamina. Mu nahane zeo mutabela nikulakaza kuli liezahale mwa musipili wa mulwalo wamina. Mwakona ku ñola mwa buka kuli mukone kubeya zebutokwa pili, ili zona za kupepwa kwa mbututu..."
       }
     },
     {
@@ -256,21 +272,25 @@
       "kuhula_kwa_mbututu": {
         "butelele": "21.6cm",
         "buima": "0.34kg",
-        "pfupiso": "Butelele bwa mbututu se bu pimwa ku zwelela kwatoho kutofita kwa mulaho wa lihutu (heel)(CHL)[cite: 1621]. Butelele bwa hae mbututu kanako ye sebu zamaela fa 8½inches (21.6cm) mi ni bukiti bwa hae bukaba fa 12ounces kapa (0.34kgs)[cite: 1622].",
-        "linchincheho_za_mubili": "Mulwalo ase ufitile fa lisunda ze, au sakonwa kupata mane ni sichaba salemuha kuli muyemi fahali[cite: 1609]. Haibanji mubonakuli litalo lamina lizusa ahulu mafula, mwakona kutapa fa mubili haibeli kalizazi[cite: 1611].",
-        "mikwa_yakumbweshafaza": "Matuku a kuluta (UTI) ao ona a fumanehanga a hulu mwabasali baba yemi fahali[cite: 1632].",
-        "zakuitukiseza_sunda_ye": "Mulwalo a uhula cwalo mukabona kuli nimina mwa kalakuekeza kwa mununo, babamwi ba bakala kuba ni misinga ye mituna (varicose veins)[cite: 1649]."
+        "pfupiso": "Kuzwa lisunda zapili kutofita nakoye butelele bwa mbututu ne bu pimwa ku zwelela kwatoho kuto fita kwa mafelezo a mulaho (CRL), kono cwale fa lukakala kupima butelele bwa hae ku zwelele kwa toho kutofita kwa mulaho wa lihutu (heel)(CHL).mukafumana kuli butelele bwa hae mbututu kanako ye sebu zamaela fa 8½inches (21.6cm) mi ni bukiti bwa hae bukaba fa 12ounces kapa (0.34kgs) liñobyo zafameto kikale li bupeha, mi Sakona kufetuha ni kumiza kwa mezi ale aombami mwateni. Mezi ao ananilicho zeo mubili wa mbututu ulitokwa Haibanji mbututu yo ki musizani mukafumana kuli zwalo yahae niyenaa kikale ibupeha mi kusiezi feela kuli iikole hande kufitela fo apepwa."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "A semufitile fali biki ze, mukena mwa kalulo ya bubeli yona ye bizwa second trimester, kanako ye mulwalo kikale ukola mi musali ya yemi fahali wa benya mi hape hakusana butata bo bwa ku kula kula, mbututu niyena wa hula hande, ni haiba kuli misinga ya mwalinoka ikasana yakala kuopa kapa kutaba zeo litiswa ki mbututu a ekeza kwa kuhula. Mulwalo au sweli kuhula cwalo kukasha za mwamba ze swana inge maswafu ni sinya. Mulwalo ase ufitile fa lisunda ze, au sakonwa kupata mane ni sichaba salemuha kuli muyemi fahali kakuli zwalo ki kale ipahama. Sei zamaela fa mukubu. Amukalemuha kulimazoho ni mahutu zamina zakala ku luluha mulike ku fumana nako ya kuikatulusa mwahala misebezi yeo musweli kueza kuli musike mwa lulu ha ahulu. Haibanji mubonakuli litalo lamina lizusa ahulu mafula, mwakona kutapa fa mubili haibeli kalizazi ze likatusa kuzusa kwa sifoyoyo kuli mupuluhe hande. Kanako ya mulwalo ye basali babañata baikolanga kuba ni mulwalo kakuli kukula kwale kone bautwanga mwa likweli zapili zamba kikale kufela mi kinako ya kuikola kuba ni mulwalo.",
+        "mikwa_yakumbweshafaza": "Matuku a kuluta (UTI) Ao Ona a fumanehanga a hulu mwabasali baba yemi fahali kabala a linchinceho ze ezahala famubili .Sinya (bladder)si fumaneha bu kaufi ni sizwalo (uterus) kona kuli mba aihula ikasha yona zwalo kuli mane mishamo ya palelwa kubulukeha kabuñata .Babamwi bona mulwalo ukona kusina tusinga totu fitusa miluto kuli lukone kushama ze likona kutisa matuku amiluto mwa mubili. Mukona kukusufasaza kuba teni kwa matuku amiluto kakueza zetatama; Kunwa mezi a likomoki za 250mls ze mwahala a 6-8 kazazi mane ni kunwa mulo walitowana zebizwa cranberry kazazi; Amuya kwa kushama, miluto yesiyalelanga kwa busali i swanela kutapiswa kapa ku pukutiwa; Amu kopana ni bakumina muswanela kushama musikakopana kale ni amukafe kukopana; Mu tuhele kutina tuputala to tuswala ahulu famubili, mukale kutina tuputula totulukilwe fa bwanda.",
+        "zakuitukiseza_sunda_ye": "Mulwalo a uhula cwalo mukabona kuli nimina mwa kalakuekeza kwa mununo, babamwi ba bakala kuba ni misinga ye mituna (varicose veins) hañata I bonahalanga kwa mahutu, kwa busali ( vulva) ni kwa mulaho (rectum) bukiti bwa mulwalo ni kuekeza kwa mali mwa mubili li kona kuekeza Kululuha kwa misinga ye, a mupuluha kihona misinga ikoni kufelelela kapa kuba ye minyinya ye sakoni kumitiseza sifoyoyo."
       }
     },
     {
       "sunda": 22,
       "kuhula_kwa_mbututu": {
         "butelele": "25cm",
-        "buima": ".4kg",
-        "pfupiso": "Mbututu safita fa 10 inches kwabutelele kapa yona (25cm) mi kwa buima sali fa 14 ounce (.4kgs)[cite: 1673].",
-        "linchincheho_za_mubili": "Zwalo ika utwahalela fa ¾ (2cm) fahalimu ya mukubu[cite: 1663].",
-        "mikwa_yakumbweshafaza": "Kuopa kwa mukokoto ni bukiti mwalinoka, singonyi ni lichincho za mezi azwa kwa busali, likona kuba lisupo za kuli mulwalo ubata kuzwa nako isika fitakale[cite: 1681].",
-        "zakuitukiseza_sunda_ye": "Mu ekeze kwa lituzeo zakupepwa kwa mbututu zeo mukalile kuyanga kwateni[cite: 1700]."
+        "buima": "0.4kg",
+        "pfupiso": "Mbututu safita fa 10 inches kwabutelele kapa yona (25cm) mi kwa buima sali fa 14 ounce (.4kgs) mbututu u bonaha inge mwanana ya sopepwa onafa kono yo muinyani a hulu, sunda ze sainzi kwa pili ze, mbututu uka hula ahulu kaubebe, li talo lahae libonahala ku kokonyana ahulu kakuli mbututu a sikakala kale kununa, milomo ya hae se I bonahala ,mi meto niona kikale a bonwa ni haiba feela kuli mubula wa mwa meto ausika bonahalakale (iris) liñobyo zona kikale libonahala ni sibiti sesihula."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Kanako ye mbututu sa bonahala bu mutu ni haiba kuli usahula. Ye ki nako yende yakuli mukale kuituta ze kupepwa kwa mbututu. Muka kala kubona linchincho ze ezahala famubili wamina ze swana inge; kununa, kuhula kwa milili kofitelezi, kubenya hande, manala niona akahula maswe kabutelele mane mubili ona uka bonahala kuli ubulukile licho zeñata. Kono hape mwakona kuba nilitalo leli omile famba, zelituswa ki mulwalo o namulula litalo lamina aunze uhula cwalo. Zwalo ika utwahalela fa ¾ (2cm) fahalimu ya mukubu, kuswana ni mone luambolezi sunda ye felile, musali ya yemi fahali kanako ye, ubanga ni kozo kakuli mulwalo aumufi butata bobumwi.",
+        "mikwa_yakumbweshafaza": "Kuopa kwa mukokoto ni bukiti mwalinoka, singonyi ni lichincho za mezi azwa kwa busali, likona kuba lisupo za kuli mulwalo ubata kuzwa nako isika fitakale, fokumu muka fumana kuli kili supo feela kono mulwalo uiketile. Haili cwalo, mwakona kuya kwa sipimo sesi bizwa fetal fibronectin(fFN) seo sikona kulu zibisa ze ezahala mwa zwalo. sipimo se sikona kueziwa ka falikibili zefahala 22 ni 38.",
+        "zakuitukiseza_sunda_ye": "Mu ekeze kwa lituzeo zakupepwa kwa mbututu zeo mukalile kuyanga kwateni kakuli muka lutiwa lika kaufela ze muswanela kuziba za kupepwa kwa mbututu."
       }
     },
     {
@@ -278,10 +298,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "28-36cm",
         "buima": "0.45kg",
-        "pfupiso": "Kanako ye mukafumana kuli mbututu ki kale afita fa 1pound kwa buima yona 0.45))kgs) mi kwa butelele sa zamaela mwahala 11 ni 14 inches ( 28- 36 cm )[cite: 1725].",
-        "linchincheho_za_mubili": "Mulwalo so uli fa 1½inches fahalimu a mukubu kapa (3.8cm) , mununo ona mukafumana kuli kikale muekeza fahala a 12 ni 15 pounds kapa yona (5.4- 6.8kgs)[cite: 1709].",
-        "mikwa_yakumbweshafaza": "Kunwa mezi kukona kumi babalela kwa; kusileza kuopa kwa toho, butuku bwa ku hoha kwa zwalo, butuku bwa kuluta, ni kululuha kwa mubili[cite: 1745, 1746, 1747, 1748].",
-        "zakuitukiseza_sunda_ye": "Haibanji amusikaipiha kale kwa musebezi kuli mukatowa kuya fa likweli za pumulu yona martenity leave muswanela kueza cwalo[cite: 1750]."
+        "pfupiso": "Kanako ye mukafumana kuli mbututu ki kale afita fa 1pound kwa buima yona 0.45))kgs) mi kwa butelele sa zamaela mwahala 11 ni 14 inches ( 28- 36 cm )mi mbututu u kaekeza kwa kuhula, milili ya famubili yona ye bizwa Lanugo ikaekezeha nikona kubonwa fa maswaniso yona ultrasound mi mbututu niyena sabonahala bu mbututu."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "kanako ye mbututu usa ekeza kwa kuhula. Hape ikaba nako yende ya ku zibisa ba kwa musebezi kuli mukatokwa mazazi a kupumula kwa likweli za kwa pata kuli muyo pepe (martenity leave), bo muna mina ni bona bakatokwa kuitukiseza zapumulo ya bona yona paternity leave kwa noko ya kwa pata. Kanako ye mwa mubili wa mina muka ekeza ku utwa singonyi mwa ma hutu, mukokoto kuopa, zezwa kwabusali nizona likaekeza, toho niyona ikasana ikala ku opa mane nizemwi zeñata ze fumanehanga kwa basali ba bayemifahali kanako ye. Mulwalo so uli fa 1½inches fahalimu a mukubu kapa (3.8cm), mununo ona mukafumana kuli kikale muekeza fahala a 12 ni 15 pounds kapa yona (5.4- 6.8kgs) balusika mane ni balikani ba mina ba kasana ba mibulelela kuli mu nunile kapa muotile, zeo kaufela musike mwalibeya kwa pilu yamina, mushwanela feela kuambolisana ni ba alafi bakwasipate bao ba mibabalela kaza licho zeo muswanela kucha amusa yemi fahali cwalo. Lizibiso kapa ona ma Danger signs. Mezi a zwa kwa busali. Zakueza: Munani kuziba kapa kushutanisa kuli ye kimishamo kapa kimezi a zwa mwandu ya mbututu, mishamo inani muunko kono mezi a zwa mwandu ya mbututu ona hana muunko. Amulemuha kuli ki mezi a zwa kumbututu amu matele kwa sipatela ka bubebe kuli ba alafi bayo mitusa.",
+        "mikwa_yakumbweshafaza": "Amuna ni mulwalo muswanela kunwa mezi (fluids) amañata ahulu, mulo wamiloho, mulo walitowana, mabisi mane nizemwi zeñata zekonwa kuniwa kwanda bucwala, coffee ni masodas kabaka la macaffeine ya fumanwa mwa licho ze hape niyemimu mi lyani ye tisa kili mulute ahulu mi ikona kufeza mezi mwa mubili. Mukona kuziba kuli mezi ki amanyinyani mwa mubili ka kutalima ka mubala wa mushamo wo muzosulula, mushamo ona ni mubala wa ñandatalukeke ye tibile ubonisakuli muswanela kunwa mezi a mañata, haibanji mubala ausikatiba kapa mane aubonahali kutalusa kuli mezi mwa mubili aiketile hande. Kunwa mezi kukona kumi babalela kwa; Kusileza kuopa kwa toho; Butuku bwa ku hoha kwa zwalo; Butuku bwa kuluta (urinary tract infection); Kululuha kwa mubili.",
+        "zakuitukiseza_sunda_ye": "Haibanji amusikaipiha kale kwa musebezi kuli mukatowa kuya fa likweli za pumulu yona martenity leave muswanela kueza cwalo kanako ye mañolo a swanelwa kuñolwa ni ku sainiwa, baba mietelela (supervisor) ni bañoli ba musebezi (human resource) ba swanele kuzibisiwa ilikuli mufiwe sibaka amuka bata kukuta hape kwa musebezi. Baba mwi bakalanga pumulo fa likweli ze keta lizo ka amabeli kapa a ketalizo ka amalalu. Baba mwi basebezanga kuyo fitela fa ba kapalulwela. Zemu ze muswanela kunahana kiza mbututu asa pepilwe; Kuli mu ka kutela kwa musebezi kapa mukatuhela kusebeza kuli mu babalele mbututu?; Haiba nji mukutela kwa musebezi ki mani yaka mi babalelanga mbututu? Bo Ndatahe kape wahabo?kapanji muka kenisa ba musebezi? kapa mukamuisa ku ba baby day care?; Zeo kaufela muswanela kuitukiseza ni kumbola ni bo muna mina kubutokwa."
       }
     },
     {
@@ -289,10 +311,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "32cm",
         "buima": "0.6-0.7kg",
-        "pfupiso": "Kanako ye mbututu kikale afitelela 12½inches kapa (32cm) kwabutelele mi ni buima sa ba fahala 1¼ ni 1½ pounds (0.6-0.7kgs)[cite: 1791].",
-        "linchincheho_za_mubili": "Mulwalo se u zamaela fa 2 inches kapa yona 5cm fahalimu a mukubu[cite: 1781].",
-        "mikwa_yakumbweshafaza": "Haibanji mu utwa sungulela kwa pilu mulike kuchalicho ze banjwa ka bunyi nyani[cite: 1800].",
-        "zakuitukiseza_sunda_ye": "Fa libiki za 24 kufitala fa 28 ba alafi babañata bapimanga butuku bona bwa Sugar[cite: 1805]."
+        "pfupiso": "Kanako ye mbututu kikale afitelela 12½inches kapa (32cm) kwabutelele mi ni buima sa ba fahala 1¼ ni 1½ pounds (0.6-0.7kgs), kanako ye boko sebuhula hande mwahanu ni mona sekukola hande mini maswafu niona sa bonisa kukola hande. Li mbututu ze pepwa nako isikafita kale ya kupepwa lipalelwanga kubuyela hande ka bakala maswafu a sikakola hande."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mulwalo ause ufitile fa, boko ni maswafu za mbututu lihula kabube. Musali ya yemi fahali ukano utwanga sungulelwa kwa pilu nilinchincheho fa litalo la bona. Baba mwi basali ba ka batanga ahulu kukopopana ni bakunona kono babamwi takazo aiba bangi ni teni. Mulwalo se u zamaela fa 2 inches kapa yona 5cm fahalimu a mukubu. Litalo la famba ni mazwele li sweli ku namuluha, alinamaluha cwalo mukakala ku utwa ku baba falibakafo, fokumu haiba kuli kubaba koo kutisiwanga ki kuoma kwalitalo, haiba kiku oma kwa litalo mutokwa kutola mafula a kolobisa litalo (moisturizer), meto niona aka utwahalanga ku oma ,mwa kona ku zusa kuoma koo ka ku beya mwateni mioko ya sikuwa.",
+        "mikwa_yakumbweshafaza": "Haibanji mu utwa sungulela kwa pilu mulike kuchalicho ze banjwa ka bunyi nyani.fokumu kucha licho ze yanyani ze siyaniswa kanako ye abanyizwe fahala a 5-6 kanako ya lizazi, mi hape kusacha licho zemu fahali (snacks) kapa ku sacha amuya kwakulobala.",
+        "zakuitukiseza_sunda_ye": "Fa libiki za 24 kufitala fa 28 ba alafi babañata bapimanga butuku bona bwa Sugar ku musali ya yemi fahali kuli ye kiyona nako ye butuku bwa sugar bo butiswa ki mulwalo bufumanehanga mwa mali kono hape buto felanga bunosi musapepa feela .Lisupo zabutokwa zemu ki; Mwa muluto kufumanehanga swikili; Linyolwa leliñata; ku katala kaubebe; Kunyembunya; Fahala 2% ni 5% ya babayemi fahali babanga nibona butuku bo kuno but felanga bunosi mbututu asa pepilwe."
       }
     },
     {
@@ -300,10 +324,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "33cm",
         "buima": "0.7-0.8kg",
-        "pfupiso": "Butelele bwa mbututu sebufitile fa 13 inches kapa (33cm)buima sebuli fa 1½ kapa 1¾ yona (0.7- 0.8 kgs)[cite: 1836].",
-        "linchincheho_za_mubili": "Kanako ye mulwalo seo uhulile mane seo fumaneha fahala mukubu ni makupo[cite: 1832].",
-        "mikwa_yakumbweshafaza": "Aselufitile fa likibili ze mina ni bakumina muswanela kunahana zamabizo ao mukafa mbututu[cite: 1852].",
-        "zakuitukiseza_sunda_ye": "Mukasana mwaya kwa kuyongisa si picture sa ultrasound seo mukahupulelanga fateni musipili wa mulwalo wa mina[cite: 1861]."
+        "pfupiso": "Butelele bwa mbututu sebufitile fa 13 inches kapa (33cm)buima sebuli fa 1½ kapa 1¾ yona (0.7- 0.8 kgs) nihaiba kuli mbututu a bonisi kununa ahulu kaubebe batili usweli wabeela kwateni kwa mubili hanyinyanyani hanyinya wataza litalo ni mubili. Haibanji unani milili, bunolo ni mubala bwa milili bukakonwa ku bonisa fa sipikicaha sa ultrasound mi hape mwakona kuzibisiwa kuli kimusizana kapa mushumani."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Fa libiki ze mulwalo seulikana ni mbola yamautu, mbututu kikale akala kununa mi semukona kuziba kuli ki musizana kapa mushimani fa ultrasound Haibanji mazoho a luluha a hulu mukakala ku utwa singonyi kwa minwana sesitiswa kimezi a tezi mwa mubili, mutokolomohe kusamelanga fa mazoho a mulobala kuli muambuke kuba ni singonyi seo ,hape muno nyanganyisa mazoho amina musihali amutona. Kanako ye mulwalo seo uhulile mane seo fumaneha fahala mukubu ni makupo ona a bizwa sternum mwasikuwa.",
+        "mikwa_yakumbweshafaza": "Aselufitile fa likibili ze mina ni bakumina muswanela kunahana zamabizo ao mukafa mbututu yo apepwa ni litaluso za libizo le lemuketile.",
+        "zakuitukiseza_sunda_ye": "Mukasana mwaya kwa kuyongisa si picture sa ultrasound seo mukahupulelanga fateni musipili wa mulwalo wa mina wo, kuno kutukwahala kelezo ye zwa kuba alafi baba mibona mi hape uswanelwa kueziwa ku bao babaitutile mwakusebezisa ona mushini wo kaku bona kuli Mushini wo wa ultrasound ufitisa malaiti amañata mwa mubili wa mbututu."
       }
     },
     {
@@ -311,10 +337,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "34cm",
         "buima": "0.9kg",
-        "pfupiso": "Kwa butelele mukafumana kuli mbututu safita fa 13.38 inches (34cm) mi buima Sali fa 2 pounds (0.9kgs)[cite: 1886].",
-        "linchincheho_za_mubili": "Mulwalo se utwahalela fa 2½inches yona (6.3 cm) fahalimu wa mukubu[cite: 1881].",
-        "mikwa_yakumbweshafaza": "Kuli mulwalo wa mina u hule hande, ba katengo ka FDA ba bulela kuli kucha fahala 8 ni 12 ounces yalitapi ka biki[cite: 1894].",
-        "zakuitukiseza_sunda_ye": "Amukaya kwa sipimo muna ni kuitukiseza lipimo ze kaezewa ki ba alafi[cite: 1901]."
+        "pfupiso": "kwa butelele mukafumana kuli mbututu safita fa 13.38 inches (34cm) mi buima Sali fa 2 pounds (0.9kgs), kuhula koku ezahala kanako ye a kubonwi kono kubutokwa a hulu kakuli mbututu saitukiseza kupepwa.MIsinga ya mwa mazebe se ihula mi mbututu sa kona kuutwa lilata alieziwa mi kanakoye mbututu u sa mizanga mezi a mwandu yainzi mwateñi, mezi ao atusa kukolisa maswafu a mbututu, haiba nji ki mushimani mukafumana kuli za buna kikale li bupeha hande mi seli inzi foliswanela kuba."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Fa libiki ze semuli fakaufi ni kukena mwa sibaka sesi bizwa 3rd trimester sona kalulo yamafelelezo mwa musipili wa mulwalo. Ba alafi kwasipatela amukaya kwa sipimo baka miinga mali nizemu zeo litokwahala kuli bazibe kuli amuna butata ni bo bumu mwa mubili .Mukalemuha kuli ni buloko abusataha kaubebe mwendi kabaka la kuikalelwa kapa singonyi kwa mahutu kapa kushama shama. Zemu ze kona kumikataza ki ku baba kwa mahutu ni kwa mazoho kuno ze za kona ku alafwa ka mafula ona a bizwa calming lotion ni yemimu milyani, konohaiba kubaba koo mane kufiteleze muka to kwa kubona ba alafi kakuli zeo lisupa kuli sibiti samina sikulile. Mulwalo se utwahalela fa 2½inches yona (6.3 cm) fahalimu wa mukubu, kuzwa nako ye mulwalo wamina ukono ku ekezeha ka ½ inch (1.25cm) kabiki mi mununo wamina ona kanako ye se uba fahala 16 ni 22 pounds (7.25 - 10kgs). a little boy, his testicles have begun their descent into his scrotum.",
+        "mikwa_yakumbweshafaza": "Kuli mulwalo wa mina u hule hande, ba katengo ka FDA ba bulela kuli kucha fahala 8 ni 12 ounces yalitapi ka biki kapa misulo ye milalu kabiki ki kokunde .mi balikuti kuna ni mishobo yalitapi zene zeo musa swaneli kucha a muyemi fahali kapa a muanyisa. Zeo litapi balikuli linani milyani yekona kualafaza limbututu mabizo a zona ki tilefish, shark, mackerel ni swordfish.",
+        "zakuitukiseza_sunda_ye": "Amukaya kwa sipimo muna ni kuitukiseza lipimo ze kaezewa ki ba alafi ze swana ka zeo; Ba pima mali a mina kwa matuku ni zemu ze shutana shutana; Ba kapima Rhesus factor (Rh); Matuku a sugar (glucose toralence factor); Licho ze muswanela kucha a muzwa fa kupepa kuli mufole kaubebe; Kubuluka mali a fa lila la Mukubu kona kwasibulukelo sa mali kwa sipatela; Butuku bo bu etelelanga mulwalo usika zuha kale."
       }
     },
     {
@@ -322,10 +350,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "35cm",
         "buima": "1kg",
-        "pfupiso": "Kwabutele mbututu safita fa 13¾inches (35cm)mi buimo sa inzi fa 2¼ pound (1kg)[cite: 1937].",
-        "linchincheho_za_mubili": "Kanakoye mizamaelo ya mbututu mwamba sei utwahala a hulu[cite: 1928].",
-        "mikwa_yakumbweshafaza": "Haibanji munani moota yekiyona nako ya kuli muleke sipula samwa mota sa mbututu[cite: 1946].",
-        "zakuitukiseza_sunda_ye": "Haibanji amusikakala kale lituto za kupepa ye kiyona nako yakuli mukalise lituto ze[cite: 1955]."
+        "pfupiso": "kwabutele mbututu safita fa 13¾inches (35cm)mi buimo sa inzi fa 2¼ pound (1kg). Mi mbututu sakona ku kwalula ni meto a hae mane se a lubala nikuzuha kaninako zahae. Mi mukano utwanga ni kuzamaya kwa mbututu hañata ki yona ndikundiku zeo alina butata mbututu u iketile mi ni maswafu a hae kanakoye a sweli kuhula."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Fa libikize kikale mukena mo mukubizwa 3rd trimester kanako ye mbututu se mumu utwa a fetuha mwanba. Kanakoye mulwali sa lwanisa lika zeñata fa mubili ze swana inge kububa kwa mahutu, mukokoto kuopa mane ni misinga ye luluha ni zwela kwa mulaho yona yaba biza rectum varicose veins, misinga yeo its bonahalanga kabakala la mali a ekelize afitela kwa busali kuitukiseza za puloho ya mbututu, lika ze libutuku ahulu haiba nji mwafipelwa mi butuku bo bukonwa ku nanulwa haibanji mu beya fateñi mezi abatile ahulu ona ma ice packs, kuina mwa mezi kapa kuitusisa with Hazel pads. Kanakoye mizamaelo ya mbututu mwamba sei utwahala a hulu, fokumu ku utwahala inge ku zamaya kono ki ndikundiku buñata bwa basali ba utwanga hande haibanji ba muutwa mbutu a zamaya mwa mba ze litisa kuli mahe mbututu niyena mbututu babe ni kutwano yetuna a hulu.bab mwi basalali babatanga kuziba kuli mbututu u swanelela kuzamaya hakai kalizazi, kono lipuzo zeo liswanela kuambolisana ni ba alafi bao baba mi babalela.",
+        "mikwa_yakumbweshafaza": "Haibanji munani moota yekiyona nako ya kuli muleke sipula samwa mota sa mbututu lipula zeo za shut Ana shut an kwa balukisi ba zonal kono mina mukakona kuleka seo mubona kuli sami sebelezahande mi hape sa kwana hande mwa mota yamina kuli asikona kuyumba mbututu a inzi fateni, mwakona kubuza baba ziba kubeya simulation se mwa mota kuli ba mibeyelo sona.",
+        "zakuitukiseza_sunda_ye": "Haibanji amusikakala kale lituto za kupepa ye kiyona nako yakuli mukalise lituto ze, muna ni lemuha kuli lituto zeo muswanela kuli feza a muyo fita fa libiki ze 37 wakona kubuza kwa ba alafi za tu tungu to tufa lituto ze lulu bami bonise ko mukona kuyo itutela, mwasibakasamina, haibanji amuna ba kumina mwakona kuitusisa mulikani kapa wa have mina yakona kuyanga nimina kwa litutoze ona ma birth classes."
       }
     },
     {
@@ -333,10 +363,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "36cm",
         "buima": "1.13kg",
-        "pfupiso": "Mbututu sa zamaile fa 14 ¼ inches (36cm) mi kwa buimo sa inzi fa 2 ½ pounds (1.13 kg)[cite: 1982].",
-        "linchincheho_za_mubili": "B iki ni biki mulwalo wa hulela kwateni mulwalo seu zamaela fa 3 ½ inches (8.9 cm)[cite: 1974].",
-        "mikwa_yakumbweshafaza": "Ni haiba kuli kupuluhwa kwa mbututu kusa bonahala buhule muswanela lukala kuitukiseza musipili wa kuya kwa ku puluha[cite: 1993].",
-        "zakuitukiseza_sunda_ye": "Haibanji mali amina ki a mufuta o bizwa Rhesus negative mukatokwa kumifa ndonga yona ye bizwa Rhogam[cite: 2005]."
+        "pfupiso": "Mbututu sa zamaile fa 14¼ inches (36cm) mi kwa buimo sa inzi fa 2½ pounds (1.13kgs) usa bonahala ku ota mbututu kono muna nikuziba kuli libiki zamafelelezo mbututu uka ekaza kwa mununo kaku akufa hahulu, boko ni bona bwakala kubupeha kuba bobubutali ahulu mi sebu abana nimitala fahala bona ni kuata. Milili ni yona ya ataliñobyo ni zonal seli bonahala mi niyena mbututu sa bonahala kununa, kokuhula kubutokwa mi kuka ekezeha anze ahula mbututu."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mulwalo ase ufitile fa libiki ze 28 mukabona kuli ba alafifi se bamifa ma zazi atatamani ahulu a ku ya kwa sipimo, muswanela kuitukiseza misispili yeo. Kanakoye mubili wamina se uikutwa kukatala ni si foyoyo, butuku ni kuopa kwamubili kona seli bupilelo bwamina. Linoka nizona alisautwahala kuli mwa kona kulizaisa hande. Biki ni biki mulwalo wa hulela kwateni mulwalo seu zamaela fa 3½inches (8.9cm) ,kwa bukima kona mukale muha kuli kikale muekeza fahala 17 ni 24 pounds (7.7- 10.8kgs) mwakona ku ambolisana ni ba alafi ba mina kaza buima bwa mwana amina amuka kutela kwa sipimo hape mukelemuha hape kuli lisupo za mulwalo za ekezeha kanako ye sona singonyi kwa mahutu, kufipelwa, kupalelwa kuluba ni misinga yona ma hemorrhoids.",
+        "mikwa_yakumbweshafaza": "Ni haiba kuli kupuluhwa kwa mbututu kusa bonahala buhule muswanela lukala kuitukiseza musipili wa kuya kwa ku puluha ze libotokwa ahulu kakuli fo kumu mwa kona kupuluha nako yahae usuka futa kale. Lika ze swana inge phone numba yaba kumina muswanela kuba niyona fa kaufi ya kuli mukone ku ba lizeza kaubebe haibanji mulwalo uzuha, hape muswanela kuba niyemu phone namba ya mutu ye musepile yo akona kumi isa kwa sipatela hauba nji mwa palelwa kuzibusa bakumina. Hape muswanela kuhupala mom ukazamaela kuli mufite kabube kwa sipate ni bao baba kamisindeketa a uzuwa mulwalo.",
+        "zakuitukiseza_sunda_ye": "Haibanji mali amina ki a mufuta o bizwa Rhesus negative mukatokwa kumifa ndonga yona ye bizwa Rhogam ndonga ye ifiwa fa libiki ze 28 ni hamu mano puluha. Mi hape mukafuwa papa ye bonisa mo mbututu a swanela kuzamaya mwamba ni mwa kubalela milahelo ya hea. Lituto za kupuluha zona muka ekeza kuituta. Muka ambolisana kamoo mukachise zanga mbututu yo aka pepwa muka keta haibanji kilubotela kapa mu kama nyisa. Kwa sipimo kona mukaeleziwa kuli muno ya kwa sipimo ka libiki ze peli mwahali kufitela mulwalo fokofitela fa libiki ze 36, fa fona hape bakamifa hape mo muka potelanga kwa sipimo."
       }
     },
     {
@@ -344,10 +376,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "37cm",
         "buima": "1.25kg",
-        "pfupiso": "Mbututu ase afitile lisunda kapa mikibelo ye 29 safita fa 14 ½ inches kapa yona (37cm) kwa butelele mi kwa buimo safita fa 2 ¾ pounds (1.25 kg)[cite: 2037].",
-        "linchincheho_za_mubili": "Kanako ye buimo bosemubeile fateñi bufita mwahala 19 ni 25 pounds yona (8.6- 11.3kgs)[cite: 2028].",
-        "mikwa_yakumbweshafaza": "Ba beleki ba ba alafi ba kwa DAWA ba mwa silalando samina ba kamitusa kuli mube ni puluho yende[cite: 2049].",
-        "zakuitukiseza_sunda_ye": "Zakueza kuli musileleze kufipelwa: kucha licho zeo zenani mihala hala, kunwa mezi amañata, kuno ezanga ma exercises[cite: 2073, 2074, 2075]."
+        "pfupiso": "Mbututu ase afitile lisunda kapa mikibelo ye 29 safita fa 14½ inches kapa yona (37cm) kwa butelele mi kwa buimo safita fa 2¾pounds (1.25 kgs).mbututu kanako ye u hula maswe kabubebe mubuli kaufe teho niyona ibohala butuna kabaka la boko bobu hula ni bona.maswafuniona ahula ni kukola, nako ye akuna ze sa bupwa fa mubili wa mbututu ka ufela zona lihula feela.musali ya yemi fahali u swanela ku bani nako ya kupumula ni kuchalicho zende ze tiisa mubili.ona ma protein, vitamin C, folic acid ni calcium yona pepa ye ñozwi ze ikona kufu maneha ku ba ye butokwa ku muima."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Fa libiki za 29 kubutokwa ahulu kuli muche licho ze famata ni kutiisa mubili mihape kubotokwa ahulu kuli muno pumula ahulu Mihape kiyour nako yakuli muambolisane ni bakumina zona za kuitukiseza kupepwa kwa mbututu. Mubili wa mina ausweli kuitukisa zakuanyisa mukabona kuli kwa ma zwele kukala kuzwa mezi a yellow ona mabisi a makalelo bizwa colostrum mwa sikuwa, matsu a atusa mbututu kukala bupilo bwafande ha manopepwa. kanako ye buimo bosemubeile fateñi bufita mwahala 19 ni 25 pounds yona (8.6- 11.3kgs) mi mulwalo ona se u zamaile mwala 3½inches ni 4inches (8.9 -10 cm) fahalimu a mukubu. Biki yefelile ne luambola za sifoyoyo seo muba nisona mulwalo ase u hulilesihulu kufipelwa kanako ye milyani ya kuli mutu aitusise ya kuleka ai lumelezwi ili ona ma laxatives ni ma mineral oils.kono kuchalicho ze sileleza kufipelwa inge miloho kwa lumelezwa.",
+        "mikwa_yakumbweshafaza": "Ba beleki ba ba alafi ba kwa DAWA ba mwa silalando samina ba kamitusa kuli mube ni puluho yende, ba kamifa pabalelo yelukela a luna kuli ni pepile ka kupumwa famba kapa kupepa kwa ku iketile pa balelo kailimwi, ba beleki ba bakatabela ku sebeza ni bakumina kwa kumifa pabalelo. Bunde bwa ku baba lelwa ki ba DAWA. kikuli babeleki ba bona ba Health ba kakona kimi potela kanako kaufela, mihape mukakona kuba temuloho ya kuambola ni bona munosi Ba beleki ba baitutile hande.",
+        "zakuitukiseza_sunda_ye": "Zakueza kuli musileleze kufipelwa. Kucha licho zeo zenani mihala hala inge miloho, litowana. Kunwa mezi amañata likomoki zefita fa 10-12. Kuno ezanga ma exercises inge kuzamaya 20-30 minutes ni kutapa ze zatusa kuli maala a sebeze ka bubebe mi musike mwa fipelwa. Musike mwana milyani ya iron ka kuli yakasana ya ekeza kufipelwa. Kubutokwa ahulu kulatelela likelezo zeo ba alafi ba mifa kakuli likamitusa."
       }
     },
     {
@@ -355,10 +389,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "38.5cm",
         "buima": "1.4kg",
-        "pfupiso": "Mbututu khathesi sekhule waba ngamacentimeter angamatshumi amathathu lasitshiyangalo mbili (38.5cm) ngobude elesisindo se 1.4kg[cite: 2099, 2100].",
-        "linchincheho_za_mubili": "Fa libiki the 30 hañata mu utwa ku katala mi ma joints ni ona aukwahala kuli a sikatama hande[cite: 2084].",
-        "mikwa_yakumbweshafaza": "Buñata bwa basali esigabeni lesi babulawa liqolo kakhulu[cite: 2111].",
-        "zakuitukiseza_sunda_ye": "Sekusele amaviki angamatshumi ukuthi ubelethe[cite: 2118]. Kathesi ungabe usucangaba ngendlela ezitshiyeneyo ezokuthi ungezwabuhlungu kakhulu ekubeletheni[cite: 2118]."
+        "pfupiso": "Kanako ye mbututu kikale ahulela kwani mi kwa butelele sa inzi fa 13.13 inches yona (38.5cm) ( CHL) kwa buimo sa inzi fa 3 pounds (1.4kgs). Kanako ye mukabona kuli mulwalo ki kale uekeza kwa kuhula mbututu utikwa sikabaka sakuina mwateñi mi makabona kuli mulwalo ukena mwa makupo. Meto a mbututu niyona sa hulile mi sa kona ku bona liseli ni bunsu ni haiba kuli mbututu a zwa fa kupepwa nako kaufela u kwala meto zeo kuiketile a kuna butata kono lika ze bukaufi nimeto wa kona kulibona."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "fa libiki the 30 hañata mu utwa ku katala mi ma joints ni ona aukwahala kuli a sikatama hande, ye kinako ya kunahana za milyani yesileleza butuku a hulu fanako ya ku puluha yeo mukatabela kufiwa kiba alafi. Kubaba, kululuha, kuopa ni kuchisakwa pilu alisika tohelakale kanako ye litalo nilona lisa otoloha kusiya mibala yebonahala budubelu kapa busweu kono mibala ye ya felanga ase mupuluhile. Mukalemuha kuli semukala kaubebe mane ni busihu amaya kwa kulibala mufumana kuli buloko a buyo, mwakona kulika ku nchincha milobalelo yamina kufumana sibaka se since semukona kulibala kasona haibanji kaufela za Pala mwakona kuyo buza ba alafi bamina ilikuli ba mitusa fokumu mukaipumana kuli mwanyenye feela focusing ni sibaka zeo litiswa ki mulwalo.",
+        "mikwa_yakumbweshafaza": "Buñata bwa basali ba bilaelanga ahulu za kuopa kwa mukokoto zeo lituswa ki bukiti bwa mulwalo ni mununo wo muekelize famubili wa mina, a mu nchincha muyemelo wa mubili (posture) mukakona kuzusa kapa mane kutuhelisa butuku bo bwa mukokoto.",
+        "zakuitukiseza_sunda_ye": "kanako ye semusiyezi ni libiki ze mashumi, semuswanela kuhupula kapa mane kuambolisana ni ba alafi bao bamibabalela kamo muka yo puluhela kusina butuku ahulu, milyani yeo bananiyona nimikwa ye ba kona kumitusa kuli puloho ye I zamaye hande kusina butuku a hulu. Kubuluka mali kwasibulukelo sa mali a zwa falila la mbututu lisika pumwa kale litusa kwa ku alafa mbututu yo ase ahulile kwa matuku a kona kuba niyona mwa buhulu kubutokwa ahulu."
       }
     },
     {
@@ -366,10 +402,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "39.4cm",
         "buima": "1.6-1.8kg",
-        "pfupiso": "Mbututu kwa butelele sa zamaela fa 15½ inches(39.4cm) boimo bona sainzi mwahala 3½ ni 4 pounds(1.6-1.8kgs)[cite: 2159].",
-        "linchincheho_za_mubili": "Mukalemuha kuli ku baba mwi basali bakala kuzwa mezi ona a bukiti kufita mabisi a zwanga mbututu ase akalile kale ku anya, oa ki mabisi a pili yona colostrum mwasikuwa[cite: 2155].",
-        "mikwa_yakumbweshafaza": "Kanako ye mwakasana nwa katazwa ki misinga ya kwa mulaho yona ma rectum varicose veins kapa hemorrhoids[cite: 2181].",
-        "zakuitukiseza_sunda_ye": "Kanakoye muswanela kuli kikale muketa kale momuka anyisezanga mbututu, lubotela kapa mazwele[cite: 2195]."
+        "pfupiso": "Mbututu kwa butelele sa zamaela fa15½ inches(39.4cm) boimo bona sainzi mwahala 3½ ni 4 pounds(1.6-1.8kgs) mi mbututu a sa ekeza kwa mununo mwatasalitslo lahae kuli apepwa a bonahale bu mbututu ahulu mwa libiki ze tatama mbututu u kaekeza ku Nuneham kwateni kuli mane a yo futa fa 7½pounds yana (3.4kgs)mi kwa butelele ukahulela kwateni kuli a yofita mwahala 19 ni 21 inches yona (48.3-53.3cm)."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mukakala kuutwa kuhoha mwamba inge mutu ya bata kupepe mezi niona a mabisi aka kala kulota kwa mazwele zeo kiliswaniso za kuli mufa kaufi ni kupepa.yeo kinako yakuli munahane famichelo ya mbututu a pepwa, muketelele kuli muka anyisa kapa muka mufa lubotela kuli muitukiseza a sikapepwa kale. Mikwa ye mimu yalale ye iliteni kwa makalelo a mulwalo inge kushama fanifa ni butuku kwa mazwele hape za kuta mwakala kuli utwa hape, mazwele ki kabaka la mabisi a bupeha mwateni ,kushama ki kakuli toho ya mbututu kikale a sutelela ahulu mwa linoka mi ilimba fasibulukelo sa mishamo. Mukalemuha kuli ku baba mwi basali bakala kuzwa mezi ona a bukiti kufita mabisi a zwanga mbututu ase akalile kale ku anya, oa ki mabisi a pili yona colostrum mwasikuwa, a zwanga cwalo mane yakona kufita ni sunda kuzwa fa peoezwi mbututu inge a sa zwa. Pabalelelo kukuli muno beyanga Tina tusila to tu bizwa (breast pads) kuli mabisi on asuke amikolobisa. Fokumu mukona kuutwa butuku bwa kuhoha kwa mba yona (braxton contraction) ku babamwi ikalanga mane mwa sibaka sabubeli sa mulwalo(second trimester) kono buku buekezeha ahulu a mufuta kapa amukena mwa sibaka sa bulalu yona (third trimester) ku hoha ko ku utwahalanga 30- 60 seconds kapa ni haiba 2 minutes, butusa kuitukiseza kona kupepwa kwa mbututu.",
+        "mikwa_yakumbweshafaza": "Kanako ye mwakasana nwa katazwa ki misinga ya kwa mulaho yona ma rectum varicose veins kapa hemorrhoids ibanga ni butuku a hulu a semukeni mwa sibaka sama felelezo yona third trimester ka la kufipelwa ni sifoyoyo sesi inzi mwalinoka mane ji kuyemelela ahulu kutisa misinga ye kuli I luluhe. Mikwa ya ku zusa ku halifa kwa misunga ye. A mubeye baking soda ye omile kapa yekolobile fasibaka fo kuli ku baba kutuhele; Mubeye yona baking soda mwa mezi afutumala a kutapa; Mwakona kuitusisa mulo ozwa kwa litowana za hazel ni lemon keya fateni kuli mali asike a zwa; Kuina ma mwa mezi yona Herbal bath kwatusa; Kutina ma pads a buzwa Tucks pads nikona kwa tusa.",
+        "zakuitukiseza_sunda_ye": "Kanakoye muswanela kuli kikale muketa kale momuka anyisezanga mbututu, lubotela kapa mazwele mi hape ki kale muketa kuli mu kalumela kubuluka mali a hae ona a fa mukubu usika pumwa kale kwa sibulukelo sa mali oa akona kumutusa kwapili haibanji a kula (stem cells) mali a akona kubulukiwa hande ki ba Caring Cryo Partnership."
       }
     },
     {
@@ -377,10 +415,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "40.6cm",
         "buima": "1.8-2kg",
-        "pfupiso": "Mbututu ngalesi sikhathi sikhangelele ukuthi abemude okufika 40.6cm(16 inches) njalo elesisindo esifika 1.8kg kusiya ku 2kg(4-4.5 pounds)[cite: 2199].",
-        "linchincheho_za_mubili": "Sizwalo sesikona kupimwa ka 5 inches fahalimu a mukubu[cite: 2208].",
-        "mikwa_yakumbweshafaza": "Haiba kuli butuku butiswa ki kuyema ahulu nako yetelele, mukautwa kuli amuikatuusa kapa kulobala butuku bukasana bufela[cite: 2236].",
-        "zakuitukiseza_sunda_ye": "Kusukela manje, ungacelwa ukubonwa ngabezempilakahle ngamaviki amabili ngamabili[cite: 2242]."
+        "pfupiso": "Kanako ye mbututu safitelela 16 inches(40.6cm) mi buimo sebu fita fahala 4 ni 4½ pounds (1.8-2kgs), manala a kwa minwana ni kwa mahutu kikala a hula mi maswafu niona asa hilela kwateñi, masapo a mbututu niona kikale a feza ku bupeha ni haiba kuli masapo asali bunolo."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "fa libiki ze se muya kwa sipimo kakutatamanisa lisunda ze peli mwahali mi kikale muketa ni za kubuluka mali a famukubu wa mbututu ao akamutusa kwa pili.mukabona kuli ni bona butuku bwa mukokoto ni kwatasa mba, nikutama kwa mba ku kaekezeha ( Braxton-Hicks contractions). Amubona kuli butukuku kikale bufitelela muswanela kuya kwa. sipatela kakuli mwaka sana mwa pepa mwana nibhaiba likweli lisika fita kale. Sizwalo sesikona kupimwa ka 5 inches fahalimu a mukubu kakuli mulwalo ufahalimu cwalo ,mykaikutwa kufipelwa a mubuyela ze ki kakuli mulwalo ukasha maswafu fahalimu, mukautwa sungulela kwapilu. Kwa kununa muekeza buimi ka pound ka sunda me mali niona mwa mubili kikale muekeza ka 40% kapa 50% mwalibiki ze 32 zefitile ze mali a kiyakuli mina ni mwana mina mukone kuitusisa mi hape a mamwi aka zwa faku pepa.",
+        "mikwa_yakumbweshafaza": "Hañata ze katazanga kanakoye ki lisupo za kupepa yona mukokoto mane ni sizwalo sesi opa sesibituku, fokumu butuku butiswa ki kuyema ahulu nako yetelele mi muka utwa kuli amuikatuusa kapa kulobala butuku bukasana bufela, Zwmu zemukona kueza kukusufaza ki; Amu tape mezi a futumala kanako yetele inge cwalo 30minutes; Munwemezi a mañata kakulilinyolwa nilona latisanga misupo ya kupuluha; Mwakona kunwa komiki ya mabisi a futumala kapa yona herbal tea, haiba ze kaufela Ali bonahali kuli za tusa muswanele kuya kwasipatela.",
+        "zakuitukiseza_sunda_ye": "A se mufitile fa libiki ze za 32 ba alafifi baka mieleza kuli mukale kuyanga kwasipimo habeli ka kweli mi libiki zene alifela bakami taluseza kuli muye kwasipatela hamwi kasunda kufitela fo muka puluhela. Mutikwa hape kuhupula za mali ao muswanela kusiyela ba sipatela mbutu a pepwa a fa mukubu ao mukona kuitusisa kwa pili haibanji mwana mina akula.kakuli kufumaneha zona ze bizwa stem cell ona emukona kuitusisa kualafa mbututu yo a kulile kwa pili. Mukona ku bulukisa malina kuba Caring Cryo Partnership."
       }
     },
     {
@@ -388,10 +428,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "42cm",
         "buima": "2-2.3kg",
-        "pfupiso": "Mbututu sekhule amabanga angafika 42cm(16 inches) njalo elesisindo esingaba yi 2kg kusiya ku 2.3kg(4.5 pounds - 5pounds)[cite: 2276].",
-        "linchincheho_za_mubili": "Isibeletho sesikhule okungaba yibanga elifika 13cm(5 inches) phezu kwenkaba njalo isisindo osusiyengezile singafika ku 10kg kusiya ku 13kg(22 - 28 pounds)[cite: 2261, 2262].",
-        "mikwa_yakumbweshafaza": "Ungabe uzibuza ukuthi kuphephile na ukwenza ezocansi ngalesi isikhathi[cite: 2282].",
-        "zakuitukiseza_sunda_ye": "Mzwana uhlangane labezempilakahle, sungaxoxisana labo nge 'episiotomy'[cite: 2290]."
+        "pfupiso": "Kwa butele mbututy sali fa 16½inches (42cm) mi buimo seli mwahala 4½ ni 5 pounds (2-2.3kgs) ni haiba kuli baba mwi limbututu babanga baba tuna kapa baba nyinyani ase bafilile fa lisunda ze, litalo la mbututu ni long alisali lelifubelu ahulu hape alisa bona hala a hulu kukokonyana kakuli kikale ba nuna, masapo kaugela mwa mubili kikale atiya kwanda a kwa toho kakuli toho yona isana niku kokonyana kuli mbututu a kone kufita mwa nzila ya kupepwa hande."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Mbututu ainze ihula ilimba, maswafu, nduyamiluto, ni mba yasichelo mukaipumana kuli mwa fipelwa amubuyeli hande, amukoni kubuka ni sungulela kwa pilu mane nisifoyoyo. Zwalo sei fitelela 5 inches kuzwa fa mukubu (12.7cm) buima bona mukabeyela kwateni fahala 20 ni 28 pounds (10- 12.7kgs).kanakoye mezi akona kupazuha ona mwa ina mbututu kono kutata kuli muzibe kuli ki miluto kapa ki mezi a zwa mwandu ya mbututu, kono mwakona kuziba kuli aki mushamo kakuli mezi a ona Ana muunko hape anani mubala, haba mubona kuli ki mezi a zwa ku mbututu amuye kwa sipatela kuli ba alafi bayo mitusa.",
+        "mikwa_yakumbweshafaza": "Buñata bwa basali ba hupulanga kuli mwendi akusikaluka kuli ba kopane ni bo munana bona, haibanji ba alafi a ba sikamihanisa kulukile ku kopana ni bo muna mina.",
+        "zakuitukiseza_sunda_ye": "Cwale seli nako ya kuli muitukiseze za nzila mwa kafita mbututu a pepwa, mukana mubolisana ni ba alafi bamina za kupazulwa kwa busali kuli mbututu a fite hande (episiotomy) ni haiba kuli ba alafi baba ñata aba lati kupazula ba batanga feela kuli nzila iapuhe kayona ilinosi haibanji kukatokwa kupazulwa kakuli kupazula kutisa matata amañata ku musali. Zateteme kilisilelezo zeo baalafi babeile kuli mukusufaze litaba za kupazulwa; Kuca lico zende ze tiisa mubili, litalo la mutu ya cha hande likona kuiputulula kabunolo; Kegels( ma exercise yakutiisa mihala nilinama za mwa linuko); Kuliyehisa nikutusa kuzamaisa toho ya mbututu a pepwa; Kufutumaza kwa busali mbututu a kalile kuzwa; Kutoba kwa busali (perineum massage)."
       }
     },
     {
@@ -399,10 +441,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "44.5cm",
         "buima": "2.3-2.5kg",
-        "pfupiso": "Kanakoye Mbututu sa zamaela fa 17½ inches (44.5cm) kwa butelele mi buima sa inzi mwahala 5 ni 5½ pounds (2.3- 2.5kgs)[cite: 2334].",
-        "linchincheho_za_mubili": "Toho ya Sizwalelo seili fa 5½ inches(14cm) kuzwa fa halimu ya mukubu[cite: 2319].",
-        "mikwa_yakumbweshafaza": "Ku pepa ku abanyizwe mwaliyemo ze talu, siyemo sapili sikala mba aizuha kufitela fo mulomo wa sizwalo siwaluha kufita fa 10cm[cite: 2344].",
-        "zakuitukiseza_sunda_ye": "Ba alafi ba kaambola ni mina za kupimiwa mali kwa kakokwani kaka bizwa StrepB, kuiñolisa musikapepakale, ni mwa kusileleza butuku amuya kwa kupepa[cite: 2371, 2372, 2373]."
+        "pfupiso": "Kanakoye Mbututu sa zamaela fa 17½ inches (44.5cm) kwa butelele mi buima sa inzi mwahala 5 ni 5½ pounds (2.3- 2.5kgs), lisunda ze felile kwa mulaho kwa ne lubala kuli mbututu ukalile kununa mi mafula keakale kuata mwatasa litalo lahae. Mafula a atusa kufutumaza mubili wa mbututu asa pepilwe. Boko nibona bu sweli kuhula mi maswafu kikale a kola, ni haiba kuli ba alafi babañata ba tundamena ku mbututu u swanela ku pepwa fa lisunda ze kalela fa 38 kuyo fita fa 40 ni haiba a pepwa fa lisunda ze wa kona kupila kakuli ukolile."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Fa lisunda ze maswafu a mbututu kikele akola, baalafi ba kami eleza kuli muno tobanga kwa linama za kwa busali ilikuli muambuke kupazulwa a muya kwa ku puluha. Se musiyezi feela ni lisunda ze nyinyani kuli mupuluhe, ze mifa sifoyoyo inge kufipelwa, kutala, toho kuopa, sungulelwa ni toho kuopa lisali teñi kanako ye, mi ni mbututu niyena mwa mu utwa a zamaya mwamba. Toho ya Sizwalelo seili fa 5½ inches(14cm) kuzwa fa halimu ya mukubu, muna nikulemuha kuli basali ba shutana mi mihulelo ya Limbututu nizona za shutana baba mwi mba ya kasana ya bonahala bunyinya babamwi butuna kanakoye, kuno sesituna kikuli isweli kuhula. Fa lisunda za fahala 34 ni 36 mezi mwaina mbututu a aatanga a hulu kono a tofela hanyinyani amufita falisunda za 37 kuli kube nisibaka seo mbututu ukakona kuhulela mwateñi, mezi a anyiwanga ki mubili wa mina, hape mukalemuha kuli mizamaelo ya mbututu mwamba ki kale inchincha. Mukubu wa mina ni ona sobonahala a hulu mane nifalimu aliapalo wa bonahala a hape u utwa butuku a mu ukunyuta, kona mwa kona kubeya fateni ka pepa ka kakabizwa bandage kuli nihaiba mukunyuta fateni hamuutwi a butuku.",
+        "mikwa_yakumbweshafaza": "Ku pepa ku abanyizwe mwaliyemo ze talu, siyemo sapili (1st stage) sikala mba aizuha kufitela fo mulomo wa sizwalo siwaluha kufita fa 10cm siyemo kisona sakuli muye kwa sipatela, siyemo sa bubeli sikalela fale munyako wa sizwalo au fitile fa 10cm kufitela fo mbututu apepwa, siyemo sa bulalu sikala nduya mutu ai pepwa yona ai liyehange inganga fela mwahala 5 ni 30 minutes. Kusileleza zakupazuha kwa busali amupepa amubuze ba alafi mo muswanela kutoba tobacco zona linama za kwa busali.",
+        "zakuitukiseza_sunda_ye": "Ba alafi ba kaambola ni mina ze; Kupimiwa mali kwa kakokwani kaka bizwa StrepB; Kuiñolisa musikapepakale; Mwa kusileleza butuku amuya kwa kupepa; Kupepa kaku pazulwa fa Mba; Linzila za kuipabalela kuli musike mwaitwala kaubebe. Mi hape muswanela kuziba mazwi ao baitusisanga mwa sipatela bona baalafi. Muswanela kuaziba kuli a ba mieleza za kueza mwa kona kuziba kuli batalusa ñi. Ba CCP( Caring Cryo Partnership)ba bulela kuli kubulukisa mali a fa mukubu wa mbututu kubutokwa ahulu mi musali kaufela u swanela ku ba ni sibaka sakona kubulukisa mali a. Haibanji kuli kwapata mbututu yo a kula bakona kuitusisa mali oa kwa ku mu alafa. Ba CCP kibona baba kona ku buluka mali oa hande."
       }
     },
     {
@@ -410,10 +454,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "43.2-45.7cm",
         "buima": "2.5-2.7kg",
-        "pfupiso": "Mbututu usa ekeza kwa kuhula mi kwa butele saali fa hala 17 ni 18 inches (43.2-45.7cm)kwa buima seba inzi fa hala 5½ ni 6 pounds (2.5 - 2.7kgs)[cite: 2401].",
-        "linchincheho_za_mubili": "Mba seili fa 6 inches (15.2cm) kuzwa fa mukubu mi buima kikale mufita fahala 24 ni 29 pounds (10.9-13.2kgs)[cite: 2392, 2393].",
-        "mikwa_yakumbweshafaza": "Se kusiyezi lisunda zeinyani kuli mupepe. Muswanela ku bata ba alafi ba limbututu[cite: 2411].",
-        "zakuitukiseza_sunda_ye": "Kukala fa lisunda ze mwahala 35 ni 36 Ba alafi bakami eleza kuli mukale kuñola mita ya zamaya mbututu mwamba[cite: 2419]."
+        "pfupiso": "Mbututu usa ekeza kwa kuhula mi kwa butele saali fa hala17 ni 18 inches (43.2-45.7cm)kwa buima seba inzi fa hala 5½ ni 6 pounds (2.5 - 2.7kgs) buñata bwa kuhula kwa mbututu buto felanga fa lisunda ze 35. Sibiti ni lubeta kikale lihula mizakala nikusebeza hande mwa mubili. Kakuli mbututu kikale a hula ahulu muka bona kuli asa zamaya ahulu mwamba kakuli a kuna hande sibaka sakuli a fetuhe. Kono kulaha kona muka kuutwa."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "A semufitile falisunda ze za 35 mu kabona kuli fokumu mwa fipelwa a mubuyela. Mizamayelo ya mbututu mwamba kikale I nchincha. Kubutokwa kuli mukale kulemuha milaelo ya hae mwamba. Mba ai hula cwalo muka bona kuli niona maitemuso akuli mba ifakaufi ni kupepwa kufabukaufi kaufi (Braxton-Hicks contractions) kununa nikona aisali a hulu kono buloko bona amusana kububona hande. Mba seili fa 6 inches (15.2cm) kuzwa fa mukubu mi buima kikale mufita fahala 24 ni 29 pounds (10.9-13.3kgs). Hase ufitile fa mulwalo, mukautwa kuli ni kubuyela kutata hanyinya kakuli mulwalo ufahalimu mwa makupo, ase muya kwa mafelelezo a mulwalo muka bona hape kuli mba yatuluka cwale ikena mwahala amamsapo a manoka amina, kanako ye kubuyela akusakataza kono mukaipumana kuli mukabe mutokwa kusulula mezi fa ni fa kakuli mbututu salimba ahulu fa sibulukelo sa mushamo.",
+        "mikwa_yakumbweshafaza": "Se kusiyezi lisunda zeinyani kuli mupepe. Muswanela ku bata ba alafi ba limbututu bao bakatokomela ni kupima mbututu a pepwa kuli muzibe kuli uiketile, mwa kona kuambola ni bao ba pepisi ba mwa sipatela, bahabomina kapa balikani kaza kufumana mualifi wa limbutu yakato mibonela mbututu a pepwa. Ye kinako yende yaku buza za milao ya ku biza ba Alafi bona bapepisi faluwaile busihu, niza lindonga zeo mbuturtu a swanela kufiwa ase a pepilwe.",
+        "zakuitukiseza_sunda_ye": "kukala fa lisunda ze mwahala 35 ni 36 Ba alafi babami babalela ba ka tokwa kumi bona hamwi ka Sunda kufitela fo muka puluhela, Ba alafi baba mi babalela bakami eleza kuli mukale kuñola mita ya zamaya mbututu mwamba ni mo iutwahalela mizamayelo yahae. Ba Caring Cryo Partnership ba banani bulumeli bwa kuli muima kaufela unani kufiwa sibaka bukaufi bwakuli abulukise mali afamukubu wa mbututu a pepwa nibona kakuli kwapata mbututu yo kuli a kule mali a akamutusa kwa kualafiwa. Muna ni kubeya mahe pilu kuli amubala kulaha kwa mbututu kuli; Mwahali a lihola zepeli mbututu uswanela kulaha milaho ye lishumu; Amuitusise kabuka kapa kick chart fa kuñola linako zeo muutwile kuli mbututu ulahile; Haibanji a musikabala lishumi kwa mafelelezo alihola zepeli mukale hape sincha kubala; Haibanji kuzamaya kwa mbututu a ku utwahali muswanela kuya kwa sipatela kuyo bulelela ba alafi kuli ba mitatube."
       }
     },
     {
@@ -421,10 +467,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "44.5-48.3cm",
         "buima": "2.6-3.1kg",
-        "pfupiso": "Kwa butelele mbututu saali fahala 17½ ni 19 inches (44.5-48.3) buima sa inzi fa hala 5¾ ni 6¾ ( 2.6 -3.1 kgs)[cite: 2460].",
-        "linchincheho_za_mubili": "Loba umntwana eqhubeka esengeza isisindo awusoze ubone utshintsho olunengi kuwe[cite: 2450].",
-        "mikwa_yakumbweshafaza": "Haibanji mazwele amina ami utwisa sifoyoyo busihu amulobala mwa kona kulobala ni braziyele ya ba anyisi[cite: 2471].",
-        "zakuitukiseza_sunda_ye": "Amuya kwa sipimo sunda ye muswanela kuitukiseza za bo mahe (health insurance card) ni za mbututu (infant car seat, diapers)[cite: 2480, 2486]."
+        "pfupiso": "Kwa butelele mbututu saali fahala 17½ ni 19 inches (44.5-48.3cm) buima sa inzi fa hala 5¾ ni 6¾ ( 2.6 -3.1 kgs), milili (lunugo) yene apesize litalo la mbututu ya kala kufela amoho ni bupi bone buinzi falitalo bwafela, bupi bo busileleza litalo la mbututu kwamezi a ombami mwateni mezi oa kiona a sweli kumiza mbututu a sainzi mwamba mi kikona ko kuzwa mateya ale apili ona abizwa meconium. Haibanji toho aisika fetuha kale ni fa biki yet aha ba alafi ba mina baka lika kufetula mbututu kuli toho italime kwa sizwelo."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Se musiyezi ni kweli ilimwi kuli mutamuluhe, Mukautwa kuli lisupo za kupuluha kuli zaekezeha (Braxton-Hicks contractions) ye kinako ya kuli mulonge mikotani ya lika zeo mina ni mbututu mukatokwa kuitusisa kwa sipatela amuya kwa ku puluha. Mulwalo ni ona mukabona kuli utulukile mi semubuyela hande. Fa lisunda ze muka fumana kuli Mbututu usaekeza kwa mununo kono mina a musabonahala kununela kwateñi, mukaikutwa kuli akusana sibaka mwa mubili wa mina kwa kuli mbututu a hulele kwa teni mi muikutwa kukatala ni butuna.kikokunde kuli mbututu aine mwamba kuyofita nakoyahae ya kupepwa ifita kakuli mwamba wa babalelwa hande. Buñata bwa basali ba matelanga kwa Sipatela fale butuku bwa mba (Braxton-Hicks contractions) aseba fitile fa libiki ze kona yo kutisiwanga ni ku bulelelwa kuli nako aisikafita kale ya kupepa, kono ki hande kuli amuliutwa zeo muya kwa sipatela kakuli ze latelela ikaba yona nako ya kupepa.",
+        "mikwa_yakumbweshafaza": "Haibanji mazwele amina ami utwisa sifoyoyo busihu amulobala mwa kona kulobala ni braziyele ya ba anyisi. Haiba braziyele ye I.iutwisa bubebe mwakona kuitina ni musihali.",
+        "zakuitukiseza_sunda_ye": "Amukaya kwa sipimo sunda ye muswanela kuitukiseza. Zabo mahe: Haibanji muinzi ni ba insurance muswanela ku nanula sisupo sa bona. Tu sila twa kusileleza mabisi a zwa kwa mazwele kuli asike a suluhela fa liapalo. Siapolo semukatina amulukuluha, mukete ku zenemutina and muna nilikweli zeketa lizoho ka ilimwi. Zakutina kwa busali za mali ona martenity pads, myshimbe akona kuswala mali amañata. ZA Mbututu. Sipula sa mwa mota sa mbututu sesi swala hande ni toho ni milwo ya sona. Matebela (diapers). Ni libwana za kutina amuya kwandu."
       }
     },
     {
@@ -432,10 +480,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "45.7cm",
         "buima": "2.7-3.2kg",
-        "pfupiso": "Kanako ye mbututu sali fa 18 inches (45.7cm) kwa butelele, buimo sali fahala 6 ni 7 pounds (2.7-3.2kgs)[cite: 2522].",
-        "linchincheho_za_mubili": "Kulemera kwanu kuyenera kukhala pafupifupi 11.3 mpaka 15.9 kg[cite: 2512].",
-        "mikwa_yakumbweshafaza": "Muli pa nthawi yo dikira. Ngati pali kukonzekera komaliza, ino ndi nthawi yabwino kumaliza izi[cite: 2584, 2585].",
-        "zakuitukiseza_sunda_ye": "Muyenera kumaliza maphunziro a kubereka. Onetsetsani kuti chola chanu chadzazidwa[cite: 2526, 2527]."
+        "pfupiso": "Kanako ye mbututu sali fa 18 inches (45.7cm) kwa butelele ,buimo sali fahala 6 ni 7 pounds( 2.7-3.2kgs). Ni haiba kuli mbututu sabizwa kuli ukolile fa libiki ze kikokunde kuli alitele kupepwa fa nako yahae ye lukisizwe."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Ase mufitile fa libiki ze za 37 mulomo wa si zwalo u kala kunanuha ni kuba omusisani, mamina ainanga fabulous wa sizwalo niona a kona kukala kuzwa kuzwa fa kuinanga kanako kakuli mukale kuitukiseza ku pepwa kwa mbututu, kutuluka kwa mbututu kutisanga sifoyoyo mwalineka ni mba, hape amukopana ni bakumina mwakasana mwa bona mali ama nyinyani a zwa kwa busali kono musike mwabilaela ,mukona kubilaela haibanji mali a zwa amañata makAtokwa kubona ba alafi kaubebe. haibanji nemushwili kupimanga butuna bwa mulwalo wa mina kabiki mukafumana kuli linchincheho za mwa libiki ze felile ze kiomunyinyani a hulu, buimo bwa mina kaufela bukaba fahala 25 ni 35 pounds(11.3-15.9kgs) mezi amwa sizwalo niona akala kufela ,lisupo zakuli katuwa mupepa nizona za ekezeha, mulomo wa sizwalo ni ona wakala ku kwaluha mi mamina aukwalanga ni ona azwa fateni, mamina a atusa kuli tukokwa to a to babiza (bacteria tusike twakena mwandu ya sipepelo. Mamina azwa famulomo wa sipepelo kisisupo sakuli mbutur sabata kuzwa nako kikale ifita mi nduyahea se ikwaluha, kupepa yona Labour ikona kuina linako kapa mazazi kakuli munyako ukwaluha anyinyani anyinyani.",
+        "mikwa_yakumbweshafaza": "Kuzwa fa, se mu libelela feela kuli mbututu a pepwe. Haiba ku na ni lika ze musika feza kale kuitukiseza mbututu a si ka taha, ye ki nako yende ya kuli mu li feze. Mwa kona ku apeha lico ze ñata ze kona ku bulukiwa mwa fridge, ili kuli mu li che ha mu kuta kwa ndu ni mbututu.",
+        "zakuitukiseza_sunda_ye": "Ase mufitile fa mushwanela kuli semufeza lituto zamina zaku pepe nibuitukiso bwa ku amuhela mbututu, mikotani yamina ni mbututu liswana kulongiwa kale haibanji ne musikalonga kinako yakuli mulonge. Mwakasana mwalakaza kubina mo muka zamaiseza moota yamina kuya kwasipatela, ko kuiketile hape."
       }
     },
     {
@@ -443,10 +493,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "43.2-50.8cm",
         "buima": "2.8-3.4kg",
-        "pfupiso": "Loba isiqubu sokukhula siya siyehla, umntwana ngalezi nsuku sekhule okufika 43.2cm kusiya ku 51cm (17-20 inches) elesisindo esifika 2.8kg kusiya ku 3.4kg (6.25-7.5pounds)[cite: 2550].",
-        "linchincheho_za_mubili": "Ngalezi nsuku sungazwa ukuvuvuka kwenyawo[cite: 2543]. Kujwayelekile ngalezi nsuku zokucina[cite: 2544].",
-        "mikwa_yakumbweshafaza": "Ma usola ukuthi umntwana kakatshibiliki ekhangele phansi, uku'breech', ungenza eyinye I'sonogram' ukuthi ubone ukuthi sengaphi[cite: 2557].",
-        "zakuitukiseza_sunda_ye": "Abempilakahle kufanele baxoxa lawe ngomuntu wokuxhuma ma suhelelwa njalo nini[cite: 2568]."
+        "pfupiso": "li mbututu za shutananga kwa kuhula ase ba fitile falibiki ze kwa butelele se bazamaela mwahala 17 ni 20 inches (43.2 -50.8 cm) kwa butelele mi buimo jukaba fahala 6¼ ni 7½ pounds(2.8-3.4kgs), mbututu usa ekeza kuhula kono nuñata bwa mwa mubili wahae se usebeza hande ze sikakala kale kusebeza hande ki boko ni maswafu, ni haiba kuli zepeli ze zakona kusebaza fanda mwamba lisatokwahalu kuhula nikukola anze ahula mwanana."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Falibiki ze mubili wa mbututu kaufela ona seusebeza hande mi mwakona kupulaha nako kaufe, mulike ku katuluha ni kuikola mazazi a siyezi amanyinyani a mbututu asikapepwa kale.fa libiki za mwahala 37 ni 38 buñata bwa basali ba zwanga mamina a anakwalile fa munyako wa sizwalo, mamina a atusa kusileleza mbututu kwa tukokwani to tukona kumukenela, mamina a kopananga ni mali amanyinyani mwateni. Mwakasana mwabona kululuha kwa mahutu zeo alina butata, za bangateni kwa mafelelezo amulwalo.kono haiba mululuha ahulu mwa mazoho, kwa meto, ma hutu mane ni liñokolwa muswanela kuyo bona ba alafi se sikona kuba sisupo sa butuku bo bubizwa pregnant induced hypertension (PIH) kapa yona Pre-eclampsia kapa toxemia.",
+        "mikwa_yakumbweshafaza": "Haibanji mbututu taha ka mautu kukatokwahala kuyo ngisa siswaniso sona sesibizwa Ultrasound kuli mubone kuli kini mbututu utaha ka mautubabamwi basali babatanga kueza tatubo yabukatalo (non-stress test) tatuboye ikona kueziwa mwa sipatela kiba alafi.muka bulelelwa kulobala fa mukokoto mi mushini obizwa fetal monitor bakautamelela famba yamina ba kamifa kuswala ka kunupo kemuka kashanga amuutwa kuli mbututu wa zamaya, kashini ka kanopa nipilu ya mbututu wa mina moinatela.",
+        "zakuitukiseza_sunda_ye": "Ba alafi bamina ba ka miambolisa makande a haibanji amusika ambola kale. Bo mukabiza mba aizuha. Kubona kuli mba kikale uzuha za luli. Matuku omunani ona. (PIH) pregnant induced hypertension. Butuku bwa sugar bobutisizwe kimulwalo. Kufela mali mwa mubili. Mbututu ya palelelwa kuhula mwamba Intrauterine growthrestriction(IUGR). Haibanji mbututu utaha ka mautu."
       }
     },
     {
@@ -454,10 +506,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "45.7-52cm",
         "buima": "2.9-3.6kg",
-        "pfupiso": "Butelele bwa mbututu se buli mwahala 18 ni 20 ½ inches (45.7-52 cm) hape ni buimo sebuli mwahala 6 ½ - 8 pounds ( 2.9-3.6 kgs)[cite: 2606].",
-        "linchincheho_za_mubili": "Fa libiki ze 39 mukabona kuli amusikaba ni linchincho kuzwelela lisunda zeoeli za kwa mulaho[cite: 2597].",
-        "mikwa_yakumbweshafaza": "Nihaiba kuli katuha mupuluha mutundamene ku Bala mo a zamaela mbututu mwamba[cite: 2613].",
-        "zakuitukiseza_sunda_ye": "Mu swanela kuikatulusa kakuli aka pepwa mbututu bupilo bwa mina abuna kuswana nimonebuinezi kwa pili[cite: 2621]."
+        "pfupiso": "Butelele bwa mbututu se buli mwahala 18 ni 20½ inches(45.7-52 cm) hape ni buimo sebuli mwahala 6½-8pounds ( 2.9-3.6kgs) mbututu usa ekeza ku bukaluka mafula mwatasa litalo lahae, wo kimukwa wo mbututu ai sileleza kwa silami nikubuluka mufutumalo mwa mubili, hape mbututu sa kona ku ichebula litalo lakale niku beya lelincha."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "Fanako ye akuna ahulu linchincheho falisunda ze fitile ze. Mulwalo wakona kuzuha nako kaufela, muswanela kuina kuikatulusa ni kuikola nakoye, haiba mezi a pyateha mukabona kukoloba mwahala mahutu, zemu litemuso zakuli mulwalo uzuhile likaba butuku bobuhoha bubuzwelela kwa si zwalo, kuikutwa kusinana mwa hala teka, kuopa kwa mukokoto ni sifoyoyo. Kuzuha kwa mulwalo kuinanga nako yetelele mi ba alafi babañata babatanga kuli muye kwa sipate ase mututwa butuku bobutaha kalinako ze itatama(5minutes) mi butuku bo buinafela (60 munites) mwa sikubaka sa 1hour. Fa libiki ze 39 mukabona kuli amusikaba ni linchincho kuzwelela lisunda zeoeli za kwa mulaho, ni mununo niona amusikaekeza kwateni, kono linchincheho lisaliteñi, amunze musutelela kwa mafelelezo amulwalo mulomo wa si zwalo (cervix) wa ngeha mwa halimu ili kuitukiseza kupepa hape Mbututu ase akeni mwa masapo amwalinoka usutelela kwa mulomo wa sizwalo, mulomo wo uba umukuswani, omusisani ni bubebe yona ye bizwa (cervical ripening) kuitukiseza ku kwaluha.",
+        "mikwa_yakumbweshafaza": "Nihaiba kuli katuha mupuluha mutundamene ku Bala mo a zamaela mbututu mwamba, buñata bwa balafi nakami bulelela kuli muekeze kubala mizamaelo ya mbututu inge mone luambolezi fa libiki za 35 Haibanji mulekile libyana zencha za mbututu musike mwa zusa tu pepatwale tumulekezi fateni, kakuli haiba libyana liba ze inanimate kapa ze tuna mwakona kuli kutisa kapa kulilekisa ili zencha.",
+        "zakuitukiseza_sunda_ye": "Mu swanela kuikatulusa kakuli aka pepwa mbututu bupilo bwa mina abuna kuswana nimonebuinezi kwa pili bu ka nchincha, mufumane nako ya kuba mima ni yakuna ni bakumina, kapa bahabo mina."
       }
     },
     {
@@ -465,10 +519,12 @@
       "kuhula_kwa_mbututu": {
         "butelele": "48.3-53.3cm",
         "buima": "3-4.5kg",
-        "pfupiso": "Mbututu saali mwahala 19 ni 21 inches (48.3-53.3 cm) lwa butelele mi buimo saali mwahala 6¾ ni 10 pounds (3-4.5kgs)[cite: 2646].",
-        "linchincheho_za_mubili": "Amukala kukasha mbututu, toho yahae I kakalela kabonahala kwa busali a kukwaluha[cite: 2635].",
-        "mikwa_yakumbweshafaza": "Mbutuyu as pepwa feela ufiwanga litatubo ze bizwa ÀPAGAR SCORE[cite: 2658].",
-        "zakuitukiseza_sunda_ye": "Amuya kwa sipimo sa mafelelezo muitukiseze litatubo zaka Non-stress test, Amniotic Fluid Index (AFI), ni Sonogram biophysical profile score[cite: 2683, 2684, 2685]."
+        "pfupiso": "Mbututu saali mwahala 19 ni 21 inches (48.3-53.3 cm) lwa butelele mi buimo saali mwahala 6¾ ni 10 pounds (3-4.5kgs) masapo a mbututu yo kikale akola kuzuseza kwateni masapo a kwa toho a ona a swaneli kutiya kakuli ona anani kuputeha kuli toho ikone kufita hande mwanzi hapepwa mbututu, Mbututu a pepwa toho yahe inani fokubeli fokutofota fo kubeli kwa pata ni kwa mulaho wa toho kasuba ka kwa pata ka kwalehanga mbututu a tokwanisa likweli mwahala 8 ni 15. kasuba ka kwa milaho kona kato kwalehanga mbututu a fita falikweli zetalu kapa zene."
+      },
+      "linchincheho_kwa_mahe": {
+        "linchincheho_za_mubili": "ki buitumole ahulu mukonile kuto fita kwa mafelelezo amulwalo, lwa sepa muka amuhela mwana mkna Sunda ye, amuitute likunutu zeka mitusa nako ya kupuluha aikafuta, fa musaka utwa losupo za mulwalo inge kupalelwa kuluba, kululuha kuya kwa kusulula mezi fa ni fa ni si foyoyo mwa linokakugitela fo muka puluhela, haibanji ne muipatezi kupepa kwa kuli ba alafi baizuse mba kamilyani kapa kuyo pazulwa famba zeo lika ezahala mwa mazazi a tatama. Amukala kukasha mbututu, toho yahae I kakalela kabonahala kwa busali a kukwaluha, muka utwa kuchisa yona ya ba biza kuli (ring of fire) kichisa ko kuinafela kanako nyana kepeto muto utwa kububa, ze lituswa ki toho ya mbututu aseifitile mwanzila ya kupepwa linama za kwa busali zaputuluha kuba busisani bwa kuli misinga itotibana mibutuku butofela (natural anesthesia).",
+        "mikwa_yakumbweshafaza": "Mbutuyu as pepwa feela ufiwanga litatubo ze bizwa ÀPAGAR SCORE.a kuna mbututu ya kumbelelanga kaufela zona, kono ze lisike zami bilaeza kakuli litatubo ze alibuleli zakaexahala kwapili mwa bupilo bwa mbututu yo.litatubo ze libona feela buitumo bwa mbututu yo. Mibalelo yapili iezahalanga fa 1minute yakupepwa kwa mbututu mi linepo ze inzi mwahala 7 ni 10 litalusa kuli mbututu utokwa feela pabalelo yeswanelwa kufiwa kumbututu a pepwa, yetatama tatubo kiya fa 5minutes niyona mbutut apasa mwahala 7 ni10 kubonisa kuli uiketile upepilwe hande. Likelezo za kuli musike mwa kasha nako ya kupepa isika fita kale. Muyendamene kwa mulaho. Mulike kukatulusa linama zakwa busali. Mubeyele ngana kwa kubuyela (deep breathing). Mutuhelele butuku kapa kuhoha kwa sizwalo kumi ezeze musebezi.",
+        "zakuitukiseza_sunda_ye": "Amuya kwa sipimo sa mafelelezo muitukiseze litatubo zeo. Litatubo zakatalo. Litatubo zamezi amwa sizwalo. Litatubo za siswaniso (sonogram biophysical profile score). Ba alafi bamina ba kami bulelela zemu zekona keezagala inge. Uli mulwalo wa mina wakona kufitelela liAzi Leo lelitomilwe. Ku zusa mba ya mina kamilyani (induction). Luyo pazulwa famba."
       }
     }
   ]

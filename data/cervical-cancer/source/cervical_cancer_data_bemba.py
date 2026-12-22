@@ -319,7 +319,7 @@ cervical_cancer_data_bemba = (
 "*Question 64:*\n"
 "-  Ni lilali ukundapa kwa kansa ukubomfya radiotherapy kwa suminishiwa, kabili ni mafya nshi ya iko ayaishibikwa?\n"
 '''Answer    
-    - \n\n''',
+    - Radiotherapy, ilingi line ibomfiwa pamo ne chemotherapy pa nshita imo ine, e kuundapa kwa ntanshi kuli kansa ya ku cervix iyafika fye mu fiputulwa fyaba mupepi na cervix (locally advanced cervical cancer). Amafya ayaishibikwa kuti yasanshamo ukonaika kwa mala ne ca kusungilamo umusuga (bladder), ifyo filenga ifishibilo nga fya cystitis, ukupolomya, nelyo umubili ukufilwa ukupokelela bwino ifyakulya (malabsorption); ukucepa no kukosa kwa nshila ya bwanakashi (vaginal stenosis); ububi ilyo muleshangila (dyspareunia); ne vesico-vaginal fistulae. \n\n''',
 
 "*Question 65:*\n"
 "-  Bushe ukubwelela kwa kansa ya ku cervix ilingi line kuundapwa shani?\n"

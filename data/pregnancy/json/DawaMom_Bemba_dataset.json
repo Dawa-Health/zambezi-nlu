@@ -1,5 +1,5 @@
 {
-  "dataset": "NLP Maternal Health Dataset",
+  "dataset": "Zambezi NLU",
   "language": "Bemba",
   "authors": [
     "Mumbi Chileshe",
@@ -29,16 +29,16 @@
       },
       "maternal_changes": {
         "body_changes": "Ovulation itendeka nga ilini ilili mature lyafuma muli ovary nokuya ikala mu Fallopian tube. [cite: 32] Ilini lilaikala ama awala 12-24 pa numa ya kufuma muli ovary. [cite: 34] Mu cituntulu, ilini fye limo lyafumikwa lyonse ilyo mulecita ovulte. [cite: 35] Ovulation (ukupanga amani) kuti kwalubana pamulandu wakusakamikwa, ukulwala, ukwenda, no kwaluka kwakulisha mu kufina, ukubomfya, no kulaala. [cite: 36]",
-        "tips": "Icintu cacindama ico mwingacita pali ino nshita ni co mulecita mu nshila iyo mwingacita nga ca kuti mwalishibe kale ukuti muli ne fumo. [cite: 39] Apo kuti papita imilungu iingi ilyo taulaishiba nga ca kut ifumo lyaliingila , ici cikacingilila imwe no mwana wenu ku ntanshi ku fintu nelyo imilimo iili yonse iyo ingaleta amafya. [cite: 40]",
+        "tips": "Icintu cacindama ico mwingacita pali ino nshita ni co mulecita mu nshila iyo mwingacita nga ca kuti mwalishibe kale ukuti muli ne fumo. [cite: 39] Apo kuti papita imilungu iingi ilyo taulaishiba nga ca kut ifumo lyaliingila, ici cikacingilila imwe no mwana wenu ku ntanshi ku fintu nelyo imilimo iili yonse iyo ingaleta amafya. [cite: 40]",
         "plan": "Ica kulya icalinga [cite: 42] Ukutendeka ukubomfya(exercising). [cite: 43]"
       }
     },
     {
       "week": 3,
       "baby_development": {
-        "length": "0.48 mm",
+        "length": "0.48mm",
         "weight": null,
-        "summary": "Embryo (akaana) mu mubili wenu cili icinono nga nshi kabili mu cine cine cilemoneka nga ibumba lya maselo ukucila pa mwana. [cite: 58] Ni bukulu bwa mutwe wa pin kabili mupepi na 0.48 mm mu butali. [cite: 59] Blastocyst cilekula no kufula bwangu pali ino nshita. Pati ya blastocyst ya lasanguka (placenta) icisa cikakwata umulopa wa mu kati, uukapanga HCG ( Human .Chorionic gonadotropin) Iyi e homoni ya ifumo iyasangwa ukupitila mu kupima kwa fumo. [cite: 61] Amafuta ya (amniotic fluids) nayo yalelonganika ukushinguluka amaselo kabili yakacingilila umwana wenu mwi fumo yenu yonse.Imilimo yacindama iya kukula kwa mwana uuli mwi fumo yatendeka muli uyu mulungu, ukubikapo no kukula kwa bongobongo,umusana, umutima na mumala (Gastrointestinal tract) [cite: 62]"
+        "summary": "Embryo (akaana) mu mubili wenu cili icinono nga nshi kabili mu cine cine cilemoneka nga ibumba lya maselo ukucila pa mwana. [cite: 58] Ni bukulu bwa mutwe wa pin kabili mupepi na 0.48 mm mu butali. [cite: 59] Blastocyst cilekula no kufula bwangu pali ino nshita. Pati ya blastocyst ya lasanguka (placenta) icisa cikakwata umulopa wa mu kati, uukapanga HCG ( Human .Chorionic gonadotropin) Iyi e homoni ya ifumo iyasangwa ukupitila mu kupima kwa fumo. [cite: 61] Amafuta ya (amniotic fluids) nayo yalelonganika ukushinguluka amaselo kabili yakacingilila umwana wenu mwi fumo yenu yonse. Imilimo yacindama iya kukula kwa mwana uuli mwi fumo yatendeka muli uyu mulungu, ukubikapo no kukula kwa bongobongo, umusana, umutima na mumala (Gastrointestinal tract) [cite: 62]"
       },
       "maternal_changes": {
         "body_changes": "Banamayo abengi tabamona ukwaluka ukuli konse, lelo banamayi bamo balakwata ukufuuta kwa mutembo no kukulisha ukufumya kwa mu kati ukwa muputule wa ku nse ukushinguluka kwa( ovulation) .Banamayo bamo balakwata ukufuuta kwa mu fumo ukwacepa nelyo ukumona ukwayanguka ukwaishibikwa nga “ukufuma umulopa mu mubili.” [cite: 54] Ita dokota nga ca kuti ulefuma umulopa nga nshi nelyo nga uli no ubukali ubukalamba; ici kuti calanga ukuti ali ne fumo lya ku nse ya icisa uko embryo yabikwa pa nse ya icisa (ilingi line mu fallopian tube) [cite: 55, 56]",
@@ -49,20 +49,20 @@
     {
       "week": 4,
       "baby_development": {
-        "length": "1.98 mm",
+        "length": "1.98mm",
         "weight": null,
-        "summary": "Abana bacili abanono nga nshi pali ino nshita kabili ukupima mupepi na mamilimita 1.98 mu butali. [cite: 93] Kuli ifiputulwa fitatu ku mwa wenu, ectoderm,mesoderm endoderm .ifi ifiputulwa fitatu fikapanga ifilundwa fya mwana. [cite: 94] Iciputulwa ca ectoderm cikaba ica mishipa nervous system( ukubikako na bongobongo) inkanda,imishishi, amalaa, mammary glands, sweat glands na ameno. [cite: 95] Mesoderm iciputulwa cabubili cikapanga umutima, umubili wamuntu na imishipa. Iciputulwa ca butatu cikakwata ifipuupu kabili cikakula mu chifuba ca mu malaa,liver,pancreas na thyroid. [cite: 96] Amaboko na mabuula yaku makasa yatendeka ukukula pali ino inshita nangu cakuti tayapusene bwino bwino. [cite: 97] Placenta nayo yatendeka ukupangika nakabili yatendeka uku panga ama homoni ayacindama ukubikapo na HCG. [cite: 98]"
+        "summary": "Abana bacili abanono nga nshi pali ino nshita kabili ukupima mupepi na mamilimita 1.98 mu butali. [cite: 93] Kuli ifiputulwa fitatu ku mwa wenu, ectoderm, mesoderm endoderm .ifi ifiputulwa fitatu fikapanga ifilundwa fya mwana. [cite: 94] Iciputulwa ca ectoderm cikaba ica mishipa nervous system( ukubikako na bongobongo) inkanda, imishishi, amalaa, mammary glands, sweat glands na ameno. [cite: 95] Mesoderm iciputulwa cabubili cikapanga umutima, umubili wamuntu na imishipa. Iciputulwa ca butatu cikakwata ifipuupu kabili cikakula mu chifuba ca mu malaa, liver, pancreas na thyroid. [cite: 96] Amaboko na mabuula yaku makasa yatendeka ukukula pali ino inshita nangu cakuti tayapusene bwino bwino. [cite: 97] Placenta nayo yatendeka ukupangika nakabili yatendeka uku panga ama homoni ayacindama ukubikapo na HCG. [cite: 98]"
       },
       "maternal_changes": {
         "body_changes": "Kuti mwatendeka ukulanga ifishibilo fimo ifya kwimita bwangu pamo nga ukufuuta kwa ku mabele, uku kalipa kwa mutwe, kukalipwa kwa numa. [cite: 87] Calicindama ukwishiba ukuti ifishibilo ifingi ifya kwimita pakutendekelako fyapalana ne fyo mwingapitamo ilyo mili mukuya ku mweshi. [cite: 88] Banamayo bambi te kuti babe ne fishibilo fya ifumo maka maka nga ifumo linono. [cite: 89] Nga ca kuti mwalufya inshita yenu iya ku mweshi, lyena kuti mwapima ifumo. [cite: 90] Ici kuti caba ica kubalilapo ukuti waishiba ati lawimita. [cite: 91]",
-        "tips": "Nga ca kuti tamutendeke ukubomfya ifya kucincimusha umubili, moneni kuli dokota wenu pa kuti mumone ifyo mwingapanda amano. [cite: 100] Vitamin yenu iya pa ntanshi ya mwana afwile ukukwata ukufika kuli 0.4 mg (micrograms 400) aya follic acid iya mu cifuba. [cite: 101] Ama vitamini aya pa ntanshi ilingi line yaba na 0.8 mg ukufika kuli 1 mg (amabumba 800 ukufika kuli 1milligram) aya follic acid kabili na kabili yalikwata iron iyingi. [cite: 102] Ifi fintu fyalicindama kuli imwe no mwana wenu.Na kabili mulefwaya ukucenjela pa lwa miti yalekanalekana iyo mwabomfeshe ilyo muli ne fumo. [cite: 103] Mufwile ukufwailisha kuli dokota wenu uwa kumusakamana ilyo tamulabomfya imiti iili yonse nelyo iya kulipilisha. [cite: 104]",
+        "tips": "Nga ca kuti tamutendeke ukubomfya ifya kucincimusha umubili, moneni kuli dokota wenu pa kuti mumone ifyo mwingapanda amano. [cite: 100] Vitamin yenu iya pa ntanshi ya mwana afwile ukukwata ukufika kuli 0.4 mg (micrograms 400) aya follic acid iya mu cifuba. [cite: 101] Ama vitamini aya pa ntanshi ilingi line yaba na 0.8 mg ukufika kuli 1 mg (amabumba 800 ukufika kuli 1milligram) aya follic acid kabili na kabili yalikwata iron iyingi. [cite: 102] Ifi fintu fyalicindama kuli imwe no mwana wenu. Na kabili mulefwaya ukucenjela pa lwa miti yalekanalekana iyo mwabomfeshe ilyo muli ne fumo. [cite: 103] Mufwile ukufwailisha kuli dokota wenu uwa kumusakamana ilyo tamulabomfya imiti iili yonse nelyo iya kulipilisha. [cite: 104]",
         "plan": "Nga ca kuti inshita yenu yalicelwa nelyo nga ca kuti muli ne nshita iyalinga, kuti mwafwaya ukufwailisha pa ng’anda. [cite: 106] Nga ca kuti icafumamo cisuma, kuti mwaesha ukupanga inshita ya kulanshanya na dokota wa fya bumi, nangu ca kuti abasakamana ubumi abengi balalolela ukumona imwe ukufikila mwaba ne milungu 8 ukufika 12. [cite: 107] Kabili mulefwaya ukutendeka umubomfi wa fya bumi no kupingulapo uko mukakwata umwana wenu. [cite: 109]"
       }
     },
     {
       "week": 5,
       "baby_development": {
-        "length": "3 mm",
+        "length": "3mm",
         "weight": null,
         "summary": "Umwana wenu acili umunono nga nshi, ukupima amamilimita 3 mu butali. [cite: 124] Pali ino nshita, ubutali bwa mwana wenu bwapimilwe ukufuma ku cilongwe ca mutwe ukufika ku mpela ya mpela ya ku numa (CRL). [cite: 125] Umutima wa mwana obe uleuma umusango wa nshita, kabili imipangile iyo ikasanguka amenso na matwi filepangwa. [cite: 128] Iciputulwa ca mwana uuli mwi fumo na co citendeka ukupanga. [cite: 129]"
       },
@@ -75,35 +75,35 @@
     {
       "week": 6,
       "baby_development": {
-        "length": "19.05 mm",
+        "length": "5mm",
         "weight": null,
-        "summary": "Umwana wenu ali mupepi na mamilimita 19.05 mu butali. [cite: 149] Ukutunguluka kwa mapapa, insekete, impumi, no mona fyatendeke. Amabolu na mafuti ya maboko yakwata ifikuulwa ifyapala iminwe ne fikondo, Bongobongo aletwalilila ukupanga mu fiputulwa fya iko ifyafina. [cite: 150] Ultrasound wa mu vaginal kuti yakwata amaka ya kwishiba ukubebeta kwa mutima ukwaumfwika pali ino nshita. [cite: 151]"
+        "summary": "Umwana wenu ali mupepi na mamilimita 5 mu butali. [cite: 149] Ukutunguluka kwa mapapa, insekete, impumi, no mona fyatendeke. Amabolu na mafuti ya maboko yakwata ifikuulwa ifyapala iminwe ne fikondo, Bongobongo aletwalilila ukupanga mu fiputulwa fya iko ifyafina. [cite: 150] Ultrasound wa mu vaginal kuti yakwata amaka ya kwishiba ukubebeta kwa mutima ukwaumfwika pali ino nshita. [cite: 151]"
       },
       "maternal_changes": {
-        "body_changes": "Banamayo bamo abaimite kuti bamona ukuti balipokelele amapaundi ayanono pali ici cishinka, lintu bambi kuti bacefyako umubili. [cite: 144] Kuti mwatendeka ukumona ukwaluka mu mabele yenu ukusanshako ukufuuta, ukufiita kwa fipindami, no kufimba. [cite: 145] Na kabili kuti mwatendeka ukumfwa ubukali bwa mutima, icintu cimo icabako ilyo muli ne fumo.Uku kumona (ukutona kwa mulopa pa fya kufwala fya mu kati nelyo ipepala lya cimbusu pa numa ya kubomfya icimbusu) kuti fyakonkana no kukalipa kwa mumala. [cite: 146] Ici te mulandu wa kusakamana. Lelo, mukafwaya ukulolesha ukutona kwamulopa, lelo dokota wenu afyile aishiba pali ici.. Na kabili kuti mwafwaya ukulanshanya na dokota nga ca kuti umulopa ulafuma nga inshita ya kumweshi .Ici kuti caba cishibilo ca kuposa ifumo. [cite: 147]",
-        "tips": "Banamayo bamo balailishanya ukuti aba vitamini yabo yalabalenga ukulwala. Nga ca kutila mwapita muli ici, kuti mwafwaya ukunwa ne fya kulya nelyo ubushiku ilyo tamulalala.Nga ca kuti mwatwalilila ukukwata amafya na amavitamini yenu , lanshanyeni no dokuta wenu ilyo tamulafileka fyonse. [cite: 153]",
-        "plan": "Ukuishiba umusango wa mulopa obe no mulopa wa munyina mobe kwalicindama ilyo uli ne fumo.Umulopa wa muntu umo umo uwa misango ine iyakulisha . Type A, Type B, Type AB, Type O. [cite: 155, 156, 157, 158, 159] Calicindama ukwishiba umusango wa mulopa wenu pantu amafya kuti yacitika nga ca kuti nyina ali Rhneg kabili umwana ali bwino Rh-uwalinga. [cite: 161]"
+        "body_changes": "Banamayo bamo abaimite kuti bamona ukuti balipokelele amapaundi ayanono pali ici cishinka, lintu bambi kuti bacefyako umubili. [cite: 144] Kuti mwatendeka ukumona ukwaluka mu mabele yenu ukusanshako ukufuuta, ukufiita kwa fipindami, no kufimba. [cite: 145] Na kabili kuti mwatendeka ukumfwa ubukali bwa mutima, icintu cimo icabako ilyo muli ne fumo. Uku kumona (ukutona kwa mulopa pa fya kufwala fya mu kati nelyo ipepala lya cimbusu pa numa ya kubomfya icimbusu) kuti fyakonkana no kukalipa kwa mumala. [cite: 146] Ici te mulandu wa kusakamana. Lelo, mukafwaya ukulolesha ukutona kwamulopa, lelo dokota wenu afyile aishiba pali ici. Na kabili kuti mwafwaya ukulanshanya na dokota nga ca kuti umulopa ulafuma nga inshita ya kumweshi .Ici kuti caba cishibilo ca kuposa ifumo. [cite: 147]",
+        "tips": "Banamayo bamo balailishanya ukuti aba vitamini yabo yalabalenga ukulwala. Nga ca kutila mwapita muli ici, kuti mwafwaya ukunwa ne fya kulya nelyo ubushiku ilyo tamulalala. Nga ca kuti mwatwalilila ukukwata amafya na amavitamini yenu, lanshanyeni no dokuta wenu ilyo tamulafileka fyonse. [cite: 153]",
+        "plan": "Ukuishiba umusango wa mulopa obe no mulopa wa munyina mobe kwalicindama ilyo uli ne fumo. Umulopa wa muntu umo umo uwa misango ine iyakulisha. Type A, Type B, Type AB, Type O. [cite: 155, 156, 157, 158, 159] Calicindama ukwishiba umusango wa mulopa wenu pantu amafya kuti yacitika nga ca kuti nyina ali Rhneg kabili umwana ali bwino Rh-uwalinga. [cite: 161]"
       }
     },
     {
       "week": 7,
       "baby_development": {
-        "length": "2.54 cm",
+        "length": "1.3cm",
         "weight": null,
-        "summary": "Umwana wenu ali mupepi na masentimita 2.54 mu butali ukufika ku mpela ya uno mulungu kabili alepele ukucila pa cipimo. [cite: 173] Pali ino nshita, cila cilundwa cacindama catendeke ukupanga mu mubili uunono uwa nyukiliya. [cite: 174] Inkanda ne nkanda filepangwa, kabili ifipe fya ku menso no lulimi fyatendeke ukukula. [cite: 175] Amaboko ne fipimo fya ku makasa ilyo umushipa watendeka ukulungika. [cite: 176]"
+        "summary": "Umwana wenu ali mupepi na masentimita 1.3 mu butali ukufika ku mpela ya uno mulungu kabili alepele ukucila pa cipimo. [cite: 173] Pali ino nshita, cila cilundwa cacindama catendeke ukupanga mu mubili uunono uwa nyukiliya. [cite: 174] Inkanda ne nkanda filepangwa, kabili ifipe fya ku menso no lulimi fyatendeke ukukula. [cite: 175] Amaboko ne fipimo fya ku makasa ilyo umushipa watendeka ukulungika. [cite: 176]"
       },
       "maternal_changes": {
         "body_changes": "Ilyo muli ne fumo, umubili wenu ukakwata ukwaluka panono panono. [cite: 167] Tacayanguka ukuti abantu abamushinguluka kuti baishiba no kuti muli ne fumo pali ino nshita. [cite: 168] Kuti mwasanga ama paundi yakwelelako, lelo na kabili kuti mwacefyako umubili nga ca kuti mulekwata ubulwele bwa lucelo. [cite: 169] Ukucefyako umubili pakubalilapo te bwabipa, kabili mu milungu iinono, ifintu fikatendeka ukupilibuka ku lubali lumbi. [cite: 170] Na kabili kuti mwakwata ifishibilo fimbi ifya kwimita. [cite: 171]",
-        "tips": "Ukulya ifya kulya ifinono ilingi line. [cite: 179] Ukulya ifya kulya fya soda nelyo ifya kulya ifya pa maminiti 15 ilyo tamulabuuka mu nshita ya kasuba. [cite: 180] Pokeni ifya kulya ifingi, kabili mulelala akasuba . [cite: 181] Amalemoni nelyo umufuba,ulapwishako ukupopomenwa. [cite: 182] Ukutafuna kwa Ginger kuti kwaafwilisha mu pwishako ukupopomenwa. [cite: 183] Ukulya ifya kulya fya mucele. [cite: 184] Mwilakana ifya kulya nelyo ukulala pa numa ya kulya. [cite: 185] Mwipika nelyo ukulya ifya kulya fya nse (spicy) . [cite: 186] Mubomfye Vitamini B6 (50mg) cila bushiku. [cite: 187] Ipushe dokota pa lwa fya kunwa ifingafwa ukucefyako ukulwala kwa ulucelo. [cite: 188]",
+        "tips": "Ukulya ifya kulya ifinono ilingi line. [cite: 179] Ukulya ifya kulya fya soda nelyo ifya kulya ifya pa maminiti 15 ilyo tamulabuuka mu nshita ya kasuba. [cite: 180] Pokeni ifya kulya ifingi, kabili mulelala akasuba. [cite: 181] Amalemoni nelyo umufuba, ulapwishako ukupopomenwa. [cite: 182] Ukutafuna kwa Ginger kuti kwaafwilisha mu pwishako ukupopomenwa. [cite: 183] Ukulya ifya kulya fya mucele. [cite: 184] Mwilakana ifya kulya nelyo ukulala pa numa ya kulya. [cite: 185] Mwipika nelyo ukulya ifya kulya fya nse (spicy). [cite: 186] Mubomfye Vitamini B6 (50mg) cila bushiku. [cite: 187] Ipushe dokota pa lwa fya kunwa ifingafwa ukucefyako ukulwala kwa ulucelo. [cite: 188]",
         "plan": "Nga ca kuti tamwasalile dokota nelyo umubomfi wa bumi pali ino nshita, ni nshita ya kusalapo imo. [cite: 190]"
       }
     },
     {
       "week": 8,
       "baby_development": {
-        "length": "2.54 cm",
+        "length": "1.6cm",
         "weight": null,
-        "summary": "Ici cimenwa calicila panono ukucila pa masentimita 2.54 kabili cili mupepi no bukulu bwa bean. [cite: 207] Ifintu fyonse ifyaba mu muntu umukalamba nomba fyaba mu mwana wenu. Amatwi yaletwalilila ukupanga pa nse na mu kati. [cite: 208] Amafupa yatendeka ukukula, kabili imisipa kuti yasela. Iminwe ne fikondo ku makasa filekula inshita itali. [cite: 209] Ifintu fya ku cinso fya mwana wenu fyalitwalilila ukukula. Iciputulwa ca ku mpumi cilipo, kabili ifipimo fya menso nomba fyalikula sana. [cite: 210] Umucila wa mwana uuli mwi fumo na o ulepwa, kabili umubili wa mwana obe uletendeka ukulungika. [cite: 211] Nangu ca kuti gender wa mwana wenu walishininkishiwa kale, ifipe fya ku nse ficili filepangwa kabili te kuti fimoneke bwino bwino. [cite: 212]"
+        "summary": "Ici cimenwa calicila panono ukucila pa masentimita 1.6 kabili cili mupepi no bukulu bwa bean. [cite: 207] Ifintu fyonse ifyaba mu muntu umukalamba nomba fyaba mu mwana wenu. Amatwi yaletwalilila ukupanga pa nse na mu kati. [cite: 208] Amafupa yatendeka ukukula, kabili imisipa kuti yasela. Iminwe ne fikondo ku makasa filekula inshita itali. [cite: 209] Ifintu fya ku cinso fya mwana wenu fyalitwalilila ukukula. Iciputulwa ca ku mpumi cilipo, kabili ifipimo fya menso nomba fyalikula sana. [cite: 210] Umucila wa mwana uuli mwi fumo na o ulepwa, kabili umubili wa mwana obe uletendeka ukulungika. [cite: 211] Nangu ca kuti gender wa mwana wenu walishininkishiwa kale, ifipe fya ku nse ficili filepangwa kabili te kuti fimoneke bwino bwino. [cite: 212]"
       },
       "maternal_changes": {
         "body_changes": "Nangu ca kutila te kuti cimoneke kwati umubili wenu walipilibuka ukufuma ku nse, ukwaluka ukwafulilako kwacitike mu mubili obe onse. [cite: 201] Ilyo tamulakwata imita, icisa cenu cali mupepi no bukulu bwa cisa cenu, lelo nomba cili mupepi no bukulu bwa fisabo fya muolife. [cite: 202] Kuti mwamona ukwaluka mu mabele yenu na kabili. Kuti bacilapo ukutemwa kabili kuti baumfwa bwino. [cite: 203] Ici caliba fye bwino nga fintu umubili wenu ulepekanya ukukalipwa. [cite: 204] Ukupilibuka kumbi ukwacitike ukuti te kuti mwishibe ni co umusango wa mulopa wenu walikulilako pa ma peresenti 40 ukufika kuli 50. [cite: 205]",
@@ -114,64 +114,64 @@
     {
       "week": 9,
       "baby_development": {
-        "length": "4.24 cm",
-        "weight": "ounce",
-        "summary": "Umwana wenu ali mupepi no bukulu bwa muolife, ukupima amasentimita 4.24 ukufuma ku mutwe ukufika ku rump wakwe, kabili alepima iciputulwa ca ounce. [cite: 244] Umwana wenu atendeka ukumoneka nga muntu umunono ukufuma pa mucindo wa mwana uwa mu mufuko uwapwa mu mulungu 9. Ifibumba fya menso fyapangwa bwino bwino, fyalikanikwa, kabili fikafunguluka na kabili mu mulungu wa 28. Umubili wa mwana yonse, ukusanshako ne elbow, joint,knee, shoulder na wrist joints filebomba. [cite: 240] Umutima wa mwana wenu watendeke ukupema ubushiku bwa 24. Nomba umutima walipaatukana mu fipindami fine, kabili amavalvu yatendeke ukukula. [cite: 241] Umwana wenu kuti apanga icibokoshi kabili kuti atendeka ukufyompa umunwe wakwe. [cite: 242]"
+        "length": "4.24cm",
+        "weight": null,
+        "summary": "Umwana wenu ali mupepi no bukulu bwa muolife, ukupima amasentimita 4.24 ukufuma ku mutwe ukufika ku rump wakwe, kabili alepima iciputulwa ca ounce. [cite: 244] Umwana wenu atendeka ukumoneka nga muntu umunono ukufuma pa mucindo wa mwana uwa mu mufuko uwapwa mu mulungu 9. Ifibumba fya menso fyapangwa bwino bwino, fyalikanikwa, kabili fikafunguluka na kabili mu mulungu wa 28. Umubili wa mwana yonse, ukusanshako ne elbow, joint, knee, shoulder na wrist joints filebomba. [cite: 240] Umutima wa mwana wenu watendeke ukupema ubushiku bwa 24. Nomba umutima walipaatukana mu fipindami fine, kabili amavalvu yatendeke ukukula. [cite: 241] Umwana wenu kuti apanga icibokoshi kabili kuti atendeka ukufyompa umunwe wakwe. [cite: 242]"
       },
       "maternal_changes": {
         "body_changes": "Ne lyo line te kuti mumonekele ku bantu bambi ati muli nefumo, lelo mu kushininkisha mwatendeka ukumona ukwaluka ukwafulilako. [cite: 233] Kuti mwaumfwa ukupilibuka kwa mibele, ukukalipa kwa mutima, no kumfwa ukucilapo ukufiita. [cite: 234] Kuti mwacingilila ku kulya ifya kulya ifinono ubushiku bonse ukucila ukulya ifya kulya fitatu ifikulu. [cite: 237] Na kabili kuti mwacingilila ukukalipwa kwa mutima tekwesha ukulala pa numa ya kulya no kucingililwa ku fya kulya ifya nse (spicy) nelyo ifya mafuta. [cite: 238]",
         "tips": "Pali iyi nshita mu kwimita kwenu, kuti mwatendeka ukumfwa ukunaka ukucilapo. [cite: 246] Ici kuti caletwa no kwaluka kwa ma homoni, amafya ya kulaala ubushiku, nelyo ukulwala kwa mu ulucelo(morning sickness). [cite: 247] Ukukanalala bwino ubushiku kuti kwaba pa mulandu wa kukanakwata amaka ya kusanga icifulo icisuma nelyo ukufuma ku lwendo lwa taputapu ukuya ku cimbusu. [cite: 248] Nga ca kuti uli no bwafya bwa kulaala, kuti wafwaya ukutontonkanya pa kwalula ififulo fyobe ifya kulala. [cite: 249]",
-        "plan": "Nga ca kuti uli ne myaka ukucila pali 35 nelyo uli ne lyashi lya lupwa ilya bulwele bwa cifyalilwa pamo nga ubulwele bwa ku nsengo, lyena kuti wafwaya ukutontonkanya pa kumona umupandamano wa fya kufyalwa(genetic counselor) . [cite: 251] Landeni na dokota wenu pa lwa referral ukutuma nelyo ukukabila kwa kucita test ya chorionic villus sampling(CVS). [cite: 252]"
+        "plan": "Nga ca kuti uli ne myaka ukucila pali 35 nelyo uli ne lyashi lya lupwa ilya bulwele bwa cifyalilwa pamo nga ubulwele bwa ku nsengo, lyena kuti wafwaya ukutontonkanya pa kumona umupandamano wa fya kufyalwa(genetic counselor). [cite: 251] Landeni na dokota wenu pa lwa referral ukutuma nelyo ukukabila kwa kucita test ya chorionic villus sampling(CVS). [cite: 252]"
       }
     },
     {
       "week": 10,
       "baby_development": {
-        "length": "2 inches (5.08 cm)",
-        "weight": "7 grams",
-        "summary": "Umwana wenu alicila pa 2 inches (amasentimita 5.08 mu butali, mupepi no bukulu bwa lime, kabili amabimbi mupepi ne ciputulwa ca nshita (amagramu 7). [cite: 264] Iyi e mpela ya nshita ya kufyala no kutendeka kwa nshita ya mwana ilyo ifilundwa fya mwana wenu fyatwalilila ukukula no kukula. [cite: 265] Iciputulwa cikalamba ica fipindami fya mwana wenu (ukubikako ne mfyo, liver,kidney, bongobongo na ama lungs) filebomba lelo fikatwalilila ukukula mu nshita yonse iya ifumo yenu iyashala. [cite: 266] Umutwe wa mwana wenu uli no butali bwa mubili, kabili kuli ukubutuka mu mpumi ukusuminisha ukukula kwa bongobongo. [cite: 267] Iminwe tayaba iyalepa. Umwana ali no kumina amenshi ya ku mubili (amniotic fluids )no kupanta amakasa yakwe. [cite: 268]"
+        "length": "5.08cm",
+        "weight": "7g",
+        "summary": "Umwana wenu alicila pa 2 inches (amasentimita 5.08 mu butali, mupepi no bukulu bwa lime, kabili amabimbi mupepi ne ciputulwa ca nshita (amagramu 7). [cite: 264] Iyi e mpela ya nshita ya kufyala no kutendeka kwa nshita ya mwana ilyo ifilundwa fya mwana wenu fyatwalilila ukukula no kukula. [cite: 265] Iciputulwa cikalamba ica fipindami fya mwana wenu (ukubikako ne mfyo, liver, kidney, bongobongo na ama lungs) filebomba lelo fikatwalilila ukukula mu nshita yonse iya ifumo yenu iyashala. [cite: 266] Umutwe wa mwana wenu uli no butali bwa mubili, kabili kuli ukubutuka mu mpumi ukusuminisha ukukula kwa bongobongo. [cite: 267] Iminwe tayaba iyalepa. Umwana ali no kumina amenshi ya ku mubili (amniotic fluids )no kupanta amakasa yakwe. [cite: 268]"
       },
       "maternal_changes": {
         "body_changes": "Icisa(uterus) cenu calitwalilila ukukula, lelo mucili mulelanga ifingi pali ino nshita. [cite: 260] Banamayo bamo kuti baba abaiteyanya ukushimikilako bambi pa lyashi, lintu bambi kuti bacili baleipekanya ku cishinka ca kuti bali ne fumo. [cite: 261] Calicindama ukuba uwaisuka pa lwa mimwene yenu no mwinamwenu na kuli dokota wenu. [cite: 262]",
-        "tips": "Nangu ca kuti uli ne fumo, kuli imilimo yalekanalekana iyo wingasangwako ku kwikala mu musango uwamweo. [cite: 270] Nangu ca kuti wali uwacincila ilyo ushila imita nelyo iyo, lanshanyeni na dokota bobe pa lwa misango ya milimo iyalinga kuli iwe. [cite: 271] Ba dokota abengi balapanda amano ukwenda no kusamba pantu balabomba bwino nga nshi ifyo bengabomfya mu nshita yonse iya ifumo . [cite: 272]",
+        "tips": "Nangu ca kuti uli ne fumo, kuli imilimo yalekanalekana iyo wingasangwako ku kwikala mu musango uwamweo. [cite: 270] Nangu ca kuti wali uwacincila ilyo ushila imita nelyo iyo, lanshanyeni na dokota bobe pa lwa misango ya milimo iyalinga kuli iwe. [cite: 271] Ba dokota abengi balapanda amano ukwenda no kusamba pantu balabomba bwino nga nshi ifyo bengabomfya mu nshita yonse iya ifumo. [cite: 272]",
         "plan": "Ukutandalila kwenu ukwa bubili ukwa pa ntanshi ya kufyala kukacitika pa kati ka milungu 12 na 16. Mu nshita ya kutandalila, dokota wenu kuti acita umulimo wa kumusuminisha ukumona umwana wenu pa muku wa kubalilapo. [cite: 274] Dokota wenu kuti abomfya umuti wa ku Doppler stethoscope pa kuti amone ukuti umwana wenu alipema fye bwino. [cite: 276]"
       }
     },
     {
       "week": 11,
       "baby_development": {
-        "length": "2 1/2 inches (6.35 cm)",
-        "weight": "14.17 grams",
-        "summary": "Umwana wenu alicila pali 2 1⁄2 inches(amasentimita 6.35 )ayalepa ukufuma ku cilongwe ukufika ku rump (CRL) kabili ukupima iciputulwa ca nshita (amagramu 14.17) [cite: 289] Umutwe wa mwana obe ulelondolola mupepi na hafu wa butali bwa mutwe wakwe. [cite: 290] Iminwe yonse ibili yalipaatukena mu mulungu walenga 11. Inkanda ya mwana icili transparent, kabili amafupa yaletendeka ukukosa. [cite: 291] Iciputulwa ca ku nse ica kufyalilamo mupepi no kupangwa fyonse, kabili mu milungu iingi kuti mwaishiba nga ca kuti muli no mulumendo nelyo umukashana. [cite: 292] Kabili, nangu ca kuti te kuti muumfwe umwana wenu ale-enda, umwana wenu alibomba nga nshi(active) . [cite: 293]"
+        "length": "6.35cm",
+        "weight": "14.17g",
+        "summary": "Umwana wenu alicila pali 2 1⁄2 inches(amasentimita 6.35 )ayalepa ukufuma ku cilongwe ukufika ku rump (CRL) kabili ukupima iciputulwa ca nshita (amagramu 14.17) [cite: 289] Umutwe wa mwana obe ulelondolola mupepi na hafu wa butali bwa mutwe wakwe. [cite: 290] Iminwe yonse ibili yalipaatukena mu mulungu walenga 11. Inkanda ya mwana icili transparent, kabili amafupa yaletendeka ukukosa. [cite: 291] Iciputulwa ca ku nse ica kufyalilamo mupepi no kupangwa fyonse, kabili mu milungu iingi kuti mwaishiba nga ca kuti muli no mulumendo nelyo umukashana. [cite: 292] Kabili, nangu ca kuti te kuti muumfwe umwana wenu ale-enda, umwana wenu alibomba nga nshi(active). [cite: 293]"
       },
       "maternal_changes": {
         "body_changes": "Nangu ca kuti umwana wenu alekula bwangu bwangu mu kati ca icisa cenu, ukwaluka kwaishibikwa mu kumoneka kwenu ukwa ku mubili kuti kwacepa. [cite: 285] Lelo, banamayo bamo bamba ukwaluka mu nkanda shabo, mu fipimo fya ku makasa, na ku makasa, pamo nga ukufulilako kwa mishishi. [cite: 286] Ifi fimonwa nga fyalinga ilyo umuntu ali ne fumo. Ba dokota tabashininkishe bwino bwino umulandu ici cicitika lelo basumina ukuti ni pa mulandu wa kuti ukufulilako kwa ma homoni. [cite: 287]",
         "tips": "Banamayo abengi abaimite balikwata ifipusho ifingi pa lwa lwendo ilyo bali ne fumo. [cite: 295] Nga ca kuti tapali amafya ya kwimita ayaishibikwa nelyo ukusakamikwa pa lwa ifumo yenu, caliba icacingililwa ukupita inshita shonse ilyo muleyenda. [cite: 296] Inshita isuma iya kutandalila ilyo umuntu ali ne fumo ni mu nshita ya bubili iya mweshi. [cite: 297] Ici ni pa mulandu wa kuti mu milandu iingi mwapita mu bulwele bwa ku lucelo (morningsickness) ukufuma ku mweshi wa kubalilapo, kabili ni pa ntanshi ya fiputulwa fya ku numa ifya ifumo ilyo cilaba icakosa ukupitana. [cite: 298]",
-        "plan": "Nga ca kuti wali no kucula ku bulwele bwa lucelo (morningsickness) muli iyi milungu iingi iya kubalilapo iya ifumo, kuti limbi wacefyako umubili . [cite: 300] Takuli ukusakamikwa kwakabilwa; banamayo abengi balapokelela fye ama paundi 3 ukufika kuli 4 (1.3 ukufika kuli 1.8 amakilogalamu) mu nshita ya kubalilapo. [cite: 301] Fwayeni ifingi pa lwa kufina pa kusambilila ifyo mufwile ukusanga. [cite: 303]"
+        "plan": "Nga ca kuti wali no kucula ku bulwele bwa lucelo (morningsickness) muli iyi milungu iingi iya kubalilapo iya ifumo, kuti limbi wacefyako umubili. [cite: 300] Takuli ukusakamikwa kwakabilwa; banamayo abengi balapokelela fye ama paundi 3 ukufika kuli 4 (1.3 ukufika kuli 1.8 amakilogalamu) mu nshita ya kubalilapo. [cite: 301] Fwayeni ifingi pa lwa kufina pa kusambilila ifyo mufwile ukusanga. [cite: 303]"
       }
     },
     {
       "week": 12,
       "baby_development": {
-        "length": "3.15 inches (8 cm)",
-        "weight": "1 ounce (28 grams)",
-        "summary": "Umwana wenu ali 3.15 inches (amasentimita 8) mu butali kabili alema 1 ounce (mupepi na ma gram 28) pa mpela ya uno mulungu . [cite: 314] Uyu mulungu umwana wenu akatendeka uku kwata recognized appearance ifingi ifya kumoneka ifyaishibikwa ilyo amenso yalepalamina pamo kabili amatwi yalepalamina ku cifulo cakwe ica kulekelesha. [cite: 315] Amatumbo yakulile bwangu nga nshi ica kuti mu cine cine yafika ku cipimo ca muli umbilical cord, lelo bakatendeka ukubwelela mulumo. [cite: 316] Impyo(kidneys)nomba kuti yafumya imisu, kabili umubili wa bongobongo uletwalilila ukukula. [cite: 317] Umwana wenu kuti akula mu fisolobelo ifyakosa nga nshi pamo nga ukufyompa. [cite: 318]"
+        "length": "8cm",
+        "weight": "28g",
+        "summary": "Umwana wenu ali 3.15 inches (amasentimita 8) mu butali kabili alema 1 ounce (mupepi na ma gram 28) pa mpela ya uno mulungu. [cite: 314] Uyu mulungu umwana wenu akatendeka uku kwata recognized appearance ifingi ifya kumoneka ifyaishibikwa ilyo amenso yalepalamina pamo kabili amatwi yalepalamina ku cifulo cakwe ica kulekelesha. [cite: 315] Amatumbo yakulile bwangu nga nshi ica kuti mu cine cine yafika ku cipimo ca muli umbilical cord, lelo bakatendeka ukubwelela mulumo. [cite: 316] Impyo(kidneys)nomba kuti yafumya imisu, kabili umubili wa bongobongo uletwalilila ukukula. [cite: 317] Umwana wenu kuti akula mu fisolobelo ifyakosa nga nshi pamo nga ukufyompa. [cite: 318]"
       },
       "maternal_changes": {
-        "body_changes": "Icisa cenu cilatwalilila ukukula, kabili dokota wenu nomba kuti aumfwa mu fumo lyenu ilya panshi. [cite: 309] Futi apa taulekabila ifya kufwala fya pe fumo pali ino nshita, lelo kuti wamona ukuti ifyakufwala tafilelinga.Nga ca kuti iyi ni ifumo iyakonkapo, kuti mwafwaya ifya kufwala fya pe fumo bwangu ukucila uushaba ne fumo. [cite: 310] Kuti mwamona na kabili ukuti inkanda yenu ilealuka, ukusanshako ukufiita kwa pamenso. [cite: 311] Ifi fiputulwa ilingi line filapwa nelyo fyayanguka panuma fye ya kupapa. [cite: 312]",
-        "tips": "Banamayo abengi balanonkelamo ukufuma ku fya kucita ifya Kegel ilyo bacili balefyala, ilyo bali ne fumo, kabili pa numa ya kufyala. [cite: 320] Ukukansha kwa Kegel kulaafwa ukukosha imisipa ya mu ndofu(vaginal) . [cite: 321] Banamayo baimite abacita ifi fya kucincimusha umubili basangile ukuti cilaafwilisha ukufyala no kumfwila imisipa pa numa ya kufyala. [cite: 322]",
+        "body_changes": "Icisa cenu cilatwalilila ukukula, kabili dokota wenu nomba kuti aumfwa mu fumo lyenu ilya panshi. [cite: 309] Futi apa taulekabila ifya kufwala fya pe fumo pali ino nshita, lelo kuti wamona ukuti ifyakufwala tafilelinga. Nga ca kuti iyi ni ifumo iyakonkapo, kuti mwafwaya ifya kufwala fya pe fumo bwangu ukucila uushaba ne fumo. [cite: 310] Kuti mwamona na kabili ukuti inkanda yenu ilealuka, ukusanshako ukufiita kwa pamenso. [cite: 311] Ifi fiputulwa ilingi line filapwa nelyo fyayanguka panuma fye ya kupapa. [cite: 312]",
+        "tips": "Banamayo abengi balanonkelamo ukufuma ku fya kucita ifya Kegel ilyo bacili balefyala, ilyo bali ne fumo, kabili pa numa ya kufyala. [cite: 320] Ukukansha kwa Kegel kulaafwa ukukosha imisipa ya mu ndofu(vaginal). [cite: 321] Banamayo baimite abacita ifi fya kucincimusha umubili basangile ukuti cilaafwilisha ukufyala no kumfwila imisipa pa numa ya kufyala. [cite: 322]",
         "plan": "Pali ino nshita ni nshita iisuma iya kumona ifya kulya fyenu no kushininkisha ukuti imwe no mwana wenu mulepokelela ifya kulya fyonse ifyo mulefwaya. [cite: 324] Calicindama ukwishiba ukuti pa mulandu fye wa kuti uli ne fumo, ici tacikupeela ukuya ku ntanshi ku kulya fyonse ifyo ulefwaya. [cite: 325] Ukufina kufwile ukutekwa ukwabula ukupita mu mbali mu nshita yonse iye fumo. Kuti mwacingililwa ku kusanga ubukata bwacilapo ukupitila muli: Avoiding fast food/junk foods, Avoiding late-night snacks, Limiting fats and sweets. [cite: 326, 327, 328, 329]"
       }
     },
     {
       "week": 13,
       "baby_development": {
-        "length": "3.5 inches (9.5 cm)",
-        "weight": "1 1/4 ounces (35 grams)",
+        "length": "9.5cm",
+        "weight": "35g",
         "summary": "Mu mulungu wenu uwalenga ikumi na itatu uwa kwimita, umwana wenu ali mupepi na 3.5 inches (amasentimita 9.5) kabili alepima ama-awala 1 1⁄4 (mupepi na magramu 35). [cite: 345] Umutwe wa mwana obe nomba uli fye mupepi na 1/3 uwa mubili wakwe. [cite: 347] Ifishibilo fya minwe ifyaibela nomba fyasangwa pa fishinte fya minwe ya mwana wenu. [cite: 348] Iciputulwa ca kidney na urinary tract cilebomba bwino bwino, ica kuti umwana wenu ale-esha ukumina. [cite: 349] Kabili, icifimba inkanda ya mwana wenu ni nkanda iisuma, iyakunkuma iitwa lanugo. [cite: 350]"
       },
       "maternal_changes": {
-        "body_changes": "Kuti limbi tautendeke ukufwala ifya kufwala fya pe fumo, lelo nalimo walibika ifya kufwala kale pantu fyaikatisha nga nshi . [cite: 337] Ifishibilo fya kutambalika kuti fyamoneka pa fumo lyenu, amabele, ififuba. [cite: 338] Ukulwala kwenu ukwa lucelo kuti kwatendeka ukucepa pali ino nshita, lelo kuti mwaba no kubutauka kwa mutima ukwabipisha. [cite: 339] Na kabili kuti mwamona ukwaluka ukwapusana mu mabele yenu. [cite: 340] Pali ino nshita amabele yenu kuti yakula kabili kuti yaumfwa ukuti yali no mukaka, iyo iletwa ne misampi ya mamaisi ilyo yatendeka ukuipekanya ku kupanga umukaka. [cite: 341] Ukulundapo, umubili wa muntu utendeka ukupanga mu nshita ya cibili uwa mweshi , Ifikope e nshita ya kubalilapo iya mukaka wa ku mabele, kabili kuti yasokolwelwa ukufuma ku cifuba nga ca kuti yasansalikwa. [cite: 343]",
+        "body_changes": "Kuti limbi tautendeke ukufwala ifya kufwala fya pe fumo, lelo nalimo walibika ifya kufwala kale pantu fyaikatisha nga nshi. [cite: 337] Ifishibilo fya kutambalika kuti fyamoneka pa fumo lyenu, amabele, ififuba. [cite: 338] Ukulwala kwenu ukwa lucelo kuti kwatendeka ukucepa pali ino nshita, lelo kuti mwaba no kubutauka kwa mutima ukwabipisha. [cite: 339] Na kabili kuti mwamona ukwaluka ukwapusana mu mabele yenu. [cite: 340] Pali ino nshita amabele yenu kuti yakula kabili kuti yaumfwa ukuti yali no mukaka, iyo iletwa ne misampi ya mamaisi ilyo yatendeka ukuipekanya ku kupanga umukaka. [cite: 341] Ukulundapo, umubili wa muntu utendeka ukupanga mu nshita ya cibili uwa mweshi, Ifikope e nshita ya kubalilapo iya mukaka wa ku mabele, kabili kuti yasokolwelwa ukufuma ku cifuba nga ca kuti yasansalikwa. [cite: 343]",
         "tips": "Mupepi na 90% aba banamayo abaimite balakwata ifishibilo fya stretch marks. [cite: 352] Ukusenda ubukata pa cipimo ca kucefyako kuti kwacefyako ishuko lya ma stretch marks ukwamoneka, kabili cilaba ica bumi kuli imwe no mwana wenu uushafyalwa. [cite: 354] Ukukansha umubili no kubomfya amafuta aya kwata vitamini E na alphahydroxy acid na kabili kuti fyayafwa ukucingilila ifishibilo fya stretchmarks. [cite: 355] Moneni na dokota wenu ilyo tamulabomfya ifya ifuta ilya pa famasi ku kundapa ifishibilo fya stretchmarks. [cite: 357]",
         "plan": "Nga fintu banamayo bapwisha inshita ya kubalilapo, kuti bamona ukufulilako kwa libido (ukufwaya ukulungana benamwabo taputapu) Caliba icalinga ukuti abaupana baleipusha nga ca kuti ukulalana ilyo umuntu ali ne fumo kwaba ukwacingililwa. [cite: 360] Lelo, ukulalana kulingile ukucingililwa nga ca kuti: mwalikwatako history ya premature birth or labor, mwalikwatako history ya miscarriage, amenshi yenu ayaku cisa yatobeka, You experience unexplained vaginal bleeding or discharge, namukwata placenta previa or a very low-lying placenta, namukwata incompetent cervix, or your cervix has dilated, imwe olo abena mwenu mu na sexually transmitted disease. [cite: 363, 364, 365, 366, 367, 368, 369, 370]"
       }
@@ -179,8 +179,8 @@
     {
       "week": 14,
       "baby_development": {
-        "length": "4 inches (10 cm)",
-        "weight": "2 ounces (.05kg)",
+        "length": "10cm",
+        "weight": "0.05kg",
         "summary": "Umwana wenu nomba alicila pa 4inches (10 cm) mu butali kabili alema fye panono ukucila pali 2 ounce(.05kg). [cite: 381] Umwana wenu aletwalilila ukukula no kukula pali ino nshita. Amaboko ya mwana wenu yakatendeka ukulepa no kuba ayalinga sana ku mubili onse. [cite: 382] Liver catendeka ukupanga bile, lintu spleen yakwa namayo yatendeka ukupanga ama cell ya mulopa ayafiita. [cite: 383] Ukukula kwa bongobongo wa mwana wenu kulalenga imishipa ya ku cinso ukukula, ukufiita. Umwana wenu kuti aonka icikumo cakwe. [cite: 384]"
       },
       "maternal_changes": {
@@ -192,8 +192,8 @@
     {
       "week": 15,
       "baby_development": {
-        "length": "12 cm",
-        "weight": "2 ounces (57 grams)",
+        "length": "12cm",
+        "weight": "57g",
         "summary": "Pa mpela ya uno mulungu, umwana wenu akakwata amasentimita 12 mu butali kabili akalepa ama ounce 2 (amagramu 57). [cite: 413] Inkanda ya mwana wenu yalicepa nga nshi, kabili mu cine cine imishipa ya mulopa kuti yamonwa ukupitila mu nkanda. [cite: 414] Amatwi ya mwana wenu yaletwalilila ukukula pa nse kabili yalemoneka ayaishibikwa. [cite: 415] Ameso ya mwana wenu yaleya ku mpumi ukufuma ku mbali ya mutwe. [cite: 416] Amafupa ya mwana yatendeka ukukula, icalola mu kuti nga ca kuti bamupima x-ray, amafupa yali no kumoneka. [cite: 417] Abana aba myaka iyi na bo balimonwa baleonka ifikumo fyabo pa fikope fya ku nse. [cite: 418]"
       },
       "maternal_changes": {
@@ -205,8 +205,8 @@
     {
       "week": 16,
       "baby_development": {
-        "length": "13.5 cm",
-        "weight": "2.5 ounces (0.07 kg)",
+        "length": "13.5cm",
+        "weight": "0.07kg",
         "summary": "Pa mpela ya mulungu walenga 16, umwana wenu ali mupepi na masentimita 13.5 (CRL) kabili alefina ama ounce 2 1⁄2 (0.07 kg). [cite: 445] Umwana wenu alepekanya ukukula mu milungu iingi iyakonkapo. Umutwe wa mwana wenu waliimikwa nomba ukucila ifyo wali mu milungu yapitapo. [cite: 446] Amatwi na menso na yo yaba mu fifulo fya iko ifya kulekelesha, ica kuti umwana wenu alemoneka bwino. [cite: 447] Ifiputulwa ifingi ifya mubili ifyafina nafyo fyatendeka ukubomba, ukusanshako ifiputulwa fya mubili ifya mwana wenu ifya kusamba no kupita kwa mulopa. [cite: 448] Umutima wa mwana wenu ulapompa umulopa mupepi na malita 25 cila bushiku. [cite: 449]"
       },
       "maternal_changes": {
@@ -218,8 +218,8 @@
     {
       "week": 17,
       "baby_development": {
-        "length": "14.5 cm",
-        "weight": "4 ounces (.11 kg)",
+        "length": "14.5cm",
+        "weight": "0.11kg",
         "summary": "Umwana wenu alicilile panono pa masentimita 14 1⁄2 mu butali kabili alepele ama ounce 4 (.11 kg). [cite: 480] Umushipa wa mwana wenu taulekula fye lelo ulekula kabili ulekosa muli iyi milungu 23 iya kulekelesha. [cite: 481] Ukumfwa kwa mwana wenu na ko kulekula ilyo amatwi yapanga bwino bwino no kuya ku cifulo ca iko ica kulekelesha. [cite: 482] Ukulundapo, umwana wenu alitendeka ukupanga umubili wa mafuta nelyo uwa mafuta. [cite: 483] Amafuta na yo yalicindama mu kwafwa ukukonkanyapo ukutenta kwa mubili no kupanga ifya kulya. [cite: 484]"
       },
       "maternal_changes": {
@@ -231,8 +231,8 @@
     {
       "week": 18,
       "baby_development": {
-        "length": "16 cm",
-        "weight": "5.5 ounces (0.16 kg)",
+        "length": "16cm",
+        "weight": "0.16kg",
         "summary": "Umwana wenu nomba ali mupepi na masentimita 16 mu butali kabili alema ama ounce 5 1⁄2 (amakilogalamu 0.16). [cite: 506] Icipe ica kucingililamo ica kuti myelin citendeka ukupangwa ukushinguluka imishipa ya mwana wenu. [cite: 507] Uku kufimba kukatwalilila ukupangwa ukufika ku bushiku bwa kufyalwa kwa mwana wenu ubwa kubalilapo. [cite: 508] Nga ca kuti uli no mwanakashi umunono, ifipe fyakwe ifya ku nse ne cifuba fyalibikwa mu cifulo calinga. [cite: 509] Nga ca kuti bali no mwana mwaume umunono, ifilundwa fyakwe ifya ku nama kuti fyamonwa pa kufwailisha kwenu ukwakonkapo. [cite: 510]"
       },
       "maternal_changes": {
@@ -244,12 +244,12 @@
     {
       "week": 19,
       "baby_development": {
-        "length": "17.8 cm",
-        "weight": "7 ounces (0.20 kg)",
+        "length": "17.8cm",
+        "weight": "0.20kg",
         "summary": "Umwana wenu alikulile nga nshi muli iyi milungu 19 lelo acili ali mupepi na masentimita 17.8 mu butali kabili alepele ama ounce 7 (amakilogalamu 0.20). [cite: 541] Ilyo umwana wenu aletwalilila ukukula, ukukula ukucitika kwaba ukwalinga nga nshi. [cite: 543] Ku ca kumwenako, impyo shilepanga umulopa, kabili inkanda iletendeka ukumena pa mutwe wa mwana wenu. [cite: 544] Ukulundapo, ifiputulwa fya bongobongo ifibomba pa fyo umuntu aumfwa fyalicindama. [cite: 545] Nga ca kuti uli no mwana mwanakashi, alikwata kale amamilioni 6 ayapangwa mu fifuba fyakwe. [cite: 546]"
       },
       "maternal_changes": {
-        "body_changes": "Ukukalipa kwa mubili ukwashinguluka kulacitika sana mu nshita ya mweshi wa bubili uwa kufyala. [cite: 536] Ici cimonwa nga ubukali ubukalamba mu fumo nelyo mu cifulo ca ku nsengo ku lubali lumo nelyo bonse babili ilyo umushipa uwashinguluka uletambalala. [cite: 537] Ukukalipa kwa mishipa iyashinguluka kumonwa nge ciputulwa calinga ica ifumo ilyo umubili wenu ulepekanya ukukula kwenu . [cite: 539]",
+        "body_changes": "Ukukalipa kwa mubili ukwashinguluka kulacitika sana mu nshita ya mweshi wa bubili uwa kufyala. [cite: 536] Ici cimonwa nga ubukali ubukalamba mu fumo nelyo mu cifulo ca ku nsengo ku lubali lumo nelyo bonse babili ilyo umushipa uwashinguluka uletambalala. [cite: 537] Ukukalipa kwa mishipa iyashinguluka kumonwa nge ciputulwa calinga ica ifumo ilyo umubili wenu ulepekanya ukukula kwenu. [cite: 539]",
         "tips": "Abanakashi abengi abaimite balakwata ukupopomenwa. Ukupopomenwa ilyo uli ne fumo ilingi line kuletwa no kucefyako umulopa nelyo ukucepa kwa mulopa. [cite: 548] Nga mwalala, icifuba cenu cilalenga umulopa ukukosa pa mishipa iikalamba iya mulopa mu mubili wenu. [cite: 549] Ukucepa kwa mulopa ukwa ku nse kuti kwacefiwa nga mulelala ku lubali ukucila ku numa. [cite: 551] Ukucepa kwa mulopa pa mulandu wa kwikala kulacitika nga ca kuti waima bwangu ukufuma pa kwikala, ukufukama, nelyo ukufukama. [cite: 552]",
         "plan": "Nomba apo muli ne fumo, calicindama ukucenjela pa lwa miti iyo mulebomfya. [cite: 556] Tulepanda amano ukukanabomfya imiti iili yonse iya miti ikola ukwabula ukulanshanya na dokota wenu nelyo dokota wa miti ikola. [cite: 557] Imiti iingi iyo mwingatontonkanya ukuti tayakwata ububi nangu panono kuti yalenga imishipa ya mu cibelele ukubomba bwino iyo kuti yalenga umwana ukufuma mu fumo. [cite: 558]"
       }
@@ -257,8 +257,8 @@
     {
       "week": 20,
       "baby_development": {
-        "length": "19.7 cm",
-        "weight": "9 ounces (0.26 kg)",
+        "length": "19.7cm",
+        "weight": "0.26kg",
         "summary": "Umwana wenu ali mupepi na masentimita 19.7 mu butali kabili alepele mupepi na ma ounce 9 (amakilogalamu 0.26). [cite: 571] Umwana wenu alifimbwa ne cintu icabuuta icitwa vernix caseosa. Ici cintu cilafwilisha ukucingilila ulukanda lwa mwana wenu ukufuma ku kukalipwa ilyo ali mu menshi ya mwana. [cite: 572] Umwana wenu atendeka ukupanga meconium, icintu icafiita nelyo icafiita, icafiita ica kuti cikapanga umuputule wa kubalilapo uwa mwana wenu uwaonaika. [cite: 574]"
       },
       "maternal_changes": {
@@ -270,8 +270,8 @@
     {
       "week": 21,
       "baby_development": {
-        "length": "21.6 cm",
-        "weight": "0.34 kg",
+        "length": "21.6cm",
+        "weight": "0.34kg",
         "summary": "Umwana wenu alikula ukufika ku masentimita 21.6 mu butali kabili alepele amakilogalamu 0.34. [cite: 611] Amapindo ya menso ya mwana wenu yalipwisha ukupanga muli uyu mulungu, kabili ali uwapamfiwa nga nshi ukupitapita no kumina amenshi ya mu mwana. [cite: 612] Ilyo umwana wenu alemina amenshi ya mu mubili, umubili wa mwana uletwalilila ukukula. [cite: 614] Umwana wenu na kabili alepokelela ifya kulya fimo ifya caloric ukufuma ku menshi ya mu mwana. [cite: 615] Nga ca kuti umwana wenu mwanakashi, umubili wakwe walipangwa bwino bwino lelo ukatwalilila ukukula ukufika na lintu akafyalwa. [cite: 616]"
       },
       "maternal_changes": {
@@ -283,8 +283,8 @@
     {
       "week": 22,
       "baby_development": {
-        "length": "25 cm",
-        "weight": "14 ounces (0.4 kg)",
+        "length": "25cm",
+        "weight": "0.4kg",
         "summary": "Umwana wenu ali mupepi na masentimita 25 mu butali kabili alepele ama ounce 14 (.4 kg) yonse. [cite: 644] Umwana wenu alemoneka ngo mwana uwafyalwa nomba line lelo alicepa nga nshi. Ukutunguluka ukukalamba kukatwalilila ukucitika mu milungu 18 iileisa. [cite: 645] Inkanda ya mwana wenu ilamoneka iyakunkumuka, lelo ici cacitika pa mulandu wa kuti umwana wenu tacili nakwata umubili uwalinga uwa kuzusha inkanda. [cite: 646] Imilomo na yo iletendeka ukumoneka bwino. Ameso yalipangwa fyonse, lelo iris (iciputulwa ca menso ica mabala) na kabili tacikwata amalangi. [cite: 647] Ifipimo fya menso ne nkanda fyaba mu cifulo, kabili umubili wa muntu uletwalilila ukukula. [cite: 648]"
       },
       "maternal_changes": {
@@ -296,8 +296,8 @@
     {
       "week": 23,
       "baby_development": {
-        "length": "28 to 36 cm",
-        "weight": "0.45 kg",
+        "length": "28-36cm",
+        "weight": "0.45kg",
         "summary": "Umwana wenu nomba alefina amakilogramu 0.45 kabili alepa amasentimita 28 ukufika kuli 36. Umwana wenu atwalilila fye ukukula. [cite: 676] Mu milungu iili ku ntanshi, umwana wenu akatendeka ukukula. Lanugo, nelyo imishishi ifinono iyafimba umubili wa mwana wenu, kuti yafiita pali iyi nshita, ica kuti kuti yalamoneka pa ultrasound. [cite: 677] Kabili umwana wenu alemoneka kwati e lyo afyelwe fye. [cite: 678]"
       },
       "maternal_changes": {
@@ -309,8 +309,8 @@
     {
       "week": 24,
       "baby_development": {
-        "length": "32 cm",
-        "weight": "0.6 to 0.7 kg",
+        "length": "32cm",
+        "weight": "0.6-0.7kg",
         "summary": "Umwana wenu alepa amasentimita 32 kabili alefina amakilogramu 0.6 ukufika ku 0.7. [cite: 709] Ubongo bwa mwana wenu bulelunduluka sana pali ino nshita. Amangalo na yo yalapangwa, kabili amapapu yaleya yalekula sana kabili yalikosa. [cite: 710] Ifilundwa fya mu mubili ifitendeka ukupangwa pamo nga insandesande ishipya ishingapanga ifibomfiwa pa mushili. Ifintu ifibomba pa nshi Ici cifwile ukulenga amapoosa ya mu mwela ukufula bwangu. [cite: 712, 713]"
       },
       "maternal_changes": {
@@ -322,8 +322,8 @@
     {
       "week": 25,
       "baby_development": {
-        "length": "33 cm",
-        "weight": "0.7 to 0.8 kg",
+        "length": "33cm",
+        "weight": "0.7-0.8kg",
         "summary": "Umwana wenu pali ino nshita alepa amasentimita 33 kabili alefina amakilogramu 0.7 ukufika ku 0.8. [cite: 744] Nangu ca kuti umwana wenu te kuti amoneke sana, mu kupita kwa nshita alafuuta. [cite: 745] Ukucita ifi kukalenga umwana wenu ukumoneka uwabula ifimfulunganya. Nga ca kuti umwana wenu alikwata imishishi, kuti mwamona no kumonamo ifyo yaba pali iyi nshita. [cite: 746] Na lyo line, ilyo umwana afyalwa, kuti caaluka. [cite: 747]"
       },
       "maternal_changes": {
@@ -335,8 +335,8 @@
     {
       "week": 26,
       "baby_development": {
-        "length": "34 cm",
-        "weight": "0.9 kg",
+        "length": "34cm",
+        "weight": "0.9kg",
         "summary": "Umwana wenu alepa amasentimita 34 kabili alefina amakilogramu 0.9. Ukulunduluka kwa mwana pali iyi nshita kuti kwamoneka kwati te kwacindama, lelo kwalicindama sana ilyo umwana wenu aleipekanya ukufyalwa. [cite: 778] Insandesande sha mu matwi shilekula kabili shilelenga umwana wenu aleumfwa bwino nga aumfwa icongo. [cite: 779] Umwana wenu nao ukupitila mu kumina amniotic fluid iilenga amapuupu ukulakula. [cite: 780] Nga ca kuti muli no kukwata umwana umwaume, ninshi insandesande shakwe shalitendeka ukwingila mu mfyufyu. [cite: 781]"
       },
       "maternal_changes": {
@@ -348,8 +348,8 @@
     {
       "week": 27,
       "baby_development": {
-        "length": "35 cm",
-        "weight": "1 kg",
+        "length": "35cm",
+        "weight": "1kg",
         "summary": "Umwana wenu pali ino nshita alepa amasentimita 35 kabili alefina kilogramu umo. [cite: 807] Pa mpela ya mulungu walenga 11 amenso ya mwana wenu yalabombela pamo, lelo pa mpela ya mulungu walenga 27 ukufika ku walenga 28, umwana kuti ashilika amenso no kuyafunga. [cite: 808] Umwana wenu na o alikwata inshita ya kulaala no kubuuka. [cite: 809] Kuti cacitika ukuti umwana wenu aleshinguluka. Ici cifwile ukuba ca cifyalilwa kabili cifwile ukucitika ilingi line mu nshita ya ku mpela ya bufyashi ilyo umwana wenu alekula. [cite: 812]"
       },
       "maternal_changes": {
@@ -361,8 +361,8 @@
     {
       "week": 28,
       "baby_development": {
-        "length": "36 cm",
-        "weight": "1.13 kg",
+        "length": "36cm",
+        "weight": "1.13kg",
         "summary": "Umwana wenu alepa amasentimita 36 kabili alefina amakilogramu 1.13. [cite: 833] Ubongo bwa mwana wenu buletendeka ukukula kabili bulelunduluka. Ukufika pali ino nshita, bongobongo wa mwana wenu alemoneka fye bwino, lelo ukutendekela muli ino mulungu, bongobongo akwata ifilonda. [cite: 834] elyo utwishi twa bongobongo twatendeka ukufula sana. Na kabili imishishi ileya ilekula. [cite: 836] Ifinso na matako fyalimoneka, kabili imishishi ya mwana wenu yalilepa sana. [cite: 837] Umwana wenu na o atendeka ukulamoneka uwabuuta sana ilyo amafuta ayaba mwi samba lya ku mubili yatwalilila ukulakula. [cite: 838]"
       },
       "maternal_changes": {
@@ -374,8 +374,8 @@
     {
       "week": 29,
       "baby_development": {
-        "length": "37 cm",
-        "weight": "1.25 kg",
+        "length": "37cm",
+        "weight": "1.25kg",
         "summary": "Umwana wenu pali ino nshita alepima ukucila pa masentimita 37 kabili alefina amakilogramu 1.25. [cite: 865] Umwana wenu alekula bwangu pali ino nshita. Ukwabula no kutwishika, umwana wenu alitwalilila ukukula, kabili umutwe na o ulelunduluka. [cite: 866] Iminofu na mapapu na fyo filekula. [cite: 867] Mufwile ukushininkisha ukuti mulelya ifya kulya ifingi ifikwete protein, vitamini C, folic acid, iron, na calcium. [cite: 869]"
       },
       "maternal_changes": {
@@ -387,21 +387,21 @@
     {
       "week": 30,
       "baby_development": {
-        "length": "38.5 cm",
-        "weight": "1.4 kg",
+        "length": "38.5cm",
+        "weight": "1.4kg",
         "summary": "Umwana wenu pali ino nshita alikula ukufika na pa masentimita 38.5 (CHL) kabili alefina amakilogramu 1.4. [cite: 903]"
       },
       "maternal_changes": {
         "body_changes": "Nalimo kuti mwamona ukuti mu nshita ya ku mpela ya kufyala mulapoosa inshita iikalamba nga nshi. [cite: 894] Ici kuti cacitika maka maka nga ca kuti mulafilwa ukulaala ubushiku. [cite: 895] Mu myeshi itatu iya kubalilapo, kuti waumfwa ububi. Bamo pali imwe nalimo mwalimonapo ifi kale ilyo mwali pa bukulu. [cite: 898] E lyo kabili umubili wenu ulepanga utuma hormone utwingi utwingalenga ifilundwa fya mubili wenu ukuleka ukwenda. [cite: 899] Ici kuti calenga amakasa yenu ukulakulilako. Abanakashi bamo batila imishishi yabo ilakula sana ilyo bali pa bukulu. [cite: 900]",
-        "tips": "Ndemutasha pa fyo mwafishapo ukukwata ifumo! Nalimo kuti mwasanga umwana uyu mulungu. [cite: 1188] Sambilileni fimo ifingamwafwa ilyo mulepita mu nshita ya kupapa. [cite: 1189]",
-        "plan": null
+        "tips": "Abanakashi abengi pali iyi nshita ya bukulu balalanda ukuti umusana ulebakalipa sana. Ici cilaba pa mulandu wa kufina kwa mubili no kukula kwa mwana. Ukwikala no kwiminina bwino (proper posture) kuti kwacefyako ububi bwa musana ubo muleumfwa.",
+        "plan": "Iyi e nshita ya kutontonkanya pa fyo mwingacita pa kuti mwikala bwino ilyo mulelwala. Inshila shimo shisanshamo ukufyala ukwabula imiti (natural childbirth), imiti ya kucefya ububi iibomba pa ncende imo (local anesthesia, nga epidural nelyo spinal block), imiti ya narcotics, no kupema mu nshila iyaiteyanishiwa (patterned breathing)."
       }
     },
     {
       "week": 31,
       "baby_development": {
-        "length": "15.5 inches (39.4 cm)",
-        "weight": "3.5 to 4 pounds (1.6 to 1.8 kg)",
+        "length": "39.4cm",
+        "weight": "1.6-1.8kg",
         "summary": "Umwana acili alekula kabili nafika pali bainci 15 ╜ (39.4 cm) mukulepa elyo mukufina 3 ╜ ukufika pali 4 pounds (1.6 to 1.8 kg). [cite: 915, 916] Aleyakwata amafuta ayengi pankanda epakuti alemoneka nga akanya akafyalwa. [cite: 916] Umwana alina ukufininako pamilungu nyakonkapo pantu akanya kalingile ukufika pali ba paundi 7 ╜ (3.4 kg) elyo ubutali bainci 19 ukufika pali 21 (48.3 to 53.3 cm). [cite: 917]"
       },
       "maternal_changes": {
@@ -413,12 +413,12 @@
     {
       "week": 32,
       "baby_development": {
-        "length": "16 inches (40.6 cm)",
-        "weight": "4 to 4.5 pounds (1.8 to 2 kg)",
+        "length": "40.6cm",
+        "weight": "1.8-2kg",
         "summary": "Umwana nacila pali bainci 16 (40.6 cm) ukulepa elyo alefina ba paundi 4 na 4 ╜ (1.8 to 2 kg). [cite: 941] Umwana alekonkanyapo ukukula, amaala kuminwe nakutukondo yapangwa, Bapwapwa badabwa balekiluko lelo tabalepwilika. Icisuma cakutila umwana kwena napangika lelo amafupa tayalakosa. [cite: 942]"
       },
       "maternal_changes": {
-        "body_changes": "Pamulu wefumo, napalepa ukfika bainci basano ukucila umutoto pantu ifumo litali kanshi kuti mwashupikwa ukupema pamulandu wakuti umwana natininkisha pacifu camisu. [cite: 937] Kanshi kuti mwaumfwa umutima ukupya.Muleininako paundi umo cila mulungu, umulopa ,aufula ukufika nakuli 50%. [cite: 938] Uyu mulopa usuma pantu umbi ukasuuma pakupapa. [cite: 939]",
+        "body_changes": "Pamulu wefumo, napalepa ukfika bainci basano ukucila umutoto pantu ifumo litali kanshi kuti mwashupikwa ukupema pamulandu wakuti umwana natininkisha pacifu camisu. [cite: 937] Kanshi kuti mwaumfwa umutima ukupya. Muleininako paundi umo cila mulungu, umulopa ,aufula ukufika nakuli 50%. [cite: 938] Uyu mulopa usuma pantu umbi ukasuuma pakupapa. [cite: 939]",
         "tips": "Ngacakutila uleumfwa ukutintika, cita ifi: Cinja apoli, iminia, endako, ikala atemwa sendama, Kasambe amenshi ayakaba pakashita akalinga, Kwako inkombo shamenshi pantu limo kukanakwata amenshi mumubili ekulenga, Nwako ulukombo lwamukaka. [cite: 944, 946, 947, 948, 949]",
         "plan": "Bushe mwalisala ukusunga umulopa wamumutoto wamwana? Ilingi uyumulopa nobula balaposa lelo uyu mulopa uposha fimofine nobumfyompo mumungololo nokucilapo. [cite: 954] Ebeni abasambilila bamwafwe ngamwasala ukusunga. Ukwakusungila kusuma mukucingilila amalwele yakuntanshi niku Caring Cryo Partnership. [cite: 955]"
       }
@@ -426,8 +426,8 @@
     {
       "week": 33,
       "baby_development": {
-        "length": "16.5 inches (42 cm)",
-        "weight": "4.5 to 5 pounds (2 to 2.3 kg)",
+        "length": "42cm",
+        "weight": "2-2.3kg",
         "summary": "Umwana nafika pali bainci 16 ╜ (42 cm) ubutali nokufina 4 ╜ nangula bapaundi 5 (2 to 2.3 kg). [cite: 968] Inkanda yakwe kuti yaleka ukumoneka iyakashikaila kabili iyanyala atemwa iyamikone. [cite: 969] Alafuta yacili yalingila panshi yankanda yamwana. Amafupa nayamba ukukosa lelo amafupa yakumutwe yena nakalya pantu yalelolela akafyalwe elyo yakakose. [cite: 970]"
       },
       "maternal_changes": {
@@ -439,8 +439,8 @@
     {
       "week": 34,
       "baby_development": {
-        "length": "17.5 inches (44.5 cm)",
-        "weight": "5 to 5.5 pounds (2.3 to 2.5 kg)",
+        "length": "44.5cm",
+        "weight": "2.3-2.5kg",
         "summary": "Umwana apa napalamina kuli bainci 17 ╜ inches (44.5 cm) ubutali nokufina ba paundi 5 ukufika napali 5 ╜ (2.3 to 2.5 kg). [cite: 995] Yonse iyinshita, umwana nafusha amafuta nokukula bwino pantu eyalenga ukusunga bwino icikabilila atemwa ukutalala kwamubili panuma yakufyalwa. [cite: 996] Bongo bongo naifunguluka naba pwapwanabakula bwino. Abangalilan ubumi basosa ukutila kano wafisha imilungu 38 nangula ukufika kuli 40 lelo umwana napapene kuti apusuka nga alifyelwe. [cite: 997]"
       },
       "maternal_changes": {
@@ -452,25 +452,25 @@
     {
       "week": 35,
       "baby_development": {
-        "length": "17 to 18 inches (43.2 to 45.7 cm)",
-        "weight": "5.5 to 6 pounds (2.5 to 2.7 kg)",
+        "length": "43.2-45.7cm",
+        "weight": "2.5-2.7kg",
         "summary": "Umwana alakonkanyapo ukukula ukulingana na amainci 17 ukufika 18 (43.2 to 45.7 cm) mukulepa elyo kabili nokufina 5 ╜ to 6 ba paundi (2.5 to 2.7 kg). [cite: 1026] Uku ukukula nganshi kumonekela pa milungu amakumi yatatu na isano (35 weeks). [cite: 1027] Infyo shamwana shilakulilako, lifa nayo ilatampa ukubombela pa menshi. Pantu umwana nakula saana, akacinja imiselele pantu incende naimucepela ukwakuselela. [cite: 1028]"
       },
       "maternal_changes": {
         "body_changes": "Kukaba amainci 6 inches (15.2 cm) ukufuma pamutoto ukuyafika napabula. [cite: 1020] Pali iyinshita ninshita namwina ukufuma pali 24 ukupela pali bapaundi 29 (10.9 to 13.2 kg). [cite: 1021] Ngamwaumfwa ukupema kwashupa nipamulandu wakuti ubula nabufika panshi yambafu. [cite: 1022] Ilyo mwalapalamina kukupaapa, umwana akawila panshi emukuti nga akalumba panshi yacintu beta ukutila ifupa lyabwanakashi (pelvis) ecikalenga mukapemeko bwino. [cite: 1023] Uku ukupona ngakalumba kulabweshako imipemene isuma lelo kulaba ukuya sana kucimbusu pantu imisu shilafulilako. [cite: 1024]",
         "tips": "Mulingile ukutendeka ukufwaya dokota ulolesha pabaana pantu muli mukupaapa. [cite: 1031] Soseni na dokota wamafumo, nacimbusa, ulupwa atemwa ifibusa ukumona ngacakuila kuli balumbilishapo uyo baishiba. [cite: 1032]",
-        "plan": "Pali uyu mulungu nowalenga amakumi yatatu na mutanda, dokotala wenu kuti akabila ukulamumona cilamulungu mpaka mwapaapa.Kabili kuti amweba ukulapenda imipantile yamwana ngakabe tamulatampa. [cite: 1035] Pakupenda ukupanta, ishibeni ifi: Apante imiku ikumi limo muliba hawa babili (2 hours). Lembe imipantile pakapepa atemwa mukatabo. Ngatapantile imiku ikumi limo panuma yaba hawa babili, lolelenikopanono elyo mutampe nakabili. Ngatamumfwile ifili fyonse, ebeni dokota wenu. Imipantile ngayacepelako panuma yanshiku ishinono, ebeni dokota wenu. [cite: 1038, 1039, 1040, 1041, 1042, 1043]"
+        "plan": "Pali uyu mulungu nowalenga amakumi yatatu na mutanda, dokotala wenu kuti akabila ukulamumona cilamulungu mpaka mwapaapa. Kabili kuti amweba ukulapenda imipantile yamwana ngakabe tamulatampa. [cite: 1035] Pakupenda ukupanta, ishibeni ifi: Apante imiku ikumi limo muliba hawa babili (2 hours). Lembe imipantile pakapepa atemwa mukatabo. Ngatapantile imiku ikumi limo panuma yaba hawa babili, lolelenikopanono elyo mutampe nakabili. Ngatamumfwile ifili fyonse, ebeni dokota wenu. Imipantile ngayacepelako panuma yanshiku ishinono, ebeni dokota wenu. [cite: 1038, 1039, 1040, 1041, 1042, 1043]"
       }
     },
     {
       "week": 36,
       "baby_development": {
-        "length": "17.5 to 19 inches (44.5 to 48.3 cm)",
-        "weight": "5.25 to 6.75 pounds (2.6 to 3.1 kg)",
+        "length": "44.5-48.3cm",
+        "weight": "2.6-3.1kg",
         "summary": "Umwana wenu nalimo alepa ama inches 17 1/2 to 19 (amasentimita 44.5 ukufika ku 48.3) kabili alefina 5 1/4 to 6 3/4 pounds( 2. 6 ukufika ku makilogramu 3.1). [cite: 1058] Imishishi ifinono (lanugo) iyakufimba pa mubili wa mwana wenu ileya ileya, pamo na vernix caseosa. [cite: 1059] Umwana wenu afwile ukuba ne mutwe pa nshi, lelo mufwile nga ca kuti umwana wenu tafikilepo pali iyi nshita, mwisakamana. [cite: 1062]"
       },
       "maternal_changes": {
-        "body_changes": "Umwana wenu atwalilila fye ukukula (pa kati ka gramu imo na hafu pa bushiku bumo), lelo imwe mufwile mulemona kwati mufwile ukucefyako ubulwele bwenu kuti mwamona nga ca kuti ubulwele bwenu bwayafya. [cite: 1050] Kuti mwamona kwati tapali incende. Umwana wenu afwile ukukula kabili nalimo kuti anaka pa mulandu wa kuti aleumfwa sana \" umukalamba \" , lelo muleibukisha ukuti nga papita inshita iitali, e lyo akaleka ukumfwa sana ubulanda. [cite: 1051] Kuti mwamona ukuti ukufupuka kwa Braxton Hicks kulafulilako. [cite: 1053]",
+        "body_changes": "Umwana wenu atwalilila fye ukukula (pa kati ka gramu imo na hafu pa bushiku bumo), lelo imwe mufwile mulemona kwati mufwile ukucefyako ubulwele bwenu kuti mwamona nga ca kuti ubulwele bwenu bwayafya. [cite: 1050] Kuti mwamona kwati tapali incende. Umwana wenu afwile ukukula kabili nalimo kuti anaka pa mulandu wa kuti aleumfwa sana \" umukalamba \", lelo muleibukisha ukuti nga papita inshita iitali, e lyo akaleka ukumfwa sana ubulanda. [cite: 1051] Kuti mwamona ukuti ukufupuka kwa Braxton Hicks kulafulilako. [cite: 1053]",
         "tips": "Nga ca kuti amabele yenu yalamulengesha ukumfwa ububi ubushiku, kuti cawama ukupoosa inshita ya kulaala muli bra ya ba namayo. [cite: 1068] Ama bra ya kukusha umwana yalaafwa sana no mwana wenu ilyo ashilafyalwa abafyalwa. [cite: 1069] Kuti baifwala na mu nshita ya kasuba nga ca kuti baleumfwa bwino. [cite: 1070]",
         "plan": "Ifyo Bamayo Balingile Ukubomfya: Kaadi ya kwafwilisha abalwele, Amapepala ya ku cinshu( breast pads), Ifyo ufwile ukufwala pa kubwelelamo ku ng'anda. Ifyacindama ku Mwana: Ifyo ufwile ukufwala pa kubwelelamo ku ng'anda, Amapeya ya bana abapya(diapers). [cite: 1073, 1074, 1075, 1076, 1079, 1082, 1083]"
       }
@@ -478,8 +478,8 @@
     {
       "week": 37,
       "baby_development": {
-        "length": "18 inches (45.7 cm)",
-        "weight": "2.7 to 3.2 kg",
+        "length": "45.7cm",
+        "weight": "2.7-3.2kg",
         "summary": "Umwana wenu napamo alepa amasentimita 45.7(18 inches ) kabili alefina 2.7 ukufika ku 3.2 kg). [cite: 1100] Nangu ca kutila umwana wenu kuti bamumona ukuti alifyalwa bwino nga papita umulungu umo, kuti cawama nga ca kuti mulemusunga bwino. [cite: 1101] Nga ca kuti umwana wenu taleikala pa mutwe, mulingile ukulanshanya na dokota wenu nelyo na bena mwenu pa fyo mwingacita pa kuti umwana wenu aleikala pa mutwe. [cite: 1103]"
       },
       "maternal_changes": {
@@ -491,8 +491,8 @@
     {
       "week": 38,
       "baby_development": {
-        "length": "17 to 20 inches (43.2 to 50.8 cm)",
-        "weight": "6.25 to 7.5 pounds (2.8 to 3.4 kg)",
+        "length": "43.2-50.8cm",
+        "weight": "2.8-3.4kg",
         "summary": "ukulepa pa kati ka ma inches 17 na 20 (43.2 ukufika kuli 50.8 cm) no kupima pa mapaundi 6 1⁄4 ukufika kuli 7 1⁄2 (2.8 ukufika kuli 3.4kg). [cite: 1132] Umwana wenu alatwalilila ukukula, lelo ifilundwa ifingi ifya mubili fyakula bomba. [cite: 1133] Icintu cimo fye icingafumamo, bongobongo wa mwana wenu na mapwapwa. Ifi filundwa fibili kuti fyalenga Pali iyi nshita ninshi tabalaingila mu nda, nangu ca kuti ilyo bacili balafyalwa, balaya balekula. [cite: 1134, 1135]"
       },
       "maternal_changes": {
@@ -504,8 +504,8 @@
     {
       "week": 39,
       "baby_development": {
-        "length": "18 to 20.5 inches (45.7 to 52 cm)",
-        "weight": "6.5 to 8 pounds (2.9 to 3.6 kg)",
+        "length": "45.7-52cm",
+        "weight": "2.9-3.6kg",
         "summary": "Umwana wenu pali ino nshita aliba na 18 to 20 1/2 inches ( masentimita 45.7 ukufika kuli 52) ubutali kabili ali mupepi na masentimita 6 1⁄2 ukufika kuli 8 ama paundi (2.9 ukufika ku 3.6 kg). [cite: 1172, 1173] Umwana wenu atwalilila ukukwata icilundwa ca mafuta mwi samba lya mubili wakwe. [cite: 1174] Cimbi icilenga ni co umwana wenu alishiba ifya kutekanishisha umubili wakwe. Umwana wenu na o atendeka ukumona ukupangamo insandesande(new skin cells) ishipya isha ku mubili mu kupyana insandesande isha kale isha ku mubili [cite: 1175, 1176]"
       },
       "maternal_changes": {
@@ -517,12 +517,12 @@
     {
       "week": 40,
       "baby_development": {
-        "length": "19 to 21 inches (48.3 to 53.3 cm)",
-        "weight": "6.75 to 10 pounds (3 to 4.5 kg)",
+        "length": "48.3-53.3cm",
+        "weight": "3-4.5kg",
         "summary": "Umwana wenu afwile ukuba nama inches 19 to 21 na ukulepa (amasentimita 48.3 ukufika ku 53.3) kabili afwile ukufina sana Ukufuma pali 6 3/4 to 10 pounds ( 3 to 4.5 kg). [cite: 1205, 1206] Amafupa ya mwana wenu yalikosa, ukufumyako fye amolu. [cite: 1207] Amafupa yafwile ukuba ayasuma kabili ayayanguka pa kuti ifilundwa fibe ifyapalana ilyo filepita inshila ya kuleseshamo. [cite: 1208] Umwana wenu akalakwata ifilundwa fibili pa mutwe, ifyo beta ati fontanelles. [cite: 1211]"
       },
       "maternal_changes": {
-        "body_changes": "Ilyo mulesunka umwana, umutwe wa mwana wenu ukatendeka ukumoneka ukupula mu mushili wenu. ukuisula pa nshita imo na imo. [cite: 1194] Ilyo umutwe wa mwana wenu ulelunduluka no kutendeka ukutamba, mukomfwa kwati umwana wenu ali mu cipatala, ukukaba nelyo ukukalipa, ilingi line bakwita ati \" icilindi ca mulilo \" . [cite: 1197] Ilyo line fye mwaumfwa ifi, Lekeni ukucincintila! [cite: 1198, 1199] Ukukalipa nelyo ukukalipa kuti kwashala fye inshita iinono kabili kuti kwalenga waumfwa kwati nakufwa. [cite: 1201]",
+        "body_changes": "Ilyo mulesunka umwana, umutwe wa mwana wenu ukatendeka ukumoneka ukupula mu mushili wenu. ukuisula pa nshita imo na imo. [cite: 1194] Ilyo umutwe wa mwana wenu ulelunduluka no kutendeka ukutamba, mukomfwa kwati umwana wenu ali mu cipatala, ukukaba nelyo ukukalipa, ilingi line bakwita ati \" icilindi ca mulilo \". [cite: 1197] Ilyo line fye mwaumfwa ifi, Lekeni ukucincintila! [cite: 1198, 1199] Ukukalipa nelyo ukukalipa kuti kwashala fye inshita iinono kabili kuti kwalenga waumfwa kwati nakufwa. [cite: 1201]",
         "tips": "Ilyo fye umwana afyalwa, bakamupima pa muku wa kubalilapo, APGAR. [cite: 1215] APGAR e nshila ya kupiminako bwangu ubumi bwa mwana uufyelwe. Ifisolobelo fyalembwa pa mineti imo na mamineti yasano aya mweo. [cite: 1219, 1220] Ifingakwafwa Ukucimfya Umubili Ukufwaya Ukupatikisha: Uleshintilila ku numa no kwesha ukuleka ukubutuka. Muleesha na maka yonse ukwangushako imicincili (muscles and perineal floor) ya mu kati ka mubili. Mulebomfya amaka yenu ku kupema sana. Lekeni ukufupuka( contractions) kwa mubili wenu ukucite imilimo yenu pali iyi nshita. [cite: 1222, 1223, 1224, 1226, 1227]",
         "plan": "Ilyo mwaile mu kumona ba mayo pa muku wa kulekeleshako, mufwile ukupekanya uku kusangwa kuli aya masambililo: Ukukaanaba na masakamika, Amniotic Fluid Index (AFI), Ulupapulo lwa sonogram ulwa biophysical profile. [cite: 1229, 1230, 1231, 1232] Aba kumubombela bakamweba ifyo mwingacita: Ukufilwa ukufyala pa nshita iyo ufwile ukufyalapo, Ukubikwamo umuti (nga ca kuti dokota alefwaya), Ukufyala umwana ukubomfya inshila ya kulepula. [cite: 1233, 1234, 1235, 1236]"
       }

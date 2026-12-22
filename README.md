@@ -386,7 +386,7 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 - **Ethics review.** No ethics committee approval was sought, because the content is built from simulated scenarios: the ECHO speakers acted out given scenarios, and the conversations are simulated. None of it comes from patients' own records.
 - **Contributions.** The [charter](CHARTER.md) does not accept personal, patient or user data of any kind, including de-identified conversations.
 - **Sensitive content.** Some conversations cover suicidal thoughts, postnatal depression, intimate partner violence, sexual assault, termination of pregnancy and pregnancy in children. Read these in full before use; see the [multi-turn README](data/conversations/multiturn/README.md).
-- **Known privacy issue.** One ECHO opener (`sft_gen_3d30ab3461`) names the speaker's town. Replace it with a general place name before training or redistribution.
+- **Place names.** Two ECHO openers named the speaker's town. The town was replaced with a general word ('muguta', in town) in the openers, the replies and the review notes. Hospitals and services are named only in general terms.
 
 Report a privacy concern to developers@dawa-health.com.
 
@@ -436,7 +436,7 @@ Those adapters were also trained on cervical cancer FAQs, on question-and-answer
 
 - **Added:** the cervical cancer FAQ in all seven languages (JSON and JSONL), including new Shona and Ndebele sets and a Tonga set converted from the translator's document; the 1,729 multi-turn conversations with a train/val/test split; the question-answering data; the benchmark; the charter, contributing guide and code of conduct.
 - **Pregnancy information:** Shona, Ndebele, Nyanja and Lozi rebuilt from the translators' source documents; Tonga and Bemba corrected in place; the baby-size error in weeks 6 to 8 fixed in every language and in the question-answering rows; empty fields filled with translations awaiting review; dataset name set to "Zambezi NLU".
-- **Multi-turn conversations:** clinician review of the 446 conversations with an AI protocol check (460 clinician reviewed in total, including every emergency conversation); four ECHO openers checked against the audio, one corrected; review notes restored after a find-and-replace error that had changed "check" to "Confirmed".
+- **Multi-turn conversations:** clinician review of the 446 conversations with an AI protocol check (460 clinician reviewed in total, including every emergency conversation); four ECHO openers checked against the audio, one corrected; town names removed from two openers; review notes restored after a find-and-replace error that had changed "check" to "Confirmed".
 - **Documentation:** authors' qualifications, ECHO source and licence, intended use, ethics and privacy, and this changelog.
 
 **1.0 (26 August 2025).** First release as the DawaMom NLP datasets: week-by-week pregnancy information in English, Shona, Ndebele, Nyanja, Tonga, Bemba and Lozi.

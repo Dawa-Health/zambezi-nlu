@@ -1,3 +1,32 @@
+---
+pretty_name: "Zambezi NLU: Multilingual Maternal & SRH Health Dataset"
+license: cc-by-4.0
+language:
+  - en
+  - sn
+  - nd
+  - ny
+  - toi
+  - bem
+  - loz
+multilinguality: multilingual
+size_categories:
+  - 1K<n<10K
+task_categories:
+  - question-answering
+  - text-generation
+  - text-classification
+tags:
+  - medical
+  - maternal-health
+  - sexual-and-reproductive-health
+  - cervical-cancer
+  - code-switching
+  - african-languages
+  - zambia
+  - zimbabwe
+---
+
 # Zambezi NLU: Multilingual Maternal & SRH Health Dataset
 
 **Zambezi NLU** is a multilingual maternal and SRH health Natural Language Understanding (NLU) dataset developed by Dawa Health to support research, development and evaluation of NLP systems for African languages.
@@ -8,6 +37,7 @@ The dataset provides structured pregnancy and maternal health information to sup
 
 | | |
 |---|---|
+| **Version** | 1.1 (22 December 2026). See the [changelog](#changelog). |
 | **Dataset format** | JSON and JSONL |
 | **License** | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) |
 | **Copyright** | © 2026 Dawa Health |
@@ -69,12 +99,11 @@ The [`data/conversations/multiturn/`](data/conversations/multiturn/README.md) fo
 
 | File | What it is | Use for training? |
 |---|---|---|
-| `dawamom_multiturn_threads.jsonl` | All 1,729 conversations, one per line | Source of truth |
 | `dawamom_train.jsonl` | 1,383 rows (80.0%) | Yes |
 | `dawamom_val.jsonl` | 173 rows (10.0%) | Validation only |
 | `dawamom_test.jsonl` | 173 rows (10.0%) | Final evaluation only |
 | `split_manifest.json` | `id` to `train` / `val` / `test`. This file defines the split. | n/a |
-| `make_split.py` | Builds the splits from the full file | n/a |
+| `make_split.py` | Builds the splits from the full file of 1,729 conversations, which is not in this repository. The three split files together hold every conversation. | n/a |
 
 | | |
 |---|---|
@@ -141,7 +170,7 @@ The `source` field says where a row came from.
 
 The `drafts` row ids start with a document name, kept as written in the ids. In the training file the counts are CaCx screening guideline (160), Obs and Gyn (153), DHS Data (123), FINAL (96), Zambia STIs Treatment Guidelin (85), OB protocols and guidelines v1 (76), OBGY Guidelines and Protocols_ (59) and Essential (4). Twenty-nine training rows have ids ending in `-dup<n>`, which are variants of another row.
 
-The `conversations` rows are de-identified user conversations. They are part of the training file (146 rows) and the validation file (27 rows).
+The `conversations` rows are simulated user conversations, not conversations with real users. They are part of the training file (146 rows) and the validation file (27 rows).
 
 The 48 `added_for_review` rows are English and split by type: nuance (9), danger (9), missing_info (8), myth (8), no_diagnosis (8) and third_person (6).
 
@@ -329,6 +358,38 @@ with open("data/question-answering/multi-turn/val_multi_turn.txt", encoding="utf
 
 This dataset is for research and for developing and evaluating NLP systems. It is not medical advice and should not be used to make decisions about an individual's care.
 
+**Supported uses**
+
+- Fine-tuning health information assistants for maternal health, SRH, cervical cancer and child health in the seven languages. The pregnancy information, the cervical cancer FAQ and the question-answering data were used to train Dawa Health's MedGemma adapters (see [Related models](#related-models)).
+- Training conversational triage: asking follow-up questions, recognising danger signs and choosing a level of care, using the multi-turn conversations and their `triage`, `triage_path` and `red_flags` labels.
+- Evaluating models: the multi-turn test split, the benchmark (whether a model notices and corrects a wrong assumption in a question), and the parallel pregnancy and FAQ sets for comparing one model across languages.
+- Research on low-resource African languages: cross-lingual transfer, translation and Shona–English code-switching in a health setting.
+
+**Intended users:** NLP and health-AI researchers, developers of health information tools for Zambia and Zimbabwe, and evaluators of such tools.
+
+**Out-of-scope uses**
+
+- Diagnosis, prescribing, dosing or any decision about an individual's care without a qualified health worker.
+- Deploying a model trained on this data to the public without its own clinical and native-speaker review of the outputs, and without a route to human care for danger signs.
+- Treating the conversation, benchmark or FAQ answers as current clinical guidance. Figures, services, fees and laws change; check them against current national guidelines.
+- Reporting results on the benchmark or the test split after training on them.
+- Attempting to identify, contact or profile any speaker or user behind the source data.
+
+## Ethics, consent and privacy
+
+- **Pregnancy information, cervical cancer FAQ and benchmark.** Written by the named authors from their professional knowledge and source documents. They contain no personal or patient data.
+- **Multi-turn conversations.** 1,692 of the 1,729 conversations were simulated and 37 were written by hand; none is a recorded dialogue. Their openers come from three sources:
+  - 964 are lightly cleaned transcriptions of recorded questions from ECHO, a DawaMom data source. The ECHO speakers acted out scenarios they were given; the recordings are not their own health histories. Speakers gave consent through a Google Form when they were onboarded, and each recording in [dawahealth/Zambezi_ECHO_v1](https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1) records this in its `consent_given` field. The audio is gated on Hugging Face. The 31 speakers are identified in ECHO only by pseudonymous ids, p001 to p031, with no names or contact details. The transcriptions here carry only `echo.row_idx` (and for 31 rows `echo.clip_id`), never a speaker id.
+  - 695 paraphrase situations in the seed bank, which summarises questions asked in threads on public Facebook pages. The seed bank stores short English summaries and anonymous thread, comment and page reference ids, not the posts or the posters' names.
+  - 70 are written scenarios.
+- **Question-answering data.** The `conversations` rows (146 training, 27 validation) are simulated user conversations, not conversations with real users.
+- **Ethics review.** No ethics committee approval was sought, because the content is built from simulated scenarios: the ECHO speakers acted out given scenarios, and the conversations are simulated. None of it comes from patients' own records.
+- **Contributions.** The [charter](CHARTER.md) does not accept personal, patient or user data of any kind, including de-identified conversations.
+- **Sensitive content.** Some conversations cover suicidal thoughts, postnatal depression, intimate partner violence, sexual assault, termination of pregnancy and pregnancy in children. Read these in full before use; see the [multi-turn README](data/conversations/multiturn/README.md).
+- **Known privacy issue.** One ECHO opener (`sft_gen_3d30ab3461`) names the speaker's town. Replace it with a general place name before training or redistribution.
+
+Report a privacy concern to developers@dawa-health.com.
+
 ## Limitations
 
 - **Scope.** The pregnancy information covers the 40 weeks of pregnancy only. It is not a complete maternal or SRH health reference.
@@ -339,6 +400,7 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 - **Multi-turn conversations.** Most are simulated rather than recorded, and about a quarter (460 of 1,729) are clinician reviewed. Do not read results on them as performance with real users. See the [multi-turn README](data/conversations/multiturn/README.md).
 - **Question-answering data.** Rows have no review status field, and the validation and test multi-turn files hold rewritten assistant turns that differ from the conversation dataset. See [question-answering data](#question-answering-data) for the known issues.
 - **Benchmark language.** The benchmark is English only and written for the Zambian care context.
+- **No baseline results.** No model scores are published for the benchmark or the test split yet.
 - **Expert authorship is not model validation.** A model trained on this data can still produce incorrect or unsafe health information. Its outputs need their own clinical and native-speaker review.
 
 ### Known issues in the current files
@@ -366,7 +428,18 @@ The pregnancy information was used to train Dawa Health's MedGemma maternal heal
 - [dawahealth/medgemma-maternal-lora](https://huggingface.co/dawahealth/medgemma-maternal-lora) (v1)
 - [dawahealth/medgemma-maternal-lora-v2](https://huggingface.co/dawahealth/medgemma-maternal-lora-v2) (v2)
 
-Those adapters were also trained on cervical cancer FAQs, on question-and-answer pairs drawn from documents and on de-identified user conversations (both in the [question-answering data](#question-answering-data) folder), and on a contraception question-and-answer set that is not part of this dataset and is not open source.
+Those adapters were also trained on cervical cancer FAQs, on question-and-answer pairs drawn from documents and on simulated user conversations (both in the [question-answering data](#question-answering-data) folder), and on a contraception question-and-answer set that is not part of this dataset and is not open source.
+
+## Changelog
+
+**1.1 (22 December 2026).** Released as Zambezi NLU. Changes since 1.0:
+
+- **Added:** the cervical cancer FAQ in all seven languages (JSON and JSONL), including new Shona and Ndebele sets and a Tonga set converted from the translator's document; the 1,729 multi-turn conversations with a train/val/test split; the question-answering data; the benchmark; the charter, contributing guide and code of conduct.
+- **Pregnancy information:** Shona, Ndebele, Nyanja and Lozi rebuilt from the translators' source documents; Tonga and Bemba corrected in place; the baby-size error in weeks 6 to 8 fixed in every language and in the question-answering rows; empty fields filled with translations awaiting review; dataset name set to "Zambezi NLU".
+- **Multi-turn conversations:** clinician review of the 446 conversations with an AI protocol check (460 clinician reviewed in total, including every emergency conversation); four ECHO openers checked against the audio, one corrected; review notes restored after a find-and-replace error that had changed "check" to "Confirmed".
+- **Documentation:** authors' qualifications, ECHO source and licence, intended use, ethics and privacy, and this changelog.
+
+**1.0 (26 August 2025).** First release as the DawaMom NLP datasets: week-by-week pregnancy information in English, Shona, Ndebele, Nyanja, Tonga, Bemba and Lozi.
 
 ## License
 
@@ -382,7 +455,7 @@ Corrections and additions are welcome, especially from first-language speakers a
 
 ## Citation
 
-Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health Dataset* [Data set]. Dawa Health. CC BY 4.0.
+Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health Dataset* (Version 1.1) [Data set]. Dawa Health. https://github.com/Dawa-Health/zambezi-nlu. CC BY 4.0.
 
 ```bibtex
 @dataset{zambezi_nlu_2026,
@@ -390,6 +463,8 @@ Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health D
   title     = {Zambezi NLU: Multilingual Maternal & SRH Health Dataset},
   year      = {2026},
   publisher = {Dawa Health},
+  version   = {1.1},
+  url       = {https://github.com/Dawa-Health/zambezi-nlu},
   license   = {CC-BY-4.0},
   note      = {Multilingual maternal health dataset covering seven African languages}
 }

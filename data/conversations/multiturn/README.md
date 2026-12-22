@@ -2,18 +2,17 @@
 
 1,729 multi-turn conversations (3 to 15 exchanges each) for fine-tuning a health information assistant for women and families who speak Shona, English, or a mix of both. The model covers pregnancy and birth, women's health, sexual and reproductive health (SRH), and children's health. It is not a doctor and cannot examine anyone.
 
-This README covers the multi-turn file and its train/val/test split. The single-exchange drafts, the seed bank and the de-identification tooling are described in the pilot README.
+This README covers the multi-turn conversations and their train/val/test split. The single-exchange drafts and the de-identification tooling are described in a separate pilot README, which is not part of this repository.
 
 ## Files
 
 | File | What it is | Use for training? |
 |---|---|---|
-| `dawamom_multiturn_threads.jsonl` | All 1,729 conversations, one per line. | Source of truth |
 | `dawamom_train.jsonl` | 1,383 rows (80.0%) | Yes |
 | `dawamom_val.jsonl` | 173 rows (10.0%) | Validation only |
 | `dawamom_test.jsonl` | 173 rows (10.0%) | Final evaluation only |
 | `split_manifest.json` | `id` to `train` / `val` / `test`. This file defines the split. | n/a |
-| `make_split.py` | Builds the splits from the full file. | n/a |
+| `make_split.py` | Builds the splits from the full file of 1,729 conversations, which is not in this repository. The three split files together hold every conversation. | n/a |
 
 The three split files together contain every row exactly once. If you edit a row, edit it in the full file and regenerate the splits from the manifest. Do not edit the split files by hand.
 
@@ -117,7 +116,7 @@ Report test results by topic and language, and treat topic-level scores for the 
 python3 make_split.py   # reads the full file, writes the three splits and split_manifest.json
 ```
 
-Needs `numpy` and `scikit-learn`. The script has the input path hard-coded at the top; edit `SRC`.
+Needs `numpy` and `scikit-learn`. The script has the input path hard-coded at the top; edit `SRC`. To rebuild the full file, concatenate the three split files.
 
 ## Review status
 

@@ -21,7 +21,7 @@ The dataset provides structured pregnancy and maternal health information to sup
 | Pregnancy information (JSON) | [`data/pregnancy/json/`](data/pregnancy/json/) | Week-by-week pregnancy information, one structured file per language |
 | Pregnancy information (JSONL) | [`data/pregnancy/jsonl/`](data/pregnancy/jsonl/) | The same content with one record per week (40 lines), one file per language |
 | Combined file | [`data/pregnancy/jsonl/combined_multilingual.jsonl`](data/pregnancy/jsonl/combined_multilingual.jsonl) | All seven languages in one JSONL file with one shared schema (280 lines) |
-| Cervical cancer FAQ | [`data/cervical-cancer/`](data/cervical-cancer/) | 100 English and 100 Bemba question-and-answer pairs in JSON/JSONL |
+| Cervical cancer FAQ | [`data/cervical-cancer/`](data/cervical-cancer/) | 100 question-and-answer pairs each in English, Bemba, Nyanja, Lozi, Shona and Ndebele, in JSON and JSONL |
 | Multi-turn conversations | [`data/conversations/multiturn/`](data/conversations/multiturn/README.md) | 1,729 multi-turn conversations (3 to 15 exchanges each) in Shona–English and English, with a train/val/test split |
 | Question-answering data | [`data/question-answering/`](data/question-answering/) | 1,865 train and 253 validation single-exchange rows in seven languages, plus revised multi-turn validation and test files (173 conversations each) |
 | Benchmark | [`data/benchmarks/`](data/benchmarks/README.md) | 821 assumptions from 657 questions on maternal health, SRH, cervical cancer and neonatal health, with veracity and assumption-type labels |
@@ -46,16 +46,16 @@ English terms inside the local-language text were kept on purpose, because speak
 
 ## Cervical cancer FAQ
 
-[`data/cervical-cancer/faq/`](data/cervical-cancer/faq/) contains the cervical-cancer FAQ data in English and Bemba. The English set has 100 question-and-answer pairs written for the Zambian care context, covering causes and HPV, vaccination, screening (Pap smear, VIA, HPV testing), diagnosis and staging, treatment, and prevention programmes.
+[`data/cervical-cancer/faq/`](data/cervical-cancer/faq/) contains the cervical-cancer FAQ data in English, Bemba, Nyanja, Lozi, Shona and Ndebele. The English set has 100 question-and-answer pairs written for the Zambian care context, covering causes and HPV, vaccination, screening (Pap smear, VIA, HPV testing), diagnosis and staging, treatment, and prevention programmes.
 
-The English JSONL and Bemba JSONL files use the same `id`, `audience`, `question`, and `answer` fields. The Bemba Python source remains in [`data/cervical-cancer/source/cervical_cancer_data_bemba.py`](data/cervical-cancer/source/cervical_cancer_data_bemba.py).
+The other sets are translations of the English set, with the same ids. The Bemba, Nyanja and Lozi sets were translated by first-language speakers. The Shona and Ndebele sets were translated with Claude, using the terms of the Shona and Ndebele pregnancy sets, and then checked and confirmed by the project team. Every language has a JSON file, with the questions grouped under `layman_questions` and `medical_professional_questions`, and a JSONL file with one pair per line and `id`, `audience`, `question` and `answer` fields. Both are generated from the Python sources in [`data/cervical-cancer/source/`](data/cervical-cancer/source/). Three answers are also drafts awaiting review: Bemba question 64, which had no answer, and the parts of Lozi questions 77 and 84 that the Lozi translation had left out.
 
 | | |
 |---|---|
-| Files | `cervical_cancer-faq.json` (English), `cervical_cancer-faq.jsonl` (English), `cervical_cancer-faq-bemba.jsonl` (Bemba) |
+| Files | `cervical_cancer-faq.json` and `.jsonl` (English), `cervical_cancer-faq-bemba.json` and `.jsonl` (Bemba), `cervical_cancer-faq-chinyanja.json` and `.jsonl` (Nyanja), `cervical_cancer-faq-lozi.json` and `.jsonl` (Lozi), `cervical_cancer-faq-shona.json` and `.jsonl` (Shona), `cervical_cancer-faq-ndebele.json` and `.jsonl` (Ndebele) |
 | Size | 100 question-and-answer pairs per language |
 | Audiences | `layman` (ids 1 to 50), `medical_professional` (ids 51 to 100) |
-| Language | English |
+| Languages | English, Bemba, Nyanja, Lozi, Shona, Ndebele |
 
 Unlike the benchmark, the FAQ can be used as training data.
 
@@ -330,7 +330,7 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 - **Scope.** The pregnancy information covers the 40 weeks of pregnancy only. It is not a complete maternal or SRH health reference.
 - **Topic gaps.** Not every locally important topic is covered in every language. For example, malaria prevention, HIV testing and preeclampsia were not found in the Bemba set.
 - **Parallel, not identical.** Each language set was written by its own authors, so content and wording differ between languages. The sets are not sentence-aligned translations. The `length` and `weight` fields use the same figures in every language, but the text may give a figure in other units or as a range.
-- **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. The cervical cancer FAQ and the benchmark are English only. The multi-turn conversations cover Shona–English and English only. The QnA folder has single-exchange rows in all seven languages, but English makes up 1,067 of its 1,865 training rows, and the `drafts` and `added_for_review` rows are English only.
+- **Question-and-answer data.** The pregnancy information is structured prose, not question-and-answer pairs. The cervical cancer FAQ is in six languages but not Tonga, and the benchmark is English only. The multi-turn conversations cover Shona–English and English only. The QnA folder has single-exchange rows in all seven languages, but English makes up 1,067 of its 1,865 training rows, and the `drafts` and `added_for_review` rows are English only.
 - **Cervical cancer FAQ.** The answers are short summaries. Figures and guideline references in them, such as incidence statistics and screening intervals, reflect the sources available when they were written and may be out of date. Check them against current national guidelines before relying on them.
 - **Multi-turn conversations.** Most are simulated rather than recorded, and only a small share are clinician reviewed. Do not read results on them as performance with real users. See the [multi-turn README](data/conversations/multiturn/README.md).
 - **Question-answering data.** Rows have no review status field, and the validation and test multi-turn files hold rewritten assistant turns that differ from the conversation dataset. See [question-answering data](#question-answering-data) for the known issues.

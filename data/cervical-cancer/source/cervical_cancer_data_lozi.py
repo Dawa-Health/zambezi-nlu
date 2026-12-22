@@ -384,7 +384,7 @@ cervical_cancer_data_lozi = (
 "*Question 77:*\n"
 "-  Hybrid digital ni human model likona kutusa cwani linepo zakalafo?\n"
 '''Answer    
-    - Hybrid model ikopanyanga litusiso zeka kanenga ni zibo akupanga fa moya mwa sepo yakuli kiwena unosi uambola niyona. \n\n''',
+    - Hybrid model ikopanyanga litusiso zeka kanenga ni zibo akupanga fa moya mwa sepo yakuli kiwena unosi uambola niyona. Hybrid model i kopanya lisebelisezo za mwa kanenga (sina chatbots ze luta batu, ni AI ye tusa ku fumana butuku) ni sepo ni bulikani bwa batu (sina ba Community Health Workers). Ka nzila ye, i tusa ku fokolisa matata a mbali ya batu ba ba tokwa kalafo (demand side) ni a mbali ya ba ba fa kalafo (supply side). \n\n''',
 
 "*Question 78:*\n"
 "-  Kiafi matata abanga teni mwa kubukanyo ya litaba zebutokwa mane nikubona litaba za cervical cancer mwa linaha ze sinahane buipumaneli?\n"
@@ -419,7 +419,7 @@ cervical_cancer_data_lozi = (
 "*Question 84:*\n"
 "-  Kimifuta yemika mo zwalo ikona kuzusezwa teni ili yona hysterectomy?\n"
 '''Answer    
-    - Mwa cervical cancer kuzusa lilama zemu za zwalo kinto ye eziwa ahulu. Ibanga kuzusa zwalo nizemu zekwatuko ayona. \n\n''',
+    - Mwa cervical cancer kuzusa lilama zemu za zwalo kinto ye eziwa ahulu. Ibanga kuzusa zwalo nizemu zekwatuko ayona. Radical hysterectomy ki yona ye ezwa hañata: i zusa zwalo, mulomo wa zwalo, ni likalulo ze li bapile ni zona sina parametrium ni kalulo ya halimu ya nzila ya ku pepela (vagina). Simple hysterectomy i ezwa feela haiba cancer i sa li fa makalelo luli. \n\n''',
 
 "*Question 85:*\n"
 "-  Kibufi butokwa bwa maswaniso abizwa positron emission tomography(PET)scansbmwa kubona cancer?\n"

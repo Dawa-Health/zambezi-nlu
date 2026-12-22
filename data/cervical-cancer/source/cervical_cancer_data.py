@@ -48,7 +48,7 @@ cervical_cancer_data = (
 "*Question 10:*\n"
 "-  Can I prevent cervical cancer? \n"
 '''Answer    
-    - Yes, cervical cancer is a preventable cancer. The most effective way to prevent it is through primary prevention (HPV vaccination) and secondary prevention (regular screening tests like the Pap smear or VIA to detect and treat precancerous cells before they become cancer). \n\n'''
+    - Yes, cervical cancer is a preventable cancer. The most effective way to prevent it is through primary prevention (HPV vaccination) and secondary prevention (regular screening tests like the Pap smear or VIA to detect and treat precancerous cells before they become cancer). \n\n''',
 
 "*Question 11:*\n"
 "-  What is the HPV vaccine? \n"
@@ -98,7 +98,7 @@ cervical_cancer_data = (
 "*Question 20:*\n"
 "-  How is cervical cancer diagnosed? \n"
 '''Answer    
-    - After an abnormal screening result, a doctor will perform a colposcopy to examine the cervix more closely. During this procedure, a small tissue sample (biopsy) will be taken. This sample is sent to a lab to be examined for cancer cells, which confirms the diagnosis. \n\n'''    
+    - After an abnormal screening result, a doctor will perform a colposcopy to examine the cervix more closely. During this procedure, a small tissue sample (biopsy) will be taken. This sample is sent to a lab to be examined for cancer cells, which confirms the diagnosis. \n\n''',
 
 "*Question 21:*\n"
 "-  What are the different stages of cervical cancer? \n"
@@ -148,7 +148,7 @@ cervical_cancer_data = (
 "*Question 30:*\n"
 "-  Can I get screened while pregnant? \n"
 '''Answer    
-    - If you are due for a screening, you will usually be advised to wait for 12 weeks after giving birth. You should consult with your doctor. \n\n'''
+    - If you are due for a screening, you will usually be advised to wait for 12 weeks after giving birth. You should consult with your doctor. \n\n''',
 
 "*Question 31:*\n"
 "-  What should I do if my partner has HPV? \n"
@@ -198,7 +198,7 @@ cervical_cancer_data = (
 "*Question 40:*\n"
 "-  Are there different types of cervical cancer? \n"
 '''Answer    
-    - Yes. The two most common types are squamous cell carcinoma, which starts in the thin, flat cells on the outer part of the cervix, and adenocarcinoma, which starts in the gland cells that line the cervical canal. \n\n'''
+    - Yes. The two most common types are squamous cell carcinoma, which starts in the thin, flat cells on the outer part of the cervix, and adenocarcinoma, which starts in the gland cells that line the cervical canal. \n\n''',
 
 "*Question 41:*\n"
 "-  Does having HIV increase my risk of cervical cancer? \n"
@@ -248,7 +248,7 @@ cervical_cancer_data = (
 "*Question 50:*\n"
 "-  What are the statistics for cervical cancer in Zambia? \n"
 '''Answer    
-    - Zambia has the second-highest incidence of cervical cancer in the world. In 2022, there were 3,640 new cases and 2,285 deaths, meaning an average of 9 women were diagnosed and 6 died every day from the disease. The screening coverage is low, at around 33%. \n\n'''
+    - Zambia has the second-highest incidence of cervical cancer in the world. In 2022, there were 3,640 new cases and 2,285 deaths, meaning an average of 9 women were diagnosed and 6 died every day from the disease. The screening coverage is low, at around 33%. \n\n''',
 
 "*Question 51:*\n"
 "-  What are the current screening guidelines for cervical cancer in Zambia for different age groups? \n"
@@ -298,7 +298,7 @@ cervical_cancer_data = (
 "*Question 60:*\n"
 "-  What is the FIGO staging system for cervical cancer? \n"
 '''Answer    
-    - The International Federation of Gynecology and Obstetrics (FIGO) staging system is a standardized way to classify the extent of the cancer. Stage I is confined to the cervix, Stage II extends beyond the cervix but not to the pelvic wall, Stage III extends to the pelvic wall or lower vagina, and Stage IV involves the bladder, rectum, or distant organs. \n\n'''
+    - The International Federation of Gynecology and Obstetrics (FIGO) staging system is a standardized way to classify the extent of the cancer. Stage I is confined to the cervix, Stage II extends beyond the cervix but not to the pelvic wall, Stage III extends to the pelvic wall or lower vagina, and Stage IV involves the bladder, rectum, or distant organs. \n\n''',
 
 "*Question 61:*\n"
 "-  How does immunosuppression, particularly HIV, impact the progression of HPV infection to cervical cancer? \n"
@@ -348,7 +348,7 @@ cervical_cancer_data = (
 "*Question 70:*\n"
 "-  Describe the typical follow-up schedule for a patient who has completed cervical cancer treatment. \n"
 '''Answer    
-    - Patients are typically reviewed at 3-4 month intervals for the first year, then every 6 months for 5 years. After 5 years, they are seen annually. Follow-up includes physical exams and may include imaging or other tests to monitor for recurrence. \n\n'''
+    - Patients are typically reviewed at 3-4 month intervals for the first year, then every 6 months for 5 years. After 5 years, they are seen annually. Follow-up includes physical exams and may include imaging or other tests to monitor for recurrence. \n\n''',
 
 "*Question 71:*\n"
 "-  What are the signs and symptoms of a vesico-vaginal fistula, and what is its link to cervical cancer treatment? \n"
@@ -398,7 +398,7 @@ cervical_cancer_data = (
 "*Question 80:*\n"
 "-  What are the side effects of pelvic radiotherapy? \n"
 '''Answer    
-    - Side effects can include diarrhea, proctitis, cystitis, skin irritation (dermatitis), vaginal stenosis (narrowing), and dyspareunia (painful intercourse). Long-term effects can include chronic bowel and bladder issues and premature menopause. \n\n'''
+    - Side effects can include diarrhea, proctitis, cystitis, skin irritation (dermatitis), vaginal stenosis (narrowing), and dyspareunia (painful intercourse). Long-term effects can include chronic bowel and bladder issues and premature menopause. \n\n''',
 
 "*Question 81:*\n"
 "-  Discuss the importance of a patient's sexual history and number of partners in a clinical assessment. \n"
@@ -448,7 +448,7 @@ cervical_cancer_data = (
 "*Question 90:*\n"
 "-  Discuss the importance of psychological support for cervical cancer patients. \n"
 '''Answer    
-    - A diagnosis of cervical cancer can be emotionally devastating. Psychological support, including counseling and support groups, is vital to help patients cope with stress, anxiety, and depression related to their diagnosis, treatment, and its impact on their lives. \n\n'''
+    - A diagnosis of cervical cancer can be emotionally devastating. Psychological support, including counseling and support groups, is vital to help patients cope with stress, anxiety, and depression related to their diagnosis, treatment, and its impact on their lives. \n\n''',
 
 "*Question 91:*\n"
 "-  What are the logistical challenges of implementing a motorbike-based kit delivery for screening in rural areas? \n"

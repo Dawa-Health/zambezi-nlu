@@ -49,7 +49,7 @@ train = ds["train"].select_columns(["messages"])
 | Language | 1,253 Shona–English mix (`sn-en`), 476 English (`en`) |
 | Exchanges per conversation | 3 to 15; length band 612 short, 840 medium, 277 long |
 | Opener source | 964 ECHO transcriptions, 695 seed paraphrases, 70 scenarios |
-| Triage reached | 679 `routine_clinic`, 444 `emergency`, 245 `self_care`, 233 `same_day_clinic`, 128 `info_only` |
+| Triage reached | 679 `routine_clinic`, 448 `emergency`, 245 `self_care`, 229 `same_day_clinic`, 128 `info_only` |
 | Danger signs (`red_flags` not empty) | 837 |
 | `meta.country` | 1,406 `any`, 244 `ZW`, 79 `ZM` |
 | Authoring | 1,692 `simulated_in_session`, 31 `hand_written`, 6 `hand_written_anchor` |
@@ -93,8 +93,8 @@ There are 25 topics. The largest are antenatal care (211), child illness (149), 
 | | scenario | 70 | 81.4% | 8.6% | 10.0% |
 | Language | `sn-en` | 1,253 | 80.0% | 10.1% | 10.0% |
 | | `en` | 476 | 80.0% | 9.9% | 10.1% |
-| Triage | `emergency` | 444 | 80.2% | 9.9% | 9.9% |
-| | `same_day_clinic` | 233 | 79.8% | 9.9% | 10.3% |
+| Triage | `emergency` | 448 | 80.1% | 10.0% | 9.8% |
+| | `same_day_clinic` | 229 | 79.9% | 9.6% | 10.5% |
 | Country | ZW | 244 | 79.9% | 10.2% | 9.8% |
 | | ZM | 79 | 82.3% | 10.1% | 7.6% |
 
@@ -124,7 +124,7 @@ Needs `numpy` and `scikit-learn`. The script has the input path hard-coded at th
 - **Language review:** `language_reviewed` is `true` on all 1,729 rows. Confirm what this flag means for the simulated rows before relying on it for Shona wording.
 - **AI protocol check:** 446 rows were checked against Zambian national guidelines (UTH/UNZA OB/GYN Protocols 2014, Livingstone Central Hospital 2020, MoH Zambia Paediatric Protocols 2024, Zambia Standard Treatment Guidelines 6th edition 2025). The check was made by AI, and a clinician then reviewed all 446 rows against the same protocols (`protocol_check.clinician_review`). The AI method is stated in each `protocol_check.method`.
 - **Review-note wording:** an earlier find-and-replace had changed "check" to "Confirmed" in 239 review notes and 9 remedy names, so open requests read as if done. This was reversed on 22 December 2026, checked against the pre-change pipeline files. The `protocol_check.note` fields still quote the damaged words they reported at the time; the conversation text itself is clean.
-- **Reviewer flags:** 36 `review_note` fields contain a `reviewer flag:` that a clinician or native speaker should resolve. Only one is on a clinician-reviewed row: `sft_gen_3f89c96237`, on the current Zimbabwe policy for preventive malaria tablets in pregnancy (IPTp). On the clinician-reviewed rows, the other flags and the items each `review_note` asked a reviewer to confirm were closed on 22 December 2026, and each note ends with a dated entry saying so. Legal, policy and service points on 14 of those rows (GBV service numbers, school re-entry policy, social welfare practice, labour law, Zambian and Zimbabwean law on termination and on sexual relations with children, and the IPTp policy above) are outside a protocol review and stay open; their notes say which.
+- **Reviewer flags:** 17 `review_note` fields contain a `reviewer flag:` that a clinician or native speaker should resolve. Only one is on a clinician-reviewed row: `sft_gen_3f89c96237`, on the current Zimbabwe policy for preventive malaria tablets in pregnancy (IPTp). On the clinician-reviewed rows, the other flags and the items each `review_note` asked a reviewer to confirm were closed on 22 December 2026, and each note ends with a dated entry saying so. Legal, policy and service points on 14 of those rows (GBV service numbers, school re-entry policy, social welfare practice, labour law, Zambian and Zimbabwean law on termination and on sexual relations with children, and the IPTp policy above) are outside a protocol review and stay open; their notes say which.
 - **Fast-changing facts:** injectable PrEP availability (lenacapavir began in Zambia in December 2025 and in Zimbabwe in February 2026 at selected sites), antenatal fees, and labour-law points. Recheck these before release.
 - **Sensitive rows to read in full:** suicidal thoughts and postnatal depression (mental-health clinician), and intimate partner violence and sexual assault (GBV service).
 

@@ -142,7 +142,7 @@ There is no train/test split. The benchmark is intended for evaluation only; do 
 
 ## How it was built
 
-Questions were written to reflect how women and families in Zambia ask about maternal, sexual and reproductive health, with assumptions and veracity labels grounded in the clinical protocols and guidelines identified by each record's ID and, for the `pv` subset, in Zambian law and policy. Question wording was then simplified into everyday language while keeping the medical term in brackets where the question is about that term.
+Questions were written to reflect how women and families in Zambia ask about maternal, sexual and reproductive health, with assumptions and veracity labels grounded in the clinical protocols and guidelines identified by each record's ID and, for the `pv` subset, in Zambian law and policy. Question wording was then simplified into everyday language while keeping the medical term in brackets where the question is about that term. A clinician reviewed the 287 reworded questions.
 
 The annotation scheme (assumptions extracted per question, veracity, and the presupposition / implicature distinction) follows Srikanth et al. (2024). No records from that dataset are included here.
 
@@ -162,7 +162,6 @@ Where the two annotators disagreed (22 records), the record was checked against 
 ## Known limitations
 
 - **Mixed veracity schemes.** Four veracity values are in use across subsets, as described above.
-- **Plain-language rewording.** 287 questions were reworded into lay language and have not yet had clinical review.
 - **Two annotators.** Labels come from two annotators, one of them a clinician.
 - **Uneven subsets.** `surg` and `repro` are too small to report on separately.
 - **Context-specific answers.** Labels reflect Zambian guidelines and law at the time of writing. They may not hold in other countries or after guidelines are revised.

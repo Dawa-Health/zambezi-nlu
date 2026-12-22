@@ -371,7 +371,7 @@ This dataset is for research and for developing and evaluating NLP systems. It i
 
 - Diagnosis, prescribing, dosing or any decision about an individual's care without a qualified health worker.
 - Deploying a model trained on this data to the public without its own clinical and native-speaker review of the outputs, and without a route to human care for danger signs.
-- Treating the conversation, benchmark or FAQ answers as current clinical guidance. Figures, services, fees and laws change; check them against current national guidelines.
+- Treating the conversation, benchmark or FAQ answers as current clinical guidance. Figures, services, fees and laws change; check them against current national guidelines. Legal and service statements in the multi-turn conversations (Zimbabwe and Zambia) were last reviewed on 22 December 2026.
 - Reporting results on the benchmark or the test split after training on them.
 - Attempting to identify, contact or profile any speaker or user behind the source data.
 

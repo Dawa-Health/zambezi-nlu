@@ -70,7 +70,7 @@ There are 25 topics. The largest are antenatal care (211), child illness (149), 
 | `triage_path` | Triage level at each point of the conversation, in order (1 to 15 steps) |
 | `remedies` | Home remedies or practices mentioned, each labelled (`recommended`, `discourage`, `harmless_unproven`) |
 | `seed_ids`, `source_threads` | Seed-bank situations and Facebook threads the conversation was built from. Empty for ECHO and scenario rows without a seed. |
-| `echo` | For ECHO openers: `row_idx` in the ECHO recordings and how the opener was used (`first_user_turn_lightly_cleaned`). 31 rows also carry a `clip_id`. |
+| `echo` | For ECHO openers: `row_idx` in Zambezi_ECHO_v1 (965 rows) and how the opener was used (`first_user_turn_lightly_cleaned`). 31 rows also carry a `clip_id`. |
 | `opener_source` | `echo_transcription`, `seed_paraphrase` or `scenario` |
 | `country` | `any` unless the advice depends on national services, law or phone numbers (`ZW`, `ZM`) |
 | `authoring` | `simulated_in_session`, `hand_written`, `hand_written_anchor` |
@@ -137,20 +137,19 @@ Needs `numpy` and `scikit-learn`. The script has the input path hard-coded at th
 
 ## Source data licenses
 
-ECHO Readings (the source of the 964 echo_transcription openers): dawahealth/Zambezi_ECHO_v1 on Hugging Face, published by Dawa Health. It is a gated Shona–English code-switching speech dataset of maternal-health questions (audio plus transcriptions). The echo.row_idx and echo.clip_id fields in this dataset refer to it.
+ECHO (the source of the 964 echo_transcription openers) is a DawaMom data source. Dawa Health publishes the recordings as an audio speech-recognition (ASR) dataset on Hugging Face, [dawahealth/Zambezi_ECHO_v1](https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1): a gated Shona–English code-switching speech dataset of maternal-health questions (audio plus transcriptions). The echo.row_idx and echo.clip_id fields in this dataset refer to it.
 
-License: the dataset card text says Attribution-ShareAlike 4.0 (CC BY-SA 4.0), subject to the gated-access Terms and Conditions. The Hugging Face license tag on the dataset page reads cc-by-nc-sa-4.0 (NonCommercial). TODO: confirm which is correct before release. NonCommercial would limit commercial use of this dataset as well.
+License: Dawa Health, which owns ECHO, releases the ECHO transcriptions used in this dataset under CC BY 4.0, the license of this repository. The ECHO audio is not part of this release. It stays on Hugging Face under that dataset's own license and gated-access terms.
 DOI: 10.57967/hf/12316. Cite it, and the revision you used, when you use the 964 ECHO-derived rows.
-Row indexes: public Zambezi_ECHO_v1 has 468 rows, but echo.row_idx here runs from 0 to 964, and 496 rows use an index of 468 or higher. TODO: state which ECHO version or export row_idx refers to, so users can look up a row.
+Row indexes: echo.row_idx is the row's position (0 to 964) in Zambezi_ECHO_v1, which has 965 rows. Each of the 964 ECHO openers uses a different row; only row 592 is not used. Every opener can be looked up on Hugging Face by its row_idx.
 bibtex
 
 @misc{echo_recordings,
   title     = {Zambezi_ECHO_v1},
   author    = {Dawa Health},
-  year      = {TODO},
+  year      = {2026},
   publisher = {Hugging Face},
   doi       = {10.57967/hf/12316},
   url       = {https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1}
 }
 
-ShareAlike may apply to this dataset, because those 964 conversations open with a lightly cleaned ECHO transcription. Check with the ECHO data owners, or a lawyer, whether the license must carry over to this release. Also check whether the gated-access terms allow redistributing text derived from the recordings in a public repository.

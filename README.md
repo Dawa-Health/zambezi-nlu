@@ -88,7 +88,7 @@ The [`data/conversations/multiturn/`](data/conversations/multiturn/README.md) fo
 
 **Scope.** The multi-turn data covers Shona and English only, with no Ndebele, Bemba, Nyanja, Tonga or Lozi. 79 rows depend on Zambian services and 244 on Zimbabwean ones. The single-exchange rows in [question-answering data](#question-answering-data) cover all seven languages. See the [multi-turn README](data/conversations/multiturn/README.md) for the full field reference, split balance and known imbalances.
 
-**Source data.** 964 conversations open with a lightly cleaned transcription from [dawahealth/Zambezi_ECHO_v1](https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1) (DOI: 10.57967/hf/12316), a gated Shona–English speech dataset published by Dawa Health. Confirm that the licence and gated-access terms of that dataset are compatible with this release before redistributing those rows.
+**Source data.** 964 conversations open with a lightly cleaned transcription from ECHO, a DawaMom data source. The recordings are published by Dawa Health as an audio speech-recognition (ASR) dataset on Hugging Face: [dawahealth/Zambezi_ECHO_v1](https://huggingface.co/datasets/dawahealth/Zambezi_ECHO_v1) (DOI: 10.57967/hf/12316), a gated Shona–English dataset of maternal-health questions. Dawa Health releases the transcriptions in this repository under CC BY 4.0, like the rest of the dataset. The audio stays on Hugging Face under that dataset's own license and gated-access terms.
 
 ## Question-answering data
 
@@ -369,6 +369,8 @@ Those adapters were also trained on cervical cancer FAQs, on question-and-answer
 Copyright 2026 Dawa Health.
 
 This work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the dataset and the benchmark for any purpose, including commercially, provided you give appropriate credit, link to the license, and indicate if changes were made. See the [LICENSE](LICENSE) file for the full text.
+
+The license covers the ECHO transcriptions used in the multi-turn conversations. It does not cover the ECHO audio, which is published separately on Hugging Face under its own terms.
 
 ## Contributing
 

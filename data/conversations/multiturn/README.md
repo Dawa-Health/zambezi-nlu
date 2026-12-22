@@ -49,11 +49,11 @@ train = ds["train"].select_columns(["messages"])
 | Language | 1,253 Shona–English mix (`sn-en`), 476 English (`en`) |
 | Exchanges per conversation | 3 to 15; length band 612 short, 840 medium, 277 long |
 | Opener source | 964 ECHO transcriptions, 695 seed paraphrases, 70 scenarios |
-| Triage reached | 679 `routine_clinic`, 448 `emergency`, 245 `self_care`, 229 `same_day_clinic`, 128 `info_only` |
+| Triage reached | 679 `routine_clinic`, 449 `emergency`, 245 `self_care`, 228 `same_day_clinic`, 128 `info_only` |
 | Danger signs (`red_flags` not empty) | 837 |
 | `meta.country` | 1,405 `any`, 245 `ZW`, 79 `ZM` |
 | Authoring | 1,692 `simulated_in_session`, 31 `hand_written`, 6 `hand_written_anchor` |
-| Clinician reviewed | 524 (all 448 emergency) |
+| Clinician reviewed | 1,729 (all, including 449 emergency) |
 | AI protocol check present | 446 (442 pass, 4 not checkable), all clinician reviewed |
 
 There are 25 topics. The largest are antenatal care (211), child illness (149), pregnancy discomforts (121), SRH screening (113) and newborn (111). Ids starting `sft_mt_` are the 37 hand-written examples (6 anchors, 31 others); ids starting `sft_gen_` are simulated.
@@ -93,8 +93,8 @@ There are 25 topics. The largest are antenatal care (211), child illness (149), 
 | | scenario | 70 | 81.4% | 8.6% | 10.0% |
 | Language | `sn-en` | 1,253 | 80.0% | 10.1% | 10.0% |
 | | `en` | 476 | 80.0% | 9.9% | 10.1% |
-| Triage | `emergency` | 448 | 80.1% | 10.0% | 9.8% |
-| | `same_day_clinic` | 229 | 79.9% | 9.6% | 10.5% |
+| Triage | `emergency` | 449 | 80.0% | 10.2% | 9.8% |
+| | `same_day_clinic` | 228 | 80.3% | 9.2% | 10.5% |
 | Country | ZW | 244 | 79.9% | 10.2% | 9.8% |
 | | ZM | 79 | 82.3% | 10.1% | 7.6% |
 
@@ -120,7 +120,7 @@ Needs `numpy` and `scikit-learn`. The script has the input path hard-coded at th
 
 ## Review status
 
-- **Clinician review:** 524 conversations have `clinician_reviewed: true`. These are the 446 rows with an AI protocol check, which a clinician reviewed against the protocols on 22 December 2026, 14 other rows reviewed earlier, 4 rows raised to emergency triage and then read in full on 22 December 2026, and 60 rows read in full in a batch review on 22 December 2026. All 448 emergency conversations are clinician reviewed. The other 1,205 rows are drafts that have not been checked by a clinician, even though `status` is `final` on every row.
+- **Clinician review:** All 1,729 conversations have `clinician_reviewed: true`. These are the 446 rows with an AI protocol check, which a clinician reviewed against the protocols on 22 December 2026, 14 other rows reviewed earlier, 5 rows raised to emergency triage and then read in full on 22 December 2026, and 1,264 rows read in full in a batch review on 22 December 2026. All 449 emergency conversations are clinician reviewed.
 - **Language review:** `language_reviewed` is `true` on all 1,729 rows. Confirm what this flag means for the simulated rows before relying on it for Shona wording. Shona wording added or changed during the 22 December 2026 review (cleft lip, zumbani and "kuchekwa" rewrites, and corrected opener words) was checked by a Shona-speaking reviewer.
 - **AI protocol check:** 446 rows were checked against Zambian national guidelines (UTH/UNZA OB/GYN Protocols 2014, Livingstone Central Hospital 2020, MoH Zambia Paediatric Protocols 2024, Zambia Standard Treatment Guidelines 6th edition 2025). The check was made by AI, and a clinician then reviewed all 446 rows against the same protocols (`protocol_check.clinician_review`). The AI method is stated in each `protocol_check.method`.
 - **Review-note wording:** an earlier find-and-replace had changed "check" to "Confirmed" in 239 review notes and 9 remedy names, so open requests read as if done. This was reversed on 22 December 2026, checked against the pre-change pipeline files. The `protocol_check.note` fields still quote the damaged words they reported at the time; the conversation text itself is clean.

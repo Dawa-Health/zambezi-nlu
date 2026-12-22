@@ -405,10 +405,8 @@ Report a privacy concern to developers@dawa-health.com.
 
 ### Known issues in the current files
 
-In December 2026 the six translated sets were checked against the translators' source documents. Shona, Ndebele, Nyanja and Lozi were rebuilt from those documents, so their files now hold the full source text. Tonga and Bemba were corrected in place. The following points remain.
-
-- **Baby size in weeks 6 to 8.** The English app text that the translators worked from gives the baby's length as 19.05 mm in week 6, 2.54 cm in week 7 and a little over 2.54 cm in week 8. These are too large, and every translation copied them. All seven sets and the question-answering rows now give about 5 mm, 1.3 cm and 1.6 cm. The translators' documents still have the old figures.
-- **Translated from English.** Some fields are empty in the source documents and were filled with translations of the English text:
+- **Baby size in weeks 6 to 8 differs from the source documents.** All seven sets and the question-answering rows give the baby's length as about 5 mm in week 6, 1.3 cm in week 7 and 1.6 cm in week 8. The translators' source documents give 19.05 mm, 2.54 cm and a little over 2.54 cm, copied from the English app text they worked from; those figures are too large.
+- **Translated from English.** Some fields are empty in the source documents and hold translations of the English text:
   - Lozi: weeks 17 and 37 tips and one phrase in week 29, confirmed by a Lozi speaker.
   - Shona: week 37 tips.
   - Nyanja: week 1 plan, worded like the Nyanja week 2 plan.

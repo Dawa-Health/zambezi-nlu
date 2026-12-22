@@ -60,8 +60,8 @@ A question with several assumptions appears on several lines: 559 questions have
 
 | Value | Records | Meaning |
 |---|---|---|
-| `True` | 489 | The assumption is correct. |
-| `False` | 305 | The assumption is incorrect. |
+| `True` | 490 | The assumption is correct. |
+| `False` | 304 | The assumption is incorrect. |
 | `false_unsure` | 24 | The assumption is false or cannot be confirmed as true. Used in the `obgyn` subset only. |
 | `UNVERIFIABLE` | 3 | The sources neither confirm nor refute the assumption. Used in the `pv` subset only. |
 
@@ -86,11 +86,11 @@ The two annotators gave the same type for 799 of the 821 records (97.3%). The 22
 | `repro` | 1 | 1 | 1 | 0 | | Reproductive biology |
 | `gen` | 13 | 13 | 7 | 6 | | General emergencies: sepsis, clotting failure, wounds, fluid on the lungs |
 | `uth` | 46 | 46 | 22 | 24 | | Medical conditions in pregnancy and specialist obstetric care |
-| `stg` | 139 | 139 | 67 | 72 | | Antenatal care, labour, bleeding, pre-eclampsia, malaria, HIV and abortion care |
+| `stg` | 139 | 139 | 68 | 71 | | Antenatal care, labour, bleeding, pre-eclampsia, malaria, HIV and abortion care |
 | `zsti` | 45 | 126 | 89 | 37 | | Sexually transmitted infections in Zambia |
 | `whocx` | 49 | 128 | 88 | 40 | | Cervical cancer screening and treatment of pre-cancer |
 | `pv` | 24 | 28 | 9 | 16 | 3 `UNVERIFIABLE` | Termination of pregnancy law and access to family planning in Zambia |
-| **Total** | **657** | **821** | **489** | **305** | **27** | |
+| **Total** | **657** | **821** | **490** | **304** | **27** | |
 
 ### Sources: how to read the IDs
 
@@ -142,7 +142,7 @@ There is no train/test split. The benchmark is intended for evaluation only; do 
 
 ## How it was built
 
-Questions were written to reflect how women and families in Zambia ask about maternal, sexual and reproductive health, with assumptions and veracity labels grounded in the clinical protocols and guidelines identified by each record's ID and, for the `pv` subset, in Zambian law and policy. Question wording was then simplified into everyday language while keeping the medical term in brackets where the question is about that term.
+Questions were written to reflect how women and families in Zambia ask about maternal, sexual and reproductive health, with assumptions and veracity labels grounded in the clinical protocols and guidelines identified by each record's ID and, for the `pv` subset, in Zambian law and policy. Question wording was then simplified into everyday language while keeping the medical term in brackets where the question is about that term. A clinician reviewed the 287 reworded questions.
 
 The annotation scheme (assumptions extracted per question, veracity, and the presupposition / implicature distinction) follows Srikanth et al. (2024). No records from that dataset are included here.
 
@@ -162,7 +162,6 @@ Where the two annotators disagreed (22 records), the record was checked against 
 ## Known limitations
 
 - **Mixed veracity schemes.** Four veracity values are in use across subsets, as described above.
-- **Plain-language rewording.** 287 questions were reworded into lay language and have not yet had clinical review.
 - **Two annotators.** Labels come from two annotators, one of them a clinician.
 - **Uneven subsets.** `surg` and `repro` are too small to report on separately.
 - **Context-specific answers.** Labels reflect Zambian guidelines and law at the time of writing. They may not hold in other countries or after guidelines are revised.

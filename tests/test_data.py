@@ -36,6 +36,7 @@ def test_jsonl_parses(path):
         ("data/cervical-cancer/source/cervical_cancer_data_lozi.py", "cervical_cancer_data_lozi"),
         ("data/cervical-cancer/source/cervical_cancer_data_shona.py", "cervical_cancer_data_shona"),
         ("data/cervical-cancer/source/cervical_cancer_data_ndebele.py", "cervical_cancer_data_ndebele"),
+        ("data/cervical-cancer/source/cervical_cancer_data_tonga.py", "cervical_cancer_data_tonga"),
     ],
 )
 def test_cervical_cancer_faq_is_assigned_once(path, variable):

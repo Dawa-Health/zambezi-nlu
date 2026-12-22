@@ -54,8 +54,8 @@ train = ds["train"].select_columns(["messages"])
 | Danger signs (`red_flags` not empty) | 837 |
 | `meta.country` | 1,406 `any`, 244 `ZW`, 79 `ZM` |
 | Authoring | 1,692 `simulated_in_session`, 31 `hand_written`, 6 `hand_written_anchor` |
-| Clinician reviewed | 22 |
-| AI protocol check present | 446 (442 pass, 4 not checkable) |
+| Clinician reviewed | 460 |
+| AI protocol check present | 446 (442 pass, 4 not checkable), all clinician reviewed |
 
 There are 25 topics. The largest are antenatal care (211), child illness (149), pregnancy discomforts (121), SRH screening (113) and newborn (111). Ids starting `sft_mt_` are the 37 hand-written examples (6 anchors, 31 others); ids starting `sft_gen_` are simulated.
 
@@ -76,7 +76,7 @@ There are 25 topics. The largest are antenatal care (211), child illness (149), 
 | `authoring` | `simulated_in_session`, `hand_written`, `hand_written_anchor` |
 | `status`, `clinician_reviewed`, `language_reviewed` | Review state flags. See "Review status" below. |
 | `review_note` | What a clinician, lawyer or editor should check (625 rows) |
-| `protocol_check` | AI check against national guidelines (446 rows): `result`, `protocol`, `note`, `group`, `severity`, `method`, plus `previous`, `corrected` and `rechecked` where a row was corrected |
+| `protocol_check` | AI check against national guidelines (446 rows): `result`, `protocol`, `note`, `group`, `severity`, `method`, plus `previous`, `corrected` and `rechecked` where a row was corrected, and `clinician_review` with the date a clinician reviewed the row against the protocols |
 | `replaces` | Always `null` in this file |
 
 ## Train / val / test split
@@ -121,10 +121,11 @@ Needs `numpy` and `scikit-learn`. The script has the input path hard-coded at th
 
 ## Review status
 
-- **Clinician review:** only 22 conversations have `clinician_reviewed: true`. The rest are drafts that have not been checked by a clinician, even though `status` is `final` on every row.
+- **Clinician review:** 460 conversations have `clinician_reviewed: true`. These are the 446 rows with an AI protocol check, which a clinician reviewed against the protocols on 22 December 2026, and 14 other rows reviewed earlier. The other 1,269 rows are drafts that have not been checked by a clinician, even though `status` is `final` on every row.
 - **Language review:** `language_reviewed` is `true` on all 1,729 rows. Confirm what this flag means for the simulated rows before relying on it for Shona wording.
-- **AI protocol check:** 446 rows were checked against Zambian national guidelines (UTH/UNZA OB/GYN Protocols 2014, Livingstone Central Hospital 2020, MoH Zambia Paediatric Protocols 2024, Zambia Standard Treatment Guidelines 6th edition 2025). This is an AI check, not a clinician review. The method is stated in each `protocol_check.method`.
-- **Reviewer flags:** 49 `review_note` fields contain a `reviewer flag:` that a clinician or native speaker should resolve.
+- **AI protocol check:** 446 rows were checked against Zambian national guidelines (UTH/UNZA OB/GYN Protocols 2014, Livingstone Central Hospital 2020, MoH Zambia Paediatric Protocols 2024, Zambia Standard Treatment Guidelines 6th edition 2025). The check was made by AI, and a clinician then reviewed all 446 rows against the same protocols (`protocol_check.clinician_review`). The AI method is stated in each `protocol_check.method`.
+- **Review-note wording:** an earlier find-and-replace had changed "check" to "Confirmed" in 239 review notes and 9 remedy names, so open requests read as if done. This was reversed on 22 December 2026, checked against the pre-change pipeline files. The `protocol_check.note` fields still quote the damaged words they reported at the time; the conversation text itself is clean.
+- **Reviewer flags:** 39 `review_note` fields contain a `reviewer flag:` that a clinician or native speaker should resolve. Only one is on a clinician-reviewed row: `sft_gen_3f89c96237`, on the current Zimbabwe policy for preventive malaria tablets in pregnancy (IPTp). On the clinician-reviewed rows, the other flags and the items each `review_note` asked a reviewer to confirm were closed on 22 December 2026, and each note ends with a dated entry saying so. Legal, policy and service points on 14 of those rows (GBV service numbers, school re-entry policy, social welfare practice, labour law, Zambian and Zimbabwean law on termination and on sexual relations with children, and the IPTp policy above) are outside a protocol review and stay open; their notes say which.
 - **Fast-changing facts:** injectable PrEP availability (lenacapavir began in Zambia in December 2025 and in Zimbabwe in February 2026 at selected sites), antenatal fees, and labour-law points. Recheck these before release.
 - **Sensitive rows to read in full:** suicidal thoughts and postnatal depression (mental-health clinician), and intimate partner violence and sexual assault (GBV service).
 

@@ -37,7 +37,7 @@ The dataset provides structured pregnancy and maternal health information to sup
 
 | | |
 |---|---|
-| **Version** | 1.1 (22 December 2026). See the [changelog](#changelog). |
+| **Version** | 1.1 (23 December 2026). See the [changelog](#changelog). |
 | **Dataset format** | JSON and JSONL |
 | **License** | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) |
 | **Copyright** | © 2026 Dawa Health |
@@ -451,7 +451,7 @@ Every version is listed in the [changelog](#changelog). Older versions stay avai
 
 ## Changelog
 
-**1.1 (22 December 2026).** Released as Zambezi NLU. Changes since 1.0:
+**1.1 (23 December 2026).** Released as Zambezi NLU. Changes since 1.0:
 
 - **Added:** the cervical cancer FAQ in all seven languages (JSON and JSONL), including new Shona and Ndebele sets and a Tonga set converted from the translator's document; the 1,729 multi-turn conversations with a train/val/test split; the question-answering data; the benchmark; the charter, contributing guide and code of conduct.
 - **Pregnancy information:** Shona, Ndebele, Nyanja and Lozi rebuilt from the translators' source documents; Tonga and Bemba corrected in place; the baby-size error in weeks 6 to 8 fixed in every language and in the question-answering rows; empty fields filled with translations checked by first-language speakers; dataset name set to "Zambezi NLU".
@@ -485,6 +485,6 @@ Munzwa, T. K., et al. (2026). *Zambezi NLU: Multilingual Maternal & SRH Health D
   version   = {1.1},
   url       = {https://github.com/Dawa-Health/zambezi-nlu},
   license   = {CC-BY-4.0},
-  note      = {Multilingual maternal health dataset covering seven African languages}
+  note      = {Multilingual maternal health dataset covering English and six African languages}
 }
 ```

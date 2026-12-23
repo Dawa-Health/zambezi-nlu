@@ -203,7 +203,9 @@ It is intended for evaluation only. Do not use it as training data, or results o
 | Size | 821 assumptions from 657 questions |
 | Topics | Maternal health, sexual and reproductive health, cervical cancer, neonatal health |
 | Language | English |
-| Annotators | Tafadzwa K Munzwa (Medical Doctor), Tariro F Munzwa (AI Engineer) |
+| Annotators (assumption type) | Tafadzwa K Munzwa (Medical Doctor), Tariro F Munzwa (AI Engineer) |
+| Clinician reviewer (veracity) | Tafadzwa K Munzwa (Medical Doctor) |
+| Data reviewer (consistency) | Kudzai Mwedzi (Data Scientist) |
 
 See the [benchmark README](data/benchmarks/README.md) for the record format, labels, sources and suggested evaluation.
 
